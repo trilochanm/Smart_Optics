@@ -1,0 +1,183 @@
+export interface MegaMenuLink {
+  label: string;
+  href: string;
+  description?: string;
+}
+
+export interface MegaMenuColumn {
+  title: string;
+  items: MegaMenuLink[];
+}
+
+export interface MenuItem {
+  id: string;
+  label: string;
+  href: string;
+  type: 'link' | 'mega' | 'cta';
+  megaHeaderTitle?: string;
+  megaHeaderSubtitle?: string;
+  megaFooterText?: string;
+  megaFooterCtaLabel?: string;
+  megaFooterCtaHref?: string;
+  columns?: MegaMenuColumn[];
+  sortOrder: number;
+}
+
+export interface CmsPage {
+  id: string;
+  slug: string;
+  title: string;
+  subtitle: string;
+  category: 'eye-exams' | 'eyewear' | 'about' | 'custom';
+  heroImage: string;
+  htmlContent: string;
+  metaTitle: string;
+  metaDescription: string;
+  status: 'published' | 'draft';
+  sortOrder: number;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface BrandItem {
+  id: string;
+  name: string;
+  category: 'Luxury & Designer' | 'Performance & Lifestyle' | 'Kids & Youth';
+  tagline: string;
+  featured: boolean;
+  sortOrder: number;
+}
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  caption: string;
+  category: 'Store Interior' | 'Designer Frames' | 'Eye Exam Suite' | 'Sunglasses';
+  imageUrl: string;
+  sortOrder: number;
+  createdAt: string;
+}
+
+export interface BlogPost {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  htmlContent: string;
+  coverImage: string;
+  author: string;
+  category: string;
+  status: 'published' | 'draft';
+  publishedAt: string;
+  updatedAt: string;
+}
+
+export interface LocationItem {
+  id: string;
+  name: string;
+  phone: string;
+  fax: string;
+  email: string;
+  address: string;
+  weekdayHours: string;
+  weekendHours: string;
+  mapEmbedUrl: string;
+  mapLinkUrl: string;
+  rating: string;
+  reviewCount: string;
+  ctaLabel: string;
+  ctaHref: string;
+  sortOrder: number;
+}
+
+export interface AppointmentItem {
+  id: string;
+  fullName: string;
+  email: string;
+  phone: string;
+  location: string;
+  service: string;
+  preferredDate: string;
+  preferredTime: string;
+  insuranceProvider: string;
+  notes: string;
+  status: 'pending' | 'confirmed' | 'completed' | 'cancelled';
+  createdAt: string;
+}
+
+export interface ContactInquiry {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  subject: string;
+  message: string;
+  status: 'new' | 'replied' | 'archived';
+  createdAt: string;
+}
+
+export interface HeroSlide {
+  id: string;
+  badge: string;
+  headline: string;
+  subheadline: string;
+  imageUrl: string;
+  primaryCtaLabel: string;
+  primaryCtaHref: string;
+  secondaryCtaLabel: string;
+  secondaryCtaHref: string;
+}
+
+export interface TestimonialItem {
+  id: string;
+  author: string;
+  rating: number;
+  date: string;
+  text: string;
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
+export interface InsurancePartner {
+  name: string;
+  logoUrl: string;
+}
+
+export interface SiteSettings {
+  siteName: string;
+  tagline: string;
+  logoUrl: string;
+  phone: string;
+  email: string;
+  address: string;
+  footerAbout: string;
+  promoBannerText: string;
+  heroSlides: HeroSlide[];
+  homeCustomHtml: string;
+  testimonials: TestimonialItem[];
+  faqs: FaqItem[];
+  insurancePartners: InsurancePartner[];
+  socialLinks: {
+    facebook: string;
+    instagram: string;
+    google: string;
+  };
+  adminEmail: string;
+  adminPasswordHash: string;
+}
+
+export interface CmsDatabase {
+  settings: SiteSettings;
+  menus: MenuItem[];
+  pages: CmsPage[];
+  brands: BrandItem[];
+  gallery: GalleryItem[];
+  blogPosts: BlogPost[];
+  locations: LocationItem[];
+  appointments: AppointmentItem[];
+  inquiries: ContactInquiry[];
+}
