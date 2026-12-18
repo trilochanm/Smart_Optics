@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -10,51 +10,67 @@
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
   body {
-    @apply bg-white text-slate-800 antialiased;
+    @apply bg-white text-[#333B45] antialiased;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Signature soft pink dot-grid motif from approved design */
+.dot-grid-pink {
+  background-image: radial-gradient(#E89AD0 2px, transparent 2px);
+  background-size: 16px 16px;
+}
+
+.dot-grid-blue {
+  background-image: radial-gradient(#A9D4F5 2px, transparent 2px);
+  background-size: 16px 16px;
 }
 
 /* Rich HTML content styling for CMS-managed pages & blog posts */
 .cms-prose {
-  @apply text-slate-700 leading-relaxed space-y-5 text-[16px];
+  @apply text-[#516378] leading-relaxed space-y-5 text-[16px];
 }
 .cms-prose h1 {
-  @apply text-3xl md:text-4xl font-bold text-[#005A8D] mt-6 mb-3;
+  @apply text-3xl md:text-4xl font-bold text-[#163A63] mt-6 mb-3;
 }
 .cms-prose h2 {
-  @apply text-2xl md:text-3xl font-bold text-[#005A8D] mt-8 mb-3 pb-2 border-b border-slate-200;
+  @apply text-2xl md:text-3xl font-bold text-[#163A63] mt-8 mb-3 pb-2 border-b border-slate-200/80;
 }
 .cms-prose h3 {
-  @apply text-xl font-bold text-slate-900 mt-6 mb-2;
+  @apply text-xl font-bold text-[#163A63] mt-6 mb-2;
 }
 .cms-prose p {
-  @apply text-slate-600 leading-7;
+  @apply text-[#516378] leading-7;
 }
 .cms-prose ul {
-  @apply list-disc pl-6 space-y-2.5 text-slate-700;
+  @apply list-disc pl-6 space-y-2.5 text-[#516378];
 }
 .cms-prose ol {
-  @apply list-decimal pl-6 space-y-2.5 text-slate-700;
+  @apply list-decimal pl-6 space-y-2.5 text-[#516378];
 }
 .cms-prose li strong {
-  @apply text-slate-900;
+  @apply text-[#163A63];
 }
 .cms-prose a {
-  @apply text-[#C42382] underline font-medium hover:text-[#9E1968];
+  @apply text-[#CE278F] underline font-medium hover:text-[#B01D78];
 }
 .cms-prose blockquote {
-  @apply border-l-4 border-[#C42382] pl-4 italic text-slate-600 bg-[#FDF2F8] py-3 pr-4 rounded-r-lg;
+  @apply border-l-4 border-[#CE278F] pl-5 italic text-[#516378] bg-[#FCE7F5]/60 py-3.5 pr-4 rounded-r-2xl;
 }
 .cms-prose img {
-  @apply rounded-xl shadow-md my-6 max-w-full h-auto;
+  @apply rounded-2xl shadow-md my-6 max-w-full h-auto;
 }
 .cms-prose table {
-  @apply w-full border-collapse border border-slate-200 my-6 text-sm;
+  @apply w-full border-collapse border border-slate-200 my-6 text-sm rounded-xl overflow-hidden;
 }
 .cms-prose th,
 .cms-prose td {
   @apply border border-slate-200 px-4 py-2.5 text-left;
 }
 .cms-prose th {
-  @apply bg-[#F0F8FD] font-semibold text-[#005A8D];
+  @apply bg-[#F4F9FD] font-semibold text-[#163A63];
 }

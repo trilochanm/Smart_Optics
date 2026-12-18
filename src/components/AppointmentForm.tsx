@@ -217,7 +217,7 @@ export default function AppointmentForm({ locations }: { locations: LocationItem
       <button
         type="submit"
         disabled={submitting}
-        className="w-full inline-flex items-center justify-center gap-2 bg-[#C42382] hover:bg-[#9E1968] disabled:opacity-60 text-white font-bold text-base py-4 rounded-full shadow-lg transition"
+        className="w-full inline-flex items-center justify-center gap-2 bg-[#CE278F] hover:bg-[#B01D78] disabled:opacity-60 text-white font-semibold text-base py-4 rounded-full shadow-lg transition"
       >
         <Calendar className="w-5 h-5" />
         <span>{submitting ? 'Submitting Request...' : 'Request Appointment'}</span>

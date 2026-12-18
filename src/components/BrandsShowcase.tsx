@@ -14,18 +14,18 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
     activeCat === 'All' ? brands : brands.filter((b) => b.category === activeCat);
 
   return (
-    <section className="py-16 sm:py-20 bg-slate-50 border-y border-slate-200/70">
+    <section className="py-16 sm:py-20 bg-[#F4F9FD] border-y border-[#DCEEFB]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-[#C42382] mb-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-[#CE278F] mb-2">
               <Sparkles className="w-3.5 h-3.5" />
               Curated Designer Collections
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#005A8D]">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#163A63]">
               Brands We Carry
             </h2>
-            <p className="text-slate-600 mt-2 max-w-2xl">
+            <p className="text-[#516378] mt-2 max-w-2xl">
               Explore authentic luxury fashion houses, precision sport optics, and durable kids
               eyewear—all backed by manufacturer warranties and expert optician fittings.
             </p>
@@ -39,8 +39,8 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
                 onClick={() => setActiveCat(cat)}
                 className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition ${
                   activeCat === cat
-                    ? 'bg-[#005A8D] text-white shadow-sm'
-                    : 'bg-white text-slate-700 border border-slate-200 hover:border-[#005A8D]/40'
+                    ? 'bg-[#CE278F] text-white shadow-sm'
+                    : 'bg-white text-[#163A63] border border-[#DCEEFB] hover:border-[#CE278F]/50'
                 }`}
               >
                 {cat}
@@ -53,11 +53,11 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
           {filtered.map((brand) => (
             <div
               key={brand.id}
-              className="group bg-white rounded-xl border border-slate-200/80 hover:border-[#C42382]/50 hover:shadow-md p-4 flex flex-col justify-between transition-all"
+              className="group bg-white rounded-2xl border border-[#DCEEFB] hover:border-[#CE278F]/50 hover:shadow-[0_12px_30px_-10px_rgba(22,58,99,0.12)] p-4 flex flex-col justify-between transition-all"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-1.5">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#005A8D] bg-[#F0F8FD] px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#CE278F] bg-[#FCE7F5] px-2.5 py-0.5 rounded-full">
                     {brand.category === 'Luxury & Designer'
                       ? 'Luxury'
                       : brand.category === 'Kids & Youth'
@@ -65,10 +65,10 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
                       : 'Lifestyle'}
                   </span>
                 </div>
-                <h3 className="font-serif text-lg sm:text-xl font-bold text-slate-900 group-hover:text-[#C42382] transition tracking-tight">
+                <h3 className="text-lg font-bold text-[#163A63] group-hover:text-[#CE278F] transition tracking-tight">
                   {brand.name}
                 </h3>
-                <p className="text-xs text-slate-500 mt-1 line-clamp-2">{brand.tagline}</p>
+                <p className="text-xs text-[#516378] mt-1 line-clamp-2">{brand.tagline}</p>
               </div>
             </div>
           ))}
@@ -77,7 +77,7 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
         <div className="mt-10 text-center">
           <Link
             href="/eyewear/frames-lenses"
-            className="inline-flex items-center gap-2 bg-[#005A8D] hover:bg-[#062842] text-white font-semibold px-7 py-3 rounded-full shadow-sm transition"
+            className="inline-flex items-center gap-2 bg-[#163A63] hover:bg-[#0E2847] text-white font-semibold px-7 py-3 rounded-full shadow-sm transition"
           >
             <span>Explore Frames &amp; Lenses</span>
             <ArrowRight className="w-4 h-4" />

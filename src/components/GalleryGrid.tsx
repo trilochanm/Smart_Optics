@@ -31,8 +31,8 @@ export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
             }}
             className={`px-5 py-2 rounded-full text-sm font-semibold transition ${
               activeCat === cat
-                ? 'bg-[#005A8D] text-white shadow-md'
-                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                ? 'bg-[#CE278F] text-white shadow-md'
+                : 'bg-[#F4F9FD] text-[#163A63] border border-[#DCEEFB] hover:border-[#CE278F]/50'
             }`}
           >
             {cat}

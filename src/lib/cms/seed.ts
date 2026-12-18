@@ -121,7 +121,7 @@ export function createSeedData(): CmsDatabase {
       socialLinks: {
         facebook: 'https://www.facebook.com/smartopticals',
         instagram: 'https://www.instagram.com/smartopticals',
-        google: 'https://maps.google.com/?q=2275+Britannia+Road+West+Unit+7+Mississauga+ON+L5M+2G6',
+        google: 'https://www.google.com/maps/place/Smart+Opticals/@43.5830807,-79.7289056,17z/data=!3m1!4b1!4m6!3m5!1s0x882b416abae2b19f:0x63d9c96e7e01ea49!8m2!3d43.5830807!4d-79.7289056!16s%2Fg%2F11t9pgm0lr?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D',
       },
       adminEmail: 'admin@smartopticals.ca',
       adminPasswordHash: hashPassword('admin123'),
@@ -798,9 +798,9 @@ export function createSeedData(): CmsDatabase {
         weekdayHours: 'Mon to Fri - 12:00 pm to 7:00 pm',
         weekendHours: 'Sat to Sun - 10:00 am to 5:00 pm',
         mapEmbedUrl:
-          'https://maps.google.com/maps?q=2275+Britannia+Road+West+Unit+7+Mississauga+ON+L5M+2G6&t=&z=14&ie=UTF8&iwloc=&output=embed',
+          'https://www.google.com/maps?q=Smart+Opticals,+43.5830807,-79.7289056&ll=43.5830807,-79.7289056&z=17&output=embed',
         mapLinkUrl:
-          'https://maps.google.com/?q=2275+Britannia+Road+West+Unit+7+Mississauga+ON+L5M+2G6',
+          'https://www.google.com/maps/place/Smart+Opticals/@43.5830807,-79.7289056,17z/data=!3m1!4b1!4m6!3m5!1s0x882b416abae2b19f:0x63d9c96e7e01ea49!8m2!3d43.5830807!4d-79.7289056!16s%2Fg%2F11t9pgm0lr?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D',
         rating: '5.0',
         reviewCount: '320+',
         ctaLabel: 'Book an Appointment',
