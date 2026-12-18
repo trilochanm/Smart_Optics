@@ -319,8 +319,174 @@
       "status": "published",
       "sortOrder": 1,
       "createdAt": "2026-12-14T16:17:42.563Z",
-      "updatedAt": "2026-12-14T16:17:42.563Z",
-      "htmlContent": "\n          <h2>Why Regular Adult &amp; Senior Eye Exams Matter</h2>\n          <p>Your vision changes gradually over time, and many serious eye conditions—such as glaucoma, cataracts, and macular degeneration—develop without noticeable early symptoms. At <strong>Smart Opticals</strong>, our comprehensive eye exams go far beyond updating your glasses prescription.</p>\n          <h3>What Is Included in Your Exam?</h3>\n          <ul>\n            <li><strong>Digital Retinal Imaging &amp; OCT Scanning:</strong> High-resolution imaging of your retina and optic nerve to detect subtle changes years before vision loss occurs.</li>\n            <li><strong>Precision Refraction:</strong> Accurate prescription measurements for single-vision, bifocal, and progressive lenses.</li>\n            <li><strong>Glaucoma &amp; Intraocular Pressure Testing:</strong> Gentle, comfortable eye pressure screening.</li>\n            <li><strong>Cataract &amp; Macular Degeneration Evaluation:</strong> Detailed assessment of lens clarity and central retinal health.</li>\n          </ul>\n          <h3>OHIP Coverage for Seniors (65+)</h3>\n          <p>Ontario residents aged 65 and older with a valid OHIP card are eligible for covered comprehensive eye exams. We also offer direct billing to all major private insurance providers.</p>\n        "
+      "updatedAt": "2026-12-18T16:41:54.535Z",
+      "htmlContent": "\n          <h2>Why Regular Adult &amp; Senior Eye Exams Matter</h2>\n          <p>Your vision changes gradually over time, and many serious eye conditions—such as glaucoma, cataracts, and macular degeneration—develop without noticeable early symptoms. At <strong>Smart Opticals</strong>, our comprehensive eye exams go far beyond updating your glasses prescription.</p>\n          <h3>What Is Included in Your Exam?</h3>\n          <ul>\n            <li><strong>Digital Retinal Imaging &amp; OCT Scanning:</strong> High-resolution imaging of your retina and optic nerve to detect subtle changes years before vision loss occurs.</li>\n            <li><strong>Precision Refraction:</strong> Accurate prescription measurements for single-vision, bifocal, and progressive lenses.</li>\n            <li><strong>Glaucoma &amp; Intraocular Pressure Testing:</strong> Gentle, comfortable eye pressure screening.</li>\n            <li><strong>Cataract &amp; Macular Degeneration Evaluation:</strong> Detailed assessment of lens clarity and central retinal health.</li>\n          </ul>\n          <h3>OHIP Coverage for Seniors (65+)</h3>\n          <p>Ontario residents aged 65 and older with a valid OHIP card are eligible for covered comprehensive eye exams. We also offer direct billing to all major private insurance providers.</p>\n        ",
+      "sections": {
+        "sectionOrder": [
+          "team",
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "customBlocks": [],
+        "heroBadge": "Adult & Senior Eye Exams",
+        "heroHeading": "Comprehensive Eye Exams for Adults & Seniors in Mississauga",
+        "summaryBullets": [
+          "Unhurried care",
+          "Modern diagnostics",
+          "Welcoming studio"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "EYE EXAMS",
+        "featureHeading": "What's included in a comprehensive eye exam",
+        "featureCards": [
+          {
+            "title": "Vision & prescription",
+            "desc": "How sharply you see near and far, for up-to-date glasses or contact lenses."
+          },
+          {
+            "title": "Eye pressure",
+            "desc": "A quick, gentle measurement used to screen for glaucoma."
+          },
+          {
+            "title": "Retina & optic nerve",
+            "desc": "A close look at the back of the eye, where many conditions first show."
+          },
+          {
+            "title": "Focus & eye teaming",
+            "desc": "How well your eyes focus and work together for comfortable vision."
+          }
+        ],
+        "showTeamGrid": false,
+        "teamEyebrow": "Our Team",
+        "teamHeading": "Optometrists & optical specialists",
+        "teamMembers": [
+          {
+            "name": "Dr. Priya Patel, OD",
+            "role": "Lead Optometrist",
+            "bio": "Doctor of Optometry focused on comprehensive family exams, pediatric vision, and myopia management with clear, patient-first guidance.",
+            "image": "/images/site/optometrist-team.jpg"
+          },
+          {
+            "name": "Dr. Daniel Kim, OD",
+            "role": "Optometrist",
+            "bio": "Specializes in dry eye therapy, diabetic retinal care, and ocular disease diagnostics using high-resolution OCT and retinal imaging.",
+            "image": "/images/site/eye-clinic.jpg"
+          },
+          {
+            "name": "Sarah Al-Mansoor, RO",
+            "role": "Licensed Optician & Stylist",
+            "bio": "Helps every patient pair their prescription with comfortable, flattering designer frames and precision progressive or high-index lenses.",
+            "image": "/images/site/why-choose-us.jpg"
+          }
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Curated designer & lens collections",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Essilor",
+          "ZEISS"
+        ],
+        "showPracticeGallery": true,
+        "practiceEyebrow": "Take A Look Inside",
+        "practiceHeading": "Our Mississauga studio & exam suites",
+        "practicePhotos": [
+          {
+            "src": "/images/site/eye-clinic.jpg",
+            "alt": "Modern eye exam suite"
+          },
+          {
+            "src": "/images/gallery/gallery-02.jpg",
+            "alt": "Designer eyewear display wall"
+          },
+          {
+            "src": "/images/site/eye-tech-oct.jpg",
+            "alt": "Digital OCT & retinal imaging suite"
+          }
+        ],
+        "showEditorial": true,
+        "editorialEyebrow": "EYE EXAMS IN MISSISSAUGA",
+        "showVisitCard": true,
+        "showChecklist": true,
+        "checklistEyebrow": "Is This Exam For You?",
+        "checklistLeft": [
+          "Adults due for a routine check (often every 1–2 years)",
+          "Anyone noticing blur, glare, eye strain or headaches",
+          "Seniors 65+, who are often advised to come yearly",
+          "People with a family history of glaucoma or macular degeneration",
+          "Anyone with diabetes or high blood pressure"
+        ],
+        "checklistRight": [
+          "Bring your current glasses and contact lenses",
+          "Bring a list of medications and eye drops",
+          "Note any symptoms and when they happen",
+          "Bring sunglasses in case your pupils are dilated",
+          "Have your insurance details handy"
+        ],
+        "showExpectSteps": true,
+        "expectEyebrow": "Step By Step",
+        "expectHeading": "What to expect",
+        "expectSteps": [
+          {
+            "step": "01",
+            "title": "History & goals",
+            "desc": "We start with your vision, lifestyle and health history."
+          },
+          {
+            "step": "02",
+            "title": "Vision check",
+            "desc": "We check sharpness and fine-tune your prescription."
+          },
+          {
+            "step": "03",
+            "title": "Eye health scan",
+            "desc": "We examine the front and back of your eyes, with imaging if needed."
+          },
+          {
+            "step": "04",
+            "title": "Clear results",
+            "desc": "We go through the results in plain language and answer questions."
+          }
+        ],
+        "showFaqs": true,
+        "faqsEyebrow": "Questions",
+        "faqsHeading": "Adult & Senior Eye Exams FAQs",
+        "faqs": [
+          {
+            "question": "Do you offer direct billing to insurance providers?",
+            "answer": "Yes! We provide seamless direct billing to major Canadian insurance providers including Manulife, Sun Life, Canada Life, Green Shield, Blue Cross, Desjardins, RBC Insurance, and many more."
+          },
+          {
+            "question": "How often should I schedule a comprehensive eye exam?",
+            "answer": "Adults aged 20–64 should have an eye exam every 1–2 years, while children (under 19), seniors (65+), and patients with diabetes or existing eye conditions should be examined annually. OHIP covers annual exams for eligible children and seniors."
+          },
+          {
+            "question": "Can I bring my own prescription to purchase frames and lenses?",
+            "answer": "Absolutely! You are welcome to bring a valid prescription from any optometrist, or book a comprehensive eye exam right here at our Mississauga clinic."
+          },
+          {
+            "question": "Do you accept walk-ins and emergency eye care visits?",
+            "answer": "Yes, we welcome walk-ins for frame styling, adjustments, and urgent eye care such as red eyes, sudden vision changes, eye infections, or foreign object removal."
+          }
+        ],
+        "showServingBand": true,
+        "servingEyebrow": "Proudly Serving",
+        "servingHeading": "Adult & Senior Eye Exams for Mississauga & nearby communities",
+        "servingDescription": "Looking for eye care near you? Families from across the area visit our Mississauga clinic at 2275 Britannia Road West, Unit #7, Mississauga, ON L5M 2G6.",
+        "servingCtaLabel": "Book Appointment",
+        "servingCtaHref": "/book-appointment"
+      }
     },
     {
       "id": "pg-childrens",

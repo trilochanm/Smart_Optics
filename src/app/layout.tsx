@@ -1,5 +1,9 @@
 import type { Metadata } from 'next';
+import { readDb } from '@/lib/cms/db';
+import { renderHeadScripts } from '@/lib/cms/headScripts';
 import './globals.css';
+
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Smart Opticals | Eye Exams & Designer Eyewear in Mississauga',
@@ -11,8 +15,12 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const db = readDb();
+  const headScripts = renderHeadScripts(db.settings.seoHeadScripts);
+
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>{headScripts}</head>
       <body className="font-sans" suppressHydrationWarning>
         {children}
       </body>

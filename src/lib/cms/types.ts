@@ -23,6 +23,99 @@ export interface MenuItem {
   sortOrder: number;
 }
 
+export interface PageFeatureCard {
+  title: string;
+  desc: string;
+}
+
+export interface PageTeamMember {
+  name: string;
+  role: string;
+  bio: string;
+  image: string;
+}
+
+export interface PagePracticePhoto {
+  src: string;
+  alt: string;
+}
+
+export interface PageExpectStep {
+  step: string;
+  title: string;
+  desc: string;
+}
+
+export interface PageFaqItem {
+  question: string;
+  answer: string;
+}
+
+export type PageSectionKey =
+  | 'team'
+  | 'features'
+  | 'brands'
+  | 'practice'
+  | 'editorial'
+  | 'checklist'
+  | 'expect'
+  | 'faqs'
+  | 'serving'
+  | `custom:${string}`;
+
+export interface CustomHtmlBlock {
+  id: string;
+  title: string;
+  eyebrow: string;
+  html: string;
+  visible: boolean;
+}
+
+export interface PageSections {
+  sectionOrder?: PageSectionKey[];
+  customBlocks?: CustomHtmlBlock[];
+  heroBadge?: string;
+  heroHeading?: string;
+  summaryBullets?: string[];
+  showFeatureGrid?: boolean;
+  featureEyebrow?: string;
+  featureHeading?: string;
+  featureCards?: PageFeatureCard[];
+  showTeamGrid?: boolean;
+  teamEyebrow?: string;
+  teamHeading?: string;
+  teamMembers?: PageTeamMember[];
+  showBrandsGrid?: boolean;
+  brandsEyebrow?: string;
+  brandsHeading?: string;
+  brandItems?: string[];
+  showPracticeGallery?: boolean;
+  practiceEyebrow?: string;
+  practiceHeading?: string;
+  practicePhotos?: PagePracticePhoto[];
+  showEditorial?: boolean;
+  editorialEyebrow?: string;
+  showVisitCard?: boolean;
+  showChecklist?: boolean;
+  checklistEyebrow?: string;
+  checklistLeft?: string[];
+  checklistRight?: string[];
+  showExpectSteps?: boolean;
+  expectEyebrow?: string;
+  expectHeading?: string;
+  expectSteps?: PageExpectStep[];
+  showFaqs?: boolean;
+  faqsEyebrow?: string;
+  faqsHeading?: string;
+  faqs?: PageFaqItem[];
+  showServingBand?: boolean;
+  servingEyebrow?: string;
+  servingHeading?: string;
+  servingDescription?: string;
+  servingCtaLabel?: string;
+  servingCtaHref?: string;
+}
+
 export interface CmsPage {
   id: string;
   slug: string;
@@ -35,6 +128,7 @@ export interface CmsPage {
   metaDescription: string;
   status: 'published' | 'draft';
   sortOrder: number;
+  sections?: PageSections;
   createdAt: string;
   updatedAt: string;
 }
@@ -158,6 +252,7 @@ export interface SiteSettings {
   promoBannerText: string;
   heroSlides: HeroSlide[];
   homeCustomHtml: string;
+  seoHeadScripts?: string;
   testimonials: TestimonialItem[];
   faqs: FaqItem[];
   insurancePartners: InsurancePartner[];

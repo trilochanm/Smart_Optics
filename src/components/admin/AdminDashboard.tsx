@@ -25,6 +25,7 @@ import {
   Lock,
 } from 'lucide-react';
 import HtmlEditor from './HtmlEditor';
+import PageFullEditor from './PageFullEditor';
 import type {
   CmsPage,
   BlogPost,
@@ -47,6 +48,7 @@ type TabKey =
   | 'menus'
   | 'appointments'
   | 'inquiries'
+  | 'seo'
   | 'settings';
 
 export default function AdminDashboard() {
@@ -434,6 +436,7 @@ export default function AdminDashboard() {
     { key: 'menus', label: 'Mega Menu', icon: MenuIcon, count: menus.length },
     { key: 'appointments', label: 'Appointments', icon: Calendar, count: appointments.length },
     { key: 'inquiries', label: 'Inquiries', icon: Mail, count: inquiries.length },
+    { key: 'seo', label: 'SEO & Head Scripts', icon: Code },
     { key: 'settings', label: 'Settings & API', icon: Settings },
   ];
 
@@ -607,146 +610,18 @@ export default function AdminDashboard() {
             </div>
 
             {editingPage ? (
-              <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-5 shadow-sm">
-                <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-                  <h2 className="text-lg font-bold text-[#005A8D]">
-                    {editingPage.id ? `Edit Page: ${editingPage.title}` : 'Create New CMS Page'}
-                  </h2>
-                  <button
-                    type="button"
-                    onClick={() => setEditingPage(null)}
-                    className="text-xs font-semibold text-slate-500 hover:text-slate-900"
-                  >
-                    Cancel
-                  </button>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      Page Title *
-                    </label>
-                    <input
-                      type="text"
-                      value={editingPage.title || ''}
-                      onChange={(e) => setEditingPage({ ...editingPage, title: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-                      placeholder="e.g., Spring Eyewear Promotion"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      URL Slug * (e.g. eye-exams/my-exam or promotions/spring)
-                    </label>
-                    <input
-                      type="text"
-                      value={editingPage.slug || ''}
-                      onChange={(e) => setEditingPage({ ...editingPage, slug: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono"
-                      placeholder="promotions/spring"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      Category
-                    </label>
-                    <select
-                      value={editingPage.category || 'custom'}
-                      onChange={(e) =>
-                        setEditingPage({
-                          ...editingPage,
-                          category: e.target.value as CmsPage['category'],
-                        })
-                      }
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white"
-                    >
-                      <option value="eye-exams">Eye Exams</option>
-                      <option value="eyewear">Eyewear</option>
-                      <option value="about">About Us</option>
-                      <option value="custom">Custom Page</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      Publish Status
-                    </label>
-                    <select
-                      value={editingPage.status || 'published'}
-                      onChange={(e) =>
-                        setEditingPage({
-                          ...editingPage,
-                          status: e.target.value as 'published' | 'draft',
-                        })
-                      }
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white"
-                    >
-                      <option value="published">Published (Live)</option>
-                      <option value="draft">Draft (Hidden)</option>
-                    </select>
-                  </div>
-                  <div className="md:col-span-2">
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      Subtitle / Intro Text
-                    </label>
-                    <input
-                      type="text"
-                      value={editingPage.subtitle || ''}
-                      onChange={(e) => setEditingPage({ ...editingPage, subtitle: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      Hero Banner Image URL
-                    </label>
-                    <input
-                      type="text"
-                      value={editingPage.heroImage || ''}
-                      onChange={(e) => setEditingPage({ ...editingPage, heroImage: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
-                      SEO Meta Title
-                    </label>
-                    <input
-                      type="text"
-                      value={editingPage.metaTitle || ''}
-                      onChange={(e) => setEditingPage({ ...editingPage, metaTitle: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-xs font-bold uppercase text-slate-600 mb-1.5">
-                    HTML Page Content (Edit, Format, Clear &amp; Live Preview)
-                  </label>
-                  <HtmlEditor
-                    value={editingPage.htmlContent || ''}
-                    onChange={(html) => setEditingPage({ ...editingPage, htmlContent: html })}
-                  />
-                </div>
-
-                <div className="flex items-center justify-end gap-3 pt-2">
-                  <button
-                    type="button"
-                    onClick={() => setEditingPage(null)}
-                    className="px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-700"
-                  >
-                    Cancel
-                  </button>
-                  <button
-                    type="button"
-                    onClick={savePage}
-                    className="inline-flex items-center gap-2 bg-[#005A8D] hover:bg-[#062842] text-white font-bold text-sm px-6 py-2.5 rounded-xl shadow-sm"
-                  >
-                    <Save className="w-4 h-4" />
-                    <span>Save Page</span>
-                  </button>
-                </div>
-              </div>
+              <PageFullEditor
+                page={editingPage}
+                defaultFaqs={settings?.faqs || []}
+                clinicAddress={locations[0]?.address || settings?.address || ''}
+                onChange={setEditingPage}
+                onSave={savePage}
+                onCancel={() => setEditingPage(null)}
+                onDelete={(id) => {
+                  deletePage(id);
+                  setEditingPage(null);
+                }}
+              />
             ) : (
               <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
                 <table className="w-full text-sm">
@@ -790,11 +665,29 @@ export default function AdminDashboard() {
                           </Link>
                           <button
                             type="button"
+                            onClick={() => {
+                              const { id: _oldId, createdAt: _c, updatedAt: _u, ...rest } = pg;
+                              void _oldId;
+                              void _c;
+                              void _u;
+                              setEditingPage({
+                                ...rest,
+                                title: `${pg.title} (Copy)`,
+                                slug: `${pg.slug}-copy`,
+                                status: 'draft',
+                              });
+                            }}
+                            className="inline-flex items-center gap-1 text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 px-3 py-1.5 rounded-lg"
+                          >
+                            Duplicate
+                          </button>
+                          <button
+                            type="button"
                             onClick={() => setEditingPage(pg)}
                             className="inline-flex items-center gap-1 text-xs font-semibold bg-blue-50 text-blue-700 hover:bg-blue-100 px-3 py-1.5 rounded-lg"
                           >
                             <Edit3 className="w-3.5 h-3.5" />
-                            Edit HTML
+                            Edit Full Page
                           </button>
                           <button
                             type="button"
@@ -1362,6 +1255,110 @@ export default function AdminDashboard() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        )}
+
+        {/* SEO & HEAD SCRIPTS TAB */}
+        {tab === 'seo' && settings && (
+          <div className="space-y-6 max-w-4xl">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <h1 className="text-2xl font-extrabold text-slate-900">
+                  SEO &amp; &lt;head&gt; Scripts
+                </h1>
+                <p className="text-sm text-slate-500 mt-1">
+                  Inject Google Analytics (GA4), Google Tag Manager, Search Console verification
+                  meta tags, Meta Pixel, or JSON-LD structured data directly into{' '}
+                  <code className="bg-slate-200 px-1.5 py-0.5 rounded text-xs">&lt;head&gt;</code>{' '}
+                  on every page.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={saveSettings}
+                className="inline-flex items-center gap-2 bg-[#005A8D] hover:bg-[#00456E] text-white font-bold text-sm px-6 py-2.5 rounded-xl shadow-sm transition"
+              >
+                <Save className="w-4 h-4" /> Save Head Scripts
+              </button>
+            </div>
+
+            {/* Quick-Insert SEO Templates */}
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                Quick-Insert SEO &amp; Analytics Snippets
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  {
+                    label: '+ Google Analytics (GA4)',
+                    snippet: `<!-- Google tag (gtag.js) -->\n<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n  gtag('config', 'G-XXXXXXXXXX');\n</script>`,
+                  },
+                  {
+                    label: '+ Search Console Meta',
+                    snippet: `<meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />`,
+                  },
+                  {
+                    label: '+ Google Tag Manager',
+                    snippet: `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>`,
+                  },
+                  {
+                    label: '+ Optician JSON-LD Schema',
+                    snippet: `<script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "Optician",\n  "name": "Smart Opticals",\n  "telephone": "(905) 821-2444",\n  "address": {\n    "@type": "PostalAddress",\n    "streetAddress": "2275 Britannia Road West, Unit #7",\n    "addressLocality": "Mississauga",\n    "addressRegion": "ON",\n    "postalCode": "L5M 2G6",\n    "addressCountry": "CA"\n  }\n}\n</script>`,
+                  },
+                ].map((tpl) => (
+                  <button
+                    key={tpl.label}
+                    type="button"
+                    onClick={() =>
+                      setSettings({
+                        ...settings,
+                        seoHeadScripts: settings.seoHeadScripts?.trim()
+                          ? `${settings.seoHeadScripts.trim()}\n\n${tpl.snippet}`
+                          : tpl.snippet,
+                      })
+                    }
+                    className="text-xs font-semibold bg-[#F4F9FD] hover:bg-[#DCEEFB] text-[#163A63] border border-[#DCEEFB] px-3.5 py-2 rounded-xl transition"
+                  >
+                    {tpl.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Raw <head> Code Editor */}
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
+              <div className="flex items-center justify-between">
+                <label className="text-sm font-bold text-slate-900">
+                  Custom &lt;head&gt; HTML / Script Tags
+                </label>
+                <span className="text-xs text-slate-500">
+                  Supports &lt;script&gt;, &lt;meta&gt;, &lt;link&gt;, and JSON-LD
+                </span>
+              </div>
+              <textarea
+                rows={14}
+                spellCheck={false}
+                placeholder={`Paste your <script>, <meta>, or <link> tags here...\n\nExample:\n<meta name="google-site-verification" content="..." />\n<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>`}
+                value={settings.seoHeadScripts || ''}
+                onChange={(e) => setSettings({ ...settings, seoHeadScripts: e.target.value })}
+                className="w-full rounded-xl border border-slate-300 bg-slate-950 text-emerald-300 font-mono text-xs leading-relaxed p-4 focus:border-[#005A8D] focus:outline-none"
+              />
+              <div className="flex items-center justify-between text-xs text-slate-500">
+                <span>
+                  Changes take effect immediately across all public pages after clicking{' '}
+                  <strong>Save Head Scripts</strong>.
+                </span>
+                {settings.seoHeadScripts?.trim() && (
+                  <button
+                    type="button"
+                    onClick={() => setSettings({ ...settings, seoHeadScripts: '' })}
+                    className="text-red-600 hover:underline font-semibold"
+                  >
+                    Clear all scripts
+                  </button>
+                )}
+              </div>
             </div>
           </div>
         )}

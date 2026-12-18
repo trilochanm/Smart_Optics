@@ -47,6 +47,7 @@ export function createSeedData(): CmsDatabase {
         },
       ],
       homeCustomHtml: '',
+      seoHeadScripts: '',
       testimonials: [
         {
           id: 't1',
