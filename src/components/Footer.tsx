@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import type { SiteSettings, LocationItem } from '@/lib/cms/types';
 
 interface FooterProps {
@@ -15,35 +16,50 @@ export default function Footer({ settings, primaryLocation }: FooterProps) {
     <footer className="bg-[#122B50] text-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-          {/* Column 1: Brand & Contact Details (Exact Artifact Layout) */}
-          <div className="lg:col-span-4 space-y-4">
-            <Link href="/" className="inline-flex items-center gap-3">
-              <span className="bg-white px-3 py-1.5 rounded-xl inline-block shadow-xs">
+          {/* Column 1: Brand & Contact Details */}
+          <div className="lg:col-span-4 space-y-5">
+            <Link href="/" className="inline-block">
+              <span className="bg-white px-4 py-2.5 rounded-2xl inline-flex items-center shadow-sm">
                 <img
                   src={settings.logoUrl || '/images/site/logo.png'}
                   alt={settings.siteName}
-                  className="h-8 w-auto object-contain"
+                  className="h-12 sm:h-14 w-auto object-contain"
                 />
               </span>
             </Link>
-            <p className="text-sm leading-relaxed text-[#CBD9EC] max-w-xs">
-              Eye exams, designer eyewear and contact lenses for the whole family.
+
+            <p className="text-sm leading-relaxed text-[#CBD9EC] max-w-sm">
+              Eye exams, designer eyewear and contact lenses for the whole family in Mississauga.
             </p>
-            <div className="text-sm text-[#B7CAE2] space-y-1 pt-1">
-              <p>{clinicAddress}</p>
-              <p className="pt-1">
+
+            <ul className="space-y-2.5 text-sm text-[#B7CAE2]">
+              <li className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-[#F48EC7] shrink-0 mt-0.5" />
+                <span className="leading-snug">{clinicAddress}</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-[#F48EC7] shrink-0" />
                 <a
                   href={`tel:${clinicPhone.replace(/[^0-9]/g, '')}`}
-                  className="hover:text-white transition"
+                  className="hover:text-white transition font-medium"
                 >
                   {clinicPhone}
-                </a>{' '}
-                &middot;{' '}
+                </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-[#F48EC7] shrink-0" />
                 <a href={`mailto:${settings.email}`} className="hover:text-white transition">
                   {settings.email}
                 </a>
-              </p>
-            </div>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Clock className="w-4 h-4 text-[#F48EC7] shrink-0 mt-0.5" />
+                <div className="text-xs leading-relaxed text-[#CBD9EC]">
+                  <div>{primaryLocation?.weekdayHours || 'Mon–Fri: 12:00 pm – 7:00 pm'}</div>
+                  <div>{primaryLocation?.weekendHours || 'Sat–Sun: 10:00 am – 5:00 pm'}</div>
+                </div>
+              </li>
+            </ul>
           </div>
 
           {/* Column 2: Eye Exams (All 8 Services) */}
