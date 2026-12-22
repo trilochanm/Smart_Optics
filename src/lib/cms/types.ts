@@ -368,6 +368,9 @@ export interface SiteSettings {
   heroSlides: HeroSlide[];
   homeCustomHtml: string;
   homeContent?: HomeContent;
+  homeMetaTitle?: string;
+  homeMetaDescription?: string;
+  homeSeo?: PageSeo;
   seoHeadScripts?: string;
   testimonials: TestimonialItem[];
   faqs: FaqItem[];

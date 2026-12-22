@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import HtmlEditor from './HtmlEditor';
 import { resolveHomeContent } from '@/lib/cms/homeDefaults';
-import type { HomeContent, SiteSettings } from '@/lib/cms/types';
+import type { HomeContent, PageSeo, SiteSettings } from '@/lib/cms/types';
 
 interface HomePageEditorProps {
   settings: Omit<SiteSettings, 'adminPasswordHash'>;
@@ -48,6 +48,16 @@ export default function HomePageEditor({ settings, onChange, onSave }: HomePageE
       ...settings,
       homeContent: {
         ...hc,
+        ...patch,
+      },
+    });
+  };
+
+  const updateHomeSeo = (patch: Partial<PageSeo>) => {
+    onChange({
+      ...settings,
+      homeSeo: {
+        ...(settings.homeSeo || {}),
         ...patch,
       },
     });
@@ -970,6 +980,169 @@ export default function HomePageEditor({ settings, onChange, onSave }: HomePageE
               onChange={(html) => onChange({ ...settings, homeCustomHtml: html })}
               minHeight="180px"
             />
+          </div>
+        )}
+      </div>
+
+      {/* 10. HOME PAGE ON-PAGE SEO, ALT TAGS & CUSTOM SCRIPTS */}
+      <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs">
+        {renderSectionHeader(
+          'homeseo',
+          '10. Home Page On-Page SEO, Alt Tags & Custom Scripts',
+          settings.homeMetaTitle || `${settings.siteName} | Eye Exams & Designer Eyewear in Mississauga`,
+        )}
+        {openSection === 'homeseo' && (
+          <div className="p-5 space-y-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="text-xs font-bold uppercase text-slate-600">Meta Title</label>
+                  <span className="text-[10px] font-mono text-slate-400">
+                    {(settings.homeMetaTitle || '').length}/60
+                  </span>
+                </div>
+                <input
+                  value={settings.homeMetaTitle || ''}
+                  onChange={(e) => onChange({ ...settings, homeMetaTitle: e.target.value })}
+                  placeholder={`${settings.siteName} | Eye Exams & Designer Eyewear in Mississauga`}
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                  Focus / Meta Keywords
+                </label>
+                <input
+                  value={settings.homeSeo?.metaKeywords || ''}
+                  onChange={(e) => updateHomeSeo({ metaKeywords: e.target.value })}
+                  placeholder="optometrist mississauga, eye exam, designer eyewear"
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
+                />
+              </div>
+              <div className="md:col-span-2">
+                <div className="flex items-center justify-between mb-1">
+                  <label className="text-xs font-bold uppercase text-slate-600">
+                    Meta Description
+                  </label>
+                  <span className="text-[10px] font-mono text-slate-400">
+                    {(settings.homeMetaDescription || '').length}/160
+                  </span>
+                </div>
+                <textarea
+                  rows={2}
+                  value={settings.homeMetaDescription || ''}
+                  onChange={(e) => onChange({ ...settings, homeMetaDescription: e.target.value })}
+                  placeholder="Comprehensive eye exams, myopia control, dry eye therapy, and designer eyewear in Mississauga..."
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                  Canonical URL
+                </label>
+                <input
+                  value={settings.homeSeo?.canonicalUrl || ''}
+                  onChange={(e) => updateHomeSeo({ canonicalUrl: e.target.value })}
+                  placeholder="https://www.smartopticals.ca/"
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm font-mono"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                  Robots Indexing
+                </label>
+                <select
+                  value={settings.homeSeo?.robots || 'index, follow'}
+                  onChange={(e) =>
+                    updateHomeSeo({ robots: e.target.value as PageSeo['robots'] })
+                  }
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm bg-white"
+                >
+                  <option value="index, follow">index, follow</option>
+                  <option value="noindex, follow">noindex, follow</option>
+                  <option value="index, nofollow">index, nofollow</option>
+                  <option value="noindex, nofollow">noindex, nofollow</option>
+                </select>
+              </div>
+              <div className="md:col-span-2">
+                <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                  About Section Photo Alt Tag
+                </label>
+                <input
+                  value={settings.homeSeo?.heroImageAlt || ''}
+                  onChange={(e) => updateHomeSeo({ heroImageAlt: e.target.value })}
+                  placeholder="Smart Opticals Optometrists and Optical Team in Mississauga"
+                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
+                />
+              </div>
+            </div>
+
+            <div className="pt-3 border-t border-slate-100 grid grid-cols-1 md:grid-cols-3 gap-3">
+              <input
+                value={settings.homeSeo?.ogTitle || ''}
+                onChange={(e) => updateHomeSeo({ ogTitle: e.target.value })}
+                placeholder="Open Graph Title"
+                className="rounded-xl border border-slate-300 px-3 py-2 text-xs"
+              />
+              <input
+                value={settings.homeSeo?.ogDescription || ''}
+                onChange={(e) => updateHomeSeo({ ogDescription: e.target.value })}
+                placeholder="Open Graph Description"
+                className="rounded-xl border border-slate-300 px-3 py-2 text-xs"
+              />
+              <input
+                value={settings.homeSeo?.ogImage || ''}
+                onChange={(e) => updateHomeSeo({ ogImage: e.target.value })}
+                placeholder="Open Graph Image URL"
+                className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono"
+              />
+            </div>
+
+            <div className="pt-3 border-t border-slate-100 space-y-2">
+              <div className="flex items-center justify-between">
+                <label className="text-xs font-bold uppercase text-slate-600">
+                  Home Page Custom Scripts / JSON-LD
+                </label>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const schema = `<script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "Optician",\n  "name": "${settings.siteName}",\n  "url": "https://www.smartopticals.ca/",\n  "telephone": "${settings.phone}"\n}\n</script>`;
+                    updateHomeSeo({
+                      customHeadScripts: settings.homeSeo?.customHeadScripts?.trim()
+                        ? `${settings.homeSeo.customHeadScripts.trim()}\n\n${schema}`
+                        : schema,
+                    });
+                  }}
+                  className="text-xs font-bold text-[#005A8D] hover:underline"
+                >
+                  + Insert Optician JSON-LD
+                </button>
+              </div>
+              <textarea
+                rows={4}
+                spellCheck={false}
+                value={settings.homeSeo?.customHeadScripts || ''}
+                onChange={(e) => updateHomeSeo({ customHeadScripts: e.target.value })}
+                placeholder='<script type="application/ld+json">...</script>'
+                className="w-full rounded-xl border border-slate-300 bg-slate-950 text-emerald-300 font-mono text-xs p-3"
+              />
+            </div>
+
+            <div className="bg-slate-50 rounded-xl p-3.5 border border-slate-200 space-y-1">
+              <div className="text-[10px] font-bold uppercase text-slate-400">
+                Google Snippet Preview
+              </div>
+              <div className="text-xs text-emerald-700 truncate">https://www.smartopticals.ca/</div>
+              <div className="text-sm font-bold text-blue-700 truncate">
+                {settings.homeMetaTitle ||
+                  `${settings.siteName} | Eye Exams & Designer Eyewear in Mississauga`}
+              </div>
+              <div className="text-xs text-slate-600 line-clamp-2">
+                {settings.homeMetaDescription ||
+                  settings.tagline ||
+                  'Comprehensive eye exams, myopia control, dry eye therapy, and designer eyewear in Mississauga.'}
+              </div>
+            </div>
           </div>
         )}
       </div>

@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import {
   ShieldCheck,
   Glasses,
@@ -18,6 +19,7 @@ import {
 } from 'lucide-react';
 import { readDb } from '@/lib/cms/db';
 import { resolveHomeContent } from '@/lib/cms/homeDefaults';
+import { renderHeadScripts } from '@/lib/cms/headScripts';
 import SiteShell from '@/components/SiteShell';
 import HomeHero from '@/components/HomeHero';
 import QuickCheckBanner from '@/components/QuickCheckBanner';
@@ -25,6 +27,35 @@ import EyewearInteractiveTools from '@/components/EyewearInteractiveTools';
 import HomeContactSection from '@/components/HomeContactSection';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata(): Promise<Metadata> {
+  const db = readDb();
+  const s = db.settings;
+  const seo = s.homeSeo || {};
+  const title = s.homeMetaTitle || `${s.siteName} | Eye Exams & Designer Eyewear in Mississauga`;
+  const description =
+    s.homeMetaDescription ||
+    s.tagline ||
+    'Comprehensive eye exams, myopia control, dry eye therapy, and designer eyewear in Mississauga with direct insurance billing.';
+  const robotsVal = seo.robots || 'index, follow';
+
+  return {
+    title,
+    description,
+    ...(seo.metaKeywords ? { keywords: seo.metaKeywords } : {}),
+    ...(seo.canonicalUrl ? { alternates: { canonical: seo.canonicalUrl } } : {}),
+    robots: {
+      index: !robotsVal.includes('noindex'),
+      follow: !robotsVal.includes('nofollow'),
+    },
+    openGraph: {
+      type: 'website',
+      title: seo.ogTitle || title,
+      description: seo.ogDescription || description,
+      ...(seo.ogImage ? { images: [{ url: seo.ogImage }] } : {}),
+    },
+  };
+}
 
 const WHY_ICONS = [ShieldCheck, Glasses, Users, CalendarCheck];
 const EXAM_ICONS = [Eye, Smile, Droplet, Droplets, CircleDot, Search, Zap, Target];
@@ -45,6 +76,7 @@ export default function HomePage() {
 
   return (
     <SiteShell>
+      {renderHeadScripts(settings.homeSeo?.customHeadScripts)}
       {/* 1. Hero Section */}
       <HomeHero
         slides={settings.heroSlides}
@@ -310,7 +342,7 @@ export default function HomePage() {
                 <div className="relative rounded-[28px] overflow-hidden bg-[#E3EFF8] shadow-[0_20px_50px_-18px_rgba(22,58,99,0.18)] border border-[#E5EEF7] aspect-[4/3] lg:aspect-[5/4]">
                   <img
                     src={hc.aboutImage}
-                    alt={`${settings.siteName} Practice Team`}
+                    alt={settings.homeSeo?.heroImageAlt || `${settings.siteName} Practice Team`}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-4 py-3 shadow-md border border-white flex items-center justify-between gap-3">
