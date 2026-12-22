@@ -61,6 +61,7 @@ export async function POST(request: Request) {
       metaDescription: body.metaDescription?.trim() || body.subtitle?.trim() || '',
       status: body.status || 'published',
       sortOrder: body.sortOrder ?? db.pages.length + 1,
+      ...(body.seo ? { seo: body.seo } : {}),
       ...(body.sections ? { sections: body.sections } : {}),
       createdAt: now,
       updatedAt: now,

@@ -26,6 +26,7 @@ export default function AppointmentForm({ locations }: { locations: LocationItem
     service: SERVICES[0],
     preferredDate: '',
     preferredTime: '12:30 PM',
+    hasInsurance: '' as '' | 'Yes' | 'No',
     insuranceProvider: '',
     notes: '',
   });
@@ -41,7 +42,17 @@ export default function AppointmentForm({ locations }: { locations: LocationItem
       const res = await fetch('/api/cms/appointments', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          ...form,
+          insuranceProvider:
+            form.hasInsurance === 'Yes'
+              ? form.insuranceProvider.trim()
+                ? `Yes (${form.insuranceProvider.trim()})`
+                : 'Yes'
+              : form.hasInsurance === 'No'
+              ? 'No'
+              : form.insuranceProvider,
+        }),
       });
       if (!res.ok) throw new Error('Failed');
       setSubmitted(true);
@@ -188,22 +199,46 @@ export default function AppointmentForm({ locations }: { locations: LocationItem
         </div>
       </div>
 
-      <div>
-        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-          Insurance Provider (Optional — Direct Billing)
+      <div className="space-y-3">
+        <label className="block text-xs font-bold uppercase tracking-wider text-slate-600">
+          Do You Have Vision Insurance?
         </label>
-        <input
-          type="text"
-          value={form.insuranceProvider}
-          onChange={(e) => setForm({ ...form, insuranceProvider: e.target.value })}
-          placeholder="e.g., Sun Life, Manulife, Canada Life, Green Shield, OHIP..."
-          className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#005A8D]"
-        />
+        <div className="flex flex-wrap items-center gap-5">
+          {(['Yes', 'No'] as const).map((opt) => (
+            <label
+              key={opt}
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#163A63] cursor-pointer"
+            >
+              <input
+                type="checkbox"
+                checked={form.hasInsurance === opt}
+                onChange={() =>
+                  setForm({
+                    ...form,
+                    hasInsurance: form.hasInsurance === opt ? '' : opt,
+                    insuranceProvider: opt === 'No' ? '' : form.insuranceProvider,
+                  })
+                }
+                className="w-4 h-4 rounded border-slate-300 text-[#CE278F] focus:ring-[#CE278F]"
+              />
+              <span>{opt}</span>
+            </label>
+          ))}
+        </div>
+        {form.hasInsurance === 'Yes' && (
+          <input
+            type="text"
+            value={form.insuranceProvider}
+            onChange={(e) => setForm({ ...form, insuranceProvider: e.target.value })}
+            placeholder="Insurance Provider (Optional — e.g., Sun Life, Manulife, Canada Life, OHIP)"
+            className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#005A8D]"
+          />
+        )}
       </div>
 
       <div>
         <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-          Additional Notes
+          Message / Additional Notes (Optional)
         </label>
         <textarea
           rows={3}

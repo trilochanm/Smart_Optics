@@ -33,6 +33,7 @@ export interface PageTeamMember {
   role: string;
   bio: string;
   image: string;
+  imageAlt?: string;
 }
 
 export interface PagePracticePhoto {
@@ -116,6 +117,17 @@ export interface PageSections {
   servingCtaHref?: string;
 }
 
+export interface PageSeo {
+  metaKeywords?: string;
+  canonicalUrl?: string;
+  robots?: 'index, follow' | 'noindex, follow' | 'index, nofollow' | 'noindex, nofollow';
+  heroImageAlt?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  ogImage?: string;
+  customHeadScripts?: string;
+}
+
 export interface CmsPage {
   id: string;
   slug: string;
@@ -126,6 +138,7 @@ export interface CmsPage {
   htmlContent: string;
   metaTitle: string;
   metaDescription: string;
+  seo?: PageSeo;
   status: 'published' | 'draft';
   sortOrder: number;
   sections?: PageSections;
@@ -161,6 +174,9 @@ export interface BlogPost {
   coverImage: string;
   author: string;
   category: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  seo?: PageSeo;
   status: 'published' | 'draft';
   publishedAt: string;
   updatedAt: string;
@@ -241,6 +257,105 @@ export interface InsurancePartner {
   logoUrl: string;
 }
 
+export interface HomeWhyItem {
+  title: string;
+  desc: string;
+}
+
+export interface HomeExamCard {
+  slug: string;
+  title: string;
+  desc: string;
+  image: string;
+  urgent?: boolean;
+}
+
+export interface HomeQuickCheckOption {
+  key: 'within-year' | '1-2-years' | 'over-2-years' | 'not-sure';
+  label: string;
+  heading: string;
+  body: string;
+  cta: string;
+  href: string;
+}
+
+export interface HomeEyewearCard {
+  title: string;
+  desc: string;
+  href: string;
+  image: string;
+}
+
+export interface HomeAboutLink {
+  label: string;
+  href: string;
+}
+
+export interface HomeContent {
+  heroBadge?: string;
+  heroTitlePrefix?: string;
+  heroTitleHighlight?: string;
+  heroTitleSuffix?: string;
+  heroSubtitle?: string;
+  heroPrimaryCtaLabel?: string;
+  heroPrimaryCtaHref?: string;
+  heroSecondaryCtaLabel?: string;
+  heroSecondaryCtaHref?: string;
+  heroPopularLinks?: { label: string; href: string }[];
+  heroFloatTop?: string;
+  heroFloatBottom?: string;
+  heroCursorHint?: string;
+
+  showWhyChoose?: boolean;
+  whyChooseItems?: HomeWhyItem[];
+
+  showExams?: boolean;
+  examsEyebrow?: string;
+  examsHeading?: string;
+  examsSubtitle?: string;
+  examCards?: HomeExamCard[];
+
+  showQuickCheck?: boolean;
+  quickCheckEyebrow?: string;
+  quickCheckHeading?: string;
+  quickCheckOptions?: HomeQuickCheckOption[];
+
+  showReviews?: boolean;
+  reviewsEyebrow?: string;
+  reviewsHeading?: string;
+  reviewsScore?: string;
+  reviewsCountLabel?: string;
+
+  showEyewear?: boolean;
+  eyewearEyebrow?: string;
+  eyewearHeading?: string;
+  eyewearCards?: HomeEyewearCard[];
+  showEyewearTools?: boolean;
+
+  showAbout?: boolean;
+  aboutImage?: string;
+  aboutBadgeEyebrow?: string;
+  aboutBadgeTitle?: string;
+  aboutBadgePill?: string;
+  aboutEyebrow?: string;
+  aboutHeading?: string;
+  aboutBody?: string;
+  aboutLinks?: HomeAboutLink[];
+
+  showBlog?: boolean;
+  blogEyebrow?: string;
+  blogHeading?: string;
+  blogCtaLabel?: string;
+
+  showContact?: boolean;
+  contactEyebrow?: string;
+  contactHeading?: string;
+  contactEmergencyTitle?: string;
+  contactEmergencyBody?: string;
+  contactFormHeading?: string;
+  contactFormSubtitle?: string;
+}
+
 export interface SiteSettings {
   siteName: string;
   tagline: string;
@@ -252,6 +367,7 @@ export interface SiteSettings {
   promoBannerText: string;
   heroSlides: HeroSlide[];
   homeCustomHtml: string;
+  homeContent?: HomeContent;
   seoHeadScripts?: string;
   testimonials: TestimonialItem[];
   faqs: FaqItem[];

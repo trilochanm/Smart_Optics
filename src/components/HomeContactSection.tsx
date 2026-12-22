@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import type { LocationItem, SiteSettings } from '@/lib/cms/types';
+import type { ResolvedHomeContent } from '@/lib/cms/homeDefaults';
 
 const SERVICES = [
   'Adult & Senior Eye Exams',
@@ -20,11 +21,13 @@ const SERVICES = [
 interface HomeContactSectionProps {
   settings: Omit<SiteSettings, 'adminPasswordHash'>;
   primaryLocation?: LocationItem;
+  content?: ResolvedHomeContent;
 }
 
 export default function HomeContactSection({
   settings,
   primaryLocation,
+  content,
 }: HomeContactSectionProps) {
   const [form, setForm] = useState({
     fullName: '',
@@ -32,6 +35,9 @@ export default function HomeContactSection({
     email: '',
     preferredDate: '',
     service: SERVICES[0],
+    hasInsurance: '' as '' | 'Yes' | 'No',
+    insuranceProvider: '',
+    notes: '',
   });
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -56,6 +62,14 @@ export default function HomeContactSection({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...form,
+          insuranceProvider:
+            form.hasInsurance === 'Yes'
+              ? form.insuranceProvider.trim()
+                ? `Yes (${form.insuranceProvider.trim()})`
+                : 'Yes'
+              : form.hasInsurance === 'No'
+              ? 'No'
+              : '',
           preferredTime: '12:30 PM',
           location: primaryLocation?.name || settings.siteName,
         }),
@@ -75,13 +89,15 @@ export default function HomeContactSection({
         {/* Top 2-Column Split: Come See Us + Book Appointment */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
           {/* Left Soft Sky-Blue Contact Card */}
-          <div className="lg:col-span-5 bg-[#EBF4FC] rounded-[28px] p-7 sm:p-9 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-5 bg-[#EBF4FC] rounded-[24px] sm:rounded-[28px] p-5 sm:p-9 flex flex-col justify-between space-y-6">
             <div className="space-y-6">
               <div>
                 <span className="text-xs font-extrabold uppercase tracking-widest text-[#1D6DA8]">
-                  Contact Us
+                  {content?.contactEyebrow || 'Contact Us'}
                 </span>
-                <h2 className="text-3xl font-extrabold text-[#163A63] mt-1">Come see us</h2>
+                <h2 className="text-3xl font-extrabold text-[#163A63] mt-1">
+                  {content?.contactHeading || 'Come see us'}
+                </h2>
               </div>
 
               <div className="space-y-4">
@@ -143,18 +159,20 @@ export default function HomeContactSection({
             <div className="bg-white rounded-2xl border border-[#F3B8DC] p-4 text-xs sm:text-[13px] text-[#516378] leading-relaxed">
               <span className="inline-flex items-center gap-1.5 font-bold text-[#CE278F] mr-1">
                 <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
-                Eye emergency?
+                {content?.contactEmergencyTitle || 'Eye emergency?'}
               </span>
-              Sudden vision loss, flashes or an eye injury &mdash; call us right away or go to the
-              nearest emergency department.
+              {content?.contactEmergencyBody ||
+                'Sudden vision loss, flashes or an eye injury — call us right away or go to the nearest emergency department.'}
             </div>
           </div>
 
           {/* Right White Book Appointment Form Card */}
-          <div className="lg:col-span-7 bg-white rounded-[28px] border border-[#DCE5EE] p-7 sm:p-9 shadow-2xs flex flex-col justify-center">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#163A63]">Book Appointment</h2>
+          <div className="lg:col-span-7 bg-white rounded-[24px] sm:rounded-[28px] border border-[#DCE5EE] p-5 sm:p-9 shadow-2xs flex flex-col justify-center">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#163A63]">
+              {content?.contactFormHeading || 'Book Appointment'}
+            </h2>
             <p className="text-sm text-[#516378] mt-1">
-              Send a request and our team will confirm your time.
+              {content?.contactFormSubtitle || 'Send a request and our team will confirm your time.'}
             </p>
 
             {submitted ? (
@@ -169,7 +187,16 @@ export default function HomeContactSection({
                   type="button"
                   onClick={() => {
                     setSubmitted(false);
-                    setForm({ ...form, fullName: '', phone: '', email: '', preferredDate: '' });
+                    setForm({
+                      ...form,
+                      fullName: '',
+                      phone: '',
+                      email: '',
+                      preferredDate: '',
+                      hasInsurance: '',
+                      insuranceProvider: '',
+                      notes: '',
+                    });
                   }}
                   className="text-xs font-bold text-[#CE278F] underline pt-1"
                 >
@@ -251,11 +278,61 @@ export default function HomeContactSection({
                   </select>
                 </div>
 
+                <div>
+                  <label className="block text-xs font-bold text-[#163A63] mb-1.5">
+                    Do you have vision insurance?
+                  </label>
+                  <div className="flex flex-wrap items-center gap-4">
+                    {(['Yes', 'No'] as const).map((opt) => (
+                      <label
+                        key={opt}
+                        className="inline-flex items-center gap-2 text-sm font-medium text-[#163A63] cursor-pointer"
+                      >
+                        <input
+                          type="checkbox"
+                          checked={form.hasInsurance === opt}
+                          onChange={() =>
+                            setForm({
+                              ...form,
+                              hasInsurance: form.hasInsurance === opt ? '' : opt,
+                              insuranceProvider: opt === 'No' ? '' : form.insuranceProvider,
+                            })
+                          }
+                          className="w-4 h-4 rounded border-[#DCE5EE] text-[#CE278F] focus:ring-[#CE278F]"
+                        />
+                        <span>{opt}</span>
+                      </label>
+                    ))}
+                  </div>
+                  {form.hasInsurance === 'Yes' && (
+                    <input
+                      type="text"
+                      placeholder="Insurance provider (optional, e.g. Sun Life, Manulife)"
+                      value={form.insuranceProvider}
+                      onChange={(e) => setForm({ ...form, insuranceProvider: e.target.value })}
+                      className="mt-2.5 w-full rounded-xl border border-[#DCE5EE] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#163A63] placeholder:text-slate-400 focus:bg-white focus:border-[#CE278F] focus:outline-none transition"
+                    />
+                  )}
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-[#163A63] mb-1.5">
+                    Message (Optional)
+                  </label>
+                  <textarea
+                    rows={3}
+                    placeholder="Any questions, symptoms, preferred time, or insurance details..."
+                    value={form.notes}
+                    onChange={(e) => setForm({ ...form, notes: e.target.value })}
+                    className="w-full rounded-xl border border-[#DCE5EE] bg-[#F8FAFC] px-4 py-3 text-sm text-[#163A63] placeholder:text-slate-400 focus:bg-white focus:border-[#CE278F] focus:outline-none transition"
+                  />
+                </div>
+
                 <div className="pt-2">
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="bg-[#CE278F] hover:bg-[#B01D78] disabled:opacity-60 text-white font-semibold text-sm px-8 py-3.5 rounded-full shadow-md transition"
+                    className="w-full sm:w-auto bg-[#CE278F] hover:bg-[#B01D78] disabled:opacity-60 text-white font-semibold text-sm px-8 py-3.5 rounded-full shadow-md transition"
                   >
                     {submitting ? 'Sending request...' : 'Request appointment'}
                   </button>
@@ -266,7 +343,7 @@ export default function HomeContactSection({
         </div>
 
         {/* Bottom Location Map Banner (Clean Unobstructed Smart Opticals Google Map Embed) */}
-        <div className="relative rounded-[28px] overflow-hidden border border-[#DCE8F4] bg-[#EEF5FB] h-[360px] sm:h-[420px]">
+        <div className="relative rounded-[24px] sm:rounded-[28px] overflow-hidden border border-[#DCE8F4] bg-[#EEF5FB] h-[280px] sm:h-[380px] lg:h-[420px]">
           <iframe
             title={`${settings.siteName} Google Map Location`}
             src={mapEmbedUrl}

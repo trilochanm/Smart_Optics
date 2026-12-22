@@ -3,14 +3,16 @@
 import React, { useState, useRef } from 'react';
 import Link from 'next/link';
 import type { HeroSlide, LocationItem } from '@/lib/cms/types';
+import type { ResolvedHomeContent } from '@/lib/cms/homeDefaults';
 
 interface HomeHeroProps {
   slides?: HeroSlide[];
   locations?: LocationItem[];
   phone?: string;
+  content?: ResolvedHomeContent;
 }
 
-export default function HomeHero({ slides: _slides }: HomeHeroProps) {
+export default function HomeHero({ slides: _slides, content }: HomeHeroProps) {
   void _slides;
   const sectionRef = useRef<HTMLElement>(null);
   const [pupilOffset, setPupilOffset] = useState({ x: 0, y: 0 });
@@ -67,39 +69,39 @@ export default function HomeHero({ slides: _slides }: HomeHeroProps) {
           {/* Left Column: Headline, Copy, CTAs, Popular Pills */}
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center bg-white border border-[#F3C8E2] text-[#CE278F] text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-2xs">
-              Eye exams &middot; Designer eyewear &middot; Contact lenses
+              {content?.heroBadge ?? 'Eye exams · Designer eyewear · Contact lenses'}
             </div>
 
-            <h1 className="text-[2.6rem] sm:text-[3.4rem] lg:text-[3.65rem] font-extrabold text-[#163A63] leading-[1.08] tracking-[-0.03em]">
-              See the world in{' '}
+            <h1 className="text-[2.1rem] sm:text-[3.25rem] lg:text-[3.65rem] font-extrabold text-[#163A63] leading-[1.08] tracking-[-0.03em]">
+              {content?.heroTitlePrefix ?? 'See the world in '}
               <span className="relative inline-block text-[#CE278F]">
-                <span className="relative z-10">sharper</span>
+                <span className="relative z-10">{content?.heroTitleHighlight ?? 'sharper'}</span>
                 <span
                   aria-hidden="true"
                   className="absolute left-0 right-0 bottom-1.5 h-3.5 bg-[#FCE2F2] -z-0 rounded-sm"
                 />
               </span>
-              , softer focus.
+              {content?.heroTitleSuffix ?? ', softer focus.'}
             </h1>
 
             <p className="text-[#516378] text-base sm:text-[17px] leading-[1.7] max-w-[500px]">
-              Thorough eye care for every age, plus frames and lenses chosen to fit your face, your
-              prescription and your day &mdash; all under one calm, welcoming roof.
+              {content?.heroSubtitle ??
+                'Thorough eye care for every age, plus frames and lenses chosen to fit your face, your prescription and your day — all under one calm, welcoming roof.'}
             </p>
 
             {/* Primary & Secondary Pill CTAs */}
-            <div className="flex flex-wrap items-center gap-3.5 pt-1">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
               <Link
-                href="/book-appointment"
-                className="inline-flex items-center justify-center bg-[#CE278F] hover:bg-[#B01D78] text-white font-semibold text-sm sm:text-[15px] px-7 py-3.5 rounded-full shadow-[0_10px_25px_-8px_rgba(206,39,143,0.45)] hover:shadow-[0_14px_30px_-8px_rgba(206,39,143,0.55)] transition-all"
+                href={content?.heroPrimaryCtaHref || '/book-appointment'}
+                className="w-full sm:w-auto inline-flex items-center justify-center bg-[#CE278F] hover:bg-[#B01D78] text-white font-semibold text-sm sm:text-[15px] px-7 py-3.5 rounded-full shadow-[0_10px_25px_-8px_rgba(206,39,143,0.45)] hover:shadow-[0_14px_30px_-8px_rgba(206,39,143,0.55)] transition-all"
               >
-                Book Appointment
+                {content?.heroPrimaryCtaLabel || 'Book Appointment'}
               </Link>
               <Link
-                href="#eyewear"
-                className="inline-flex items-center justify-center bg-white hover:bg-[#F4F9FD] text-[#163A63] font-semibold text-sm sm:text-[15px] px-7 py-3.5 rounded-full border border-[#D4E2F0] transition-all"
+                href={content?.heroSecondaryCtaHref || '#eyewear'}
+                className="w-full sm:w-auto inline-flex items-center justify-center bg-white hover:bg-[#F4F9FD] text-[#163A63] font-semibold text-sm sm:text-[15px] px-7 py-3.5 rounded-full border border-[#D4E2F0] transition-all"
               >
-                Explore Eyewear
+                {content?.heroSecondaryCtaLabel || 'Explore Eyewear'}
               </Link>
             </div>
 
@@ -108,24 +110,21 @@ export default function HomeHero({ slides: _slides }: HomeHeroProps) {
               <span className="text-xs sm:text-[13px] font-medium text-[#64748B] mr-1">
                 Popular:
               </span>
-              <Link
-                href="/eye-exams/childrens-eye-exams"
-                className="bg-[#EBF4FC] hover:bg-[#DCEEFB] text-[#1D5488] text-xs font-semibold px-3.5 py-1.5 rounded-full transition"
-              >
-                Children&apos;s exams
-              </Link>
-              <Link
-                href="/eye-exams/dry-eye-therapy"
-                className="bg-[#EBF4FC] hover:bg-[#DCEEFB] text-[#1D5488] text-xs font-semibold px-3.5 py-1.5 rounded-full transition"
-              >
-                Dry eye therapy
-              </Link>
-              <Link
-                href="/eye-exams/myopia-control"
-                className="bg-[#EBF4FC] hover:bg-[#DCEEFB] text-[#1D5488] text-xs font-semibold px-3.5 py-1.5 rounded-full transition"
-              >
-                Myopia control
-              </Link>
+              {(
+                content?.heroPopularLinks ?? [
+                  { label: "Children's exams", href: '/eye-exams/childrens-eye-exams' },
+                  { label: 'Dry eye therapy', href: '/eye-exams/dry-eye-therapy' },
+                  { label: 'Myopia control', href: '/eye-exams/myopia-control' },
+                ]
+              ).map((pill) => (
+                <Link
+                  key={`${pill.label}-${pill.href}`}
+                  href={pill.href}
+                  className="bg-[#EBF4FC] hover:bg-[#DCEEFB] text-[#1D5488] text-xs font-semibold px-3.5 py-1.5 rounded-full transition"
+                >
+                  {pill.label}
+                </Link>
+              ))}
             </div>
           </div>
 
@@ -135,13 +134,17 @@ export default function HomeHero({ slides: _slides }: HomeHeroProps) {
               {/* Floating Badge Top-Left */}
               <div className="hidden sm:inline-flex items-center gap-2 absolute -left-6 top-8 z-20 bg-white rounded-full px-4 py-2.5 shadow-[0_12px_30px_-8px_rgba(22,58,99,0.16)] border border-[#EEF4FA]">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#CE278F]" />
-                <span className="text-xs font-semibold text-[#163A63]">Comprehensive exams</span>
+                <span className="text-xs font-semibold text-[#163A63]">
+                  {content?.heroFloatTop || 'Comprehensive exams'}
+                </span>
               </div>
 
               {/* Floating Badge Bottom-Right */}
               <div className="hidden sm:inline-flex items-center gap-2 absolute -right-4 bottom-24 z-20 bg-white rounded-full px-4 py-2.5 shadow-[0_12px_30px_-8px_rgba(22,58,99,0.16)] border border-[#EEF4FA]">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#3898D8]" />
-                <span className="text-xs font-semibold text-[#163A63]">Frames for every face</span>
+                <span className="text-xs font-semibold text-[#163A63]">
+                  {content?.heroFloatBottom || 'Frames for every face'}
+                </span>
               </div>
 
               {/* Main White Interactive Card */}
@@ -222,8 +225,20 @@ export default function HomeHero({ slides: _slides }: HomeHeroProps) {
                 </div>
 
                 <p className="mt-5 text-xs sm:text-[13px] text-[#64748B]">
-                  Move your cursor &mdash; we&apos;re watching out for your eyes.
+                  {content?.heroCursorHint || "Move your cursor — we're watching out for your eyes."}
                 </p>
+
+                {/* Mobile-only badge pills (floating on sm+) */}
+                <div className="sm:hidden flex flex-wrap items-center justify-center gap-2 mt-4">
+                  <span className="inline-flex items-center gap-1.5 bg-[#FDF2F8] rounded-full px-3 py-1.5 text-[11px] font-semibold text-[#163A63]">
+                    <span className="w-2 h-2 rounded-full bg-[#CE278F]" />
+                    {content?.heroFloatTop || 'Comprehensive exams'}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 bg-[#EBF4FC] rounded-full px-3 py-1.5 text-[11px] font-semibold text-[#163A63]">
+                    <span className="w-2 h-2 rounded-full bg-[#3898D8]" />
+                    {content?.heroFloatBottom || 'Frames for every face'}
+                  </span>
+                </div>
               </div>
             </div>
           </div>

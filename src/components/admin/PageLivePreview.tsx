@@ -3,6 +3,7 @@
 import React from 'react';
 import { Check, ChevronRight, Eye, Glasses, Search, Target } from 'lucide-react';
 import { getHeroFallbackImage, resolvePageSections } from '@/lib/cms/pageDefaults';
+import BrandLogo from '@/components/BrandLogo';
 import type { CmsPage, FaqItem, PageSectionKey } from '@/lib/cms/types';
 
 interface PageLivePreviewProps {
@@ -104,8 +105,12 @@ export default function PageLivePreview({
             <h2 className="text-xl font-extrabold text-[#163A63] mt-1 mb-4">{sec.brandsHeading}</h2>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
               {sec.brandItems.map((b, i) => (
-                <div key={i} className="bg-white rounded-xl p-3 text-center text-xs font-bold text-[#163A63]">
-                  {b}
+                <div
+                  key={i}
+                  className="bg-white rounded-xl p-3 flex flex-col items-center justify-center gap-1.5"
+                >
+                  <BrandLogo name={b} className="h-8 w-auto" />
+                  <span className="text-[11px] font-bold text-[#163A63]">{b}</span>
                 </div>
               ))}
             </div>

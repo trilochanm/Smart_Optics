@@ -42,6 +42,9 @@ export default function QuickAppointmentCard({
     email: '',
     service: defaultService || serviceOptions[0],
     preferredDate: '',
+    hasInsurance: '' as '' | 'Yes' | 'No',
+    insuranceProvider: '',
+    notes: '',
   });
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -57,6 +60,14 @@ export default function QuickAppointmentCard({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...form,
+          insuranceProvider:
+            form.hasInsurance === 'Yes'
+              ? form.insuranceProvider.trim()
+                ? `Yes (${form.insuranceProvider.trim()})`
+                : 'Yes'
+              : form.hasInsurance === 'No'
+              ? 'No'
+              : '',
           preferredTime: '12:30 PM',
           location: locations[0]?.name || 'Smart Opticals Britannia Road West',
         }),
@@ -93,7 +104,16 @@ export default function QuickAppointmentCard({
             type="button"
             onClick={() => {
               setSubmitted(false);
-              setForm({ ...form, fullName: '', phone: '', email: '', preferredDate: '' });
+              setForm({
+                ...form,
+                fullName: '',
+                phone: '',
+                email: '',
+                preferredDate: '',
+                hasInsurance: '',
+                insuranceProvider: '',
+                notes: '',
+              });
             }}
             className="text-xs font-bold text-[#CE278F] underline pt-1"
           >
@@ -170,6 +190,56 @@ export default function QuickAppointmentCard({
                 </option>
               ))}
             </select>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-[#163A63] mb-1.5">
+              Do you have vision insurance?
+            </label>
+            <div className="flex flex-wrap items-center gap-4">
+              {(['Yes', 'No'] as const).map((opt) => (
+                <label
+                  key={opt}
+                  className="inline-flex items-center gap-2 text-sm font-medium text-[#163A63] cursor-pointer"
+                >
+                  <input
+                    type="checkbox"
+                    checked={form.hasInsurance === opt}
+                    onChange={() =>
+                      setForm({
+                        ...form,
+                        hasInsurance: form.hasInsurance === opt ? '' : opt,
+                        insuranceProvider: opt === 'No' ? '' : form.insuranceProvider,
+                      })
+                    }
+                    className="w-4 h-4 rounded border-[#DCE5EE] text-[#CE278F] focus:ring-[#CE278F]"
+                  />
+                  <span>{opt}</span>
+                </label>
+              ))}
+            </div>
+            {form.hasInsurance === 'Yes' && (
+              <input
+                type="text"
+                placeholder="Provider (optional, e.g. Sun Life, Manulife)"
+                value={form.insuranceProvider}
+                onChange={(e) => setForm({ ...form, insuranceProvider: e.target.value })}
+                className="mt-2 w-full rounded-xl border border-[#DCE5EE] bg-[#F8FAFC] px-4 py-2 text-sm text-[#163A63] placeholder:text-slate-400 focus:bg-white focus:border-[#CE278F] focus:outline-none transition"
+              />
+            )}
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-[#163A63] mb-1.5">
+              Message (Optional)
+            </label>
+            <textarea
+              rows={2}
+              placeholder="Any symptoms, preferred time, or questions..."
+              value={form.notes}
+              onChange={(e) => setForm({ ...form, notes: e.target.value })}
+              className="w-full rounded-xl border border-[#DCE5EE] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#163A63] placeholder:text-slate-400 focus:bg-white focus:border-[#CE278F] focus:outline-none transition"
+            />
           </div>
 
           <button

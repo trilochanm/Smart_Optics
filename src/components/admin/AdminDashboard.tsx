@@ -4,6 +4,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import {
   LayoutDashboard,
+  Home,
   FileText,
   BookOpen,
   Image as ImageIcon,
@@ -23,11 +24,15 @@ import {
   CheckCircle2,
   Code,
   Lock,
+  Menu,
+  X,
 } from 'lucide-react';
 import HtmlEditor from './HtmlEditor';
 import PageFullEditor from './PageFullEditor';
+import HomePageEditor from './HomePageEditor';
 import type {
   CmsPage,
+  PageSeo,
   BlogPost,
   GalleryItem,
   BrandItem,
@@ -40,6 +45,7 @@ import type {
 
 type TabKey =
   | 'overview'
+  | 'home'
   | 'pages'
   | 'blog'
   | 'gallery'
@@ -58,6 +64,7 @@ export default function AdminDashboard() {
   const [loginError, setLoginError] = useState('');
 
   const [tab, setTab] = useState<TabKey>('overview');
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [toast, setToast] = useState('');
 
   // Data state
@@ -428,6 +435,7 @@ export default function AdminDashboard() {
 
   const navItems: { key: TabKey; label: string; icon: React.ElementType; count?: number }[] = [
     { key: 'overview', label: 'Dashboard', icon: LayoutDashboard },
+    { key: 'home', label: 'Home Page', icon: Home },
     { key: 'pages', label: 'Pages & HTML', icon: FileText, count: pages.length },
     { key: 'blog', label: 'Blog Posts', icon: BookOpen, count: posts.length },
     { key: 'gallery', label: 'Gallery & Media', icon: ImageIcon, count: gallery.length },
@@ -441,7 +449,7 @@ export default function AdminDashboard() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-100 flex">
+    <div className="min-h-screen bg-slate-100 flex flex-col lg:flex-row">
       {/* Toast Notification */}
       {toast && (
         <div className="fixed bottom-5 right-5 z-50 bg-emerald-600 text-white px-5 py-3 rounded-xl shadow-xl flex items-center gap-2 text-sm font-semibold">
@@ -450,9 +458,31 @@ export default function AdminDashboard() {
         </div>
       )}
 
-      {/* Sidebar */}
-      <aside className="w-64 bg-[#062842] text-slate-200 flex flex-col shrink-0">
-        <div className="p-5 border-b border-slate-800 flex items-center justify-between">
+      {/* Mobile Admin Top Bar */}
+      <div className="lg:hidden bg-[#062842] text-white px-4 py-3 flex items-center justify-between sticky top-0 z-40 shadow-sm">
+        <div>
+          <div className="font-extrabold text-sm">Smart Opticals CMS</div>
+          <div className="text-[10px] text-[#36B5E5] uppercase tracking-wider font-semibold">
+            {navItems.find((n) => n.key === tab)?.label || 'Admin'}
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => setMobileNavOpen(!mobileNavOpen)}
+          className="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white"
+          aria-label="Toggle Admin Menu"
+        >
+          {mobileNavOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+        </button>
+      </div>
+
+      {/* Sidebar (Desktop fixed + Mobile Drawer) */}
+      <aside
+        className={`${
+          mobileNavOpen ? 'flex fixed inset-0 top-[56px] z-40 w-full sm:w-72' : 'hidden'
+        } lg:flex lg:static lg:w-64 bg-[#062842] text-slate-200 flex-col shrink-0`}
+      >
+        <div className="hidden lg:flex p-5 border-b border-slate-800 items-center justify-between">
           <div>
             <div className="font-extrabold text-white text-base">Smart Opticals</div>
             <div className="text-[11px] text-[#36B5E5] font-semibold uppercase tracking-wider">
@@ -469,7 +499,10 @@ export default function AdminDashboard() {
               <button
                 key={item.key}
                 type="button"
-                onClick={() => setTab(item.key)}
+                onClick={() => {
+                  setTab(item.key);
+                  setMobileNavOpen(false);
+                }}
                 className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition ${
                   active
                     ? 'bg-[#C42382] text-white shadow-sm'
@@ -515,7 +548,7 @@ export default function AdminDashboard() {
       </aside>
 
       {/* Main Content Area */}
-      <main className="flex-1 p-6 lg:p-8 overflow-y-auto max-h-screen">
+      <main className="flex-1 p-4 sm:p-6 lg:p-8 overflow-y-auto lg:max-h-screen min-w-0">
         {/* OVERVIEW TAB */}
         {tab === 'overview' && (
           <div className="space-y-6">
@@ -577,6 +610,15 @@ export default function AdminDashboard() {
           </div>
         )}
 
+        {/* HOME PAGE CONTENT EDITOR TAB */}
+        {tab === 'home' && settings && (
+          <HomePageEditor
+            settings={settings}
+            onChange={setSettings}
+            onSave={saveSettings}
+          />
+        )}
+
         {/* PAGES & HTML MANAGER TAB */}
         {tab === 'pages' && (
           <div className="space-y-6">
@@ -587,10 +629,19 @@ export default function AdminDashboard() {
                   Add new pages with custom URLs, edit HTML content with live preview, or delete pages.
                 </p>
               </div>
-              <button
-                type="button"
-                onClick={() =>
-                  setEditingPage({
+              <div className="flex items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => setTab('home')}
+                  className="inline-flex items-center gap-2 bg-[#005A8D] hover:bg-[#062842] text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-sm"
+                >
+                  <Home className="w-4 h-4" />
+                  <span>Edit Home Page</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setEditingPage({
                     title: '',
                     slug: '',
                     subtitle: '',
@@ -607,6 +658,7 @@ export default function AdminDashboard() {
                 <Plus className="w-4 h-4" />
                 <span>Add New Page</span>
               </button>
+              </div>
             </div>
 
             {editingPage ? (
@@ -623,8 +675,8 @@ export default function AdminDashboard() {
                 }}
               />
             ) : (
-              <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-                <table className="w-full text-sm">
+              <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+                <table className="w-full text-sm min-w-[640px]">
                   <thead className="bg-slate-50 border-b border-slate-200 text-xs uppercase text-slate-500">
                     <tr>
                       <th className="px-5 py-3.5 text-left">Title &amp; Slug</th>
@@ -733,59 +785,345 @@ export default function AdminDashboard() {
             </div>
 
             {editingPost ? (
-              <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <input
-                    placeholder="Article Title"
-                    value={editingPost.title || ''}
-                    onChange={(e) => setEditingPost({ ...editingPost, title: e.target.value })}
-                    className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+              <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+                <div className="xl:col-span-8 bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Article Title
+                      </label>
+                      <input
+                        placeholder="Article Title"
+                        value={editingPost.title || ''}
+                        onChange={(e) => setEditingPost({ ...editingPost, title: e.target.value })}
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        URL Slug
+                      </label>
+                      <input
+                        placeholder="Slug (e.g. eye-care-tips)"
+                        value={editingPost.slug || ''}
+                        onChange={(e) => setEditingPost({ ...editingPost, slug: e.target.value })}
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-mono"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Category
+                      </label>
+                      <input
+                        placeholder="Category"
+                        value={editingPost.category || ''}
+                        onChange={(e) =>
+                          setEditingPost({ ...editingPost, category: e.target.value })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Author
+                      </label>
+                      <input
+                        placeholder="Author"
+                        value={editingPost.author || ''}
+                        onChange={(e) =>
+                          setEditingPost({ ...editingPost, author: e.target.value })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Cover Image URL
+                      </label>
+                      <input
+                        placeholder="Cover Image URL"
+                        value={editingPost.coverImage || ''}
+                        onChange={(e) =>
+                          setEditingPost({ ...editingPost, coverImage: e.target.value })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Cover Image Alt Tag
+                      </label>
+                      <input
+                        placeholder="Alt text for cover image"
+                        value={editingPost.seo?.heroImageAlt || ''}
+                        onChange={(e) =>
+                          setEditingPost({
+                            ...editingPost,
+                            seo: { ...(editingPost.seo || {}), heroImageAlt: e.target.value },
+                          })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+                      />
+                    </div>
+                    <div className="md:col-span-2">
+                      <label className="block text-xs font-bold uppercase text-slate-600 mb-1">
+                        Short Excerpt
+                      </label>
+                      <input
+                        placeholder="Short Excerpt"
+                        value={editingPost.excerpt || ''}
+                        onChange={(e) =>
+                          setEditingPost({ ...editingPost, excerpt: e.target.value })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
+                      />
+                    </div>
+                  </div>
+                  <HtmlEditor
+                    value={editingPost.htmlContent || ''}
+                    onChange={(html) => setEditingPost({ ...editingPost, htmlContent: html })}
                   />
-                  <input
-                    placeholder="Slug (e.g. eye-care-tips)"
-                    value={editingPost.slug || ''}
-                    onChange={(e) => setEditingPost({ ...editingPost, slug: e.target.value })}
-                    className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-mono"
-                  />
-                  <input
-                    placeholder="Category"
-                    value={editingPost.category || ''}
-                    onChange={(e) => setEditingPost({ ...editingPost, category: e.target.value })}
-                    className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
-                  />
-                  <input
-                    placeholder="Cover Image URL"
-                    value={editingPost.coverImage || ''}
-                    onChange={(e) => setEditingPost({ ...editingPost, coverImage: e.target.value })}
-                    className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
-                  />
-                  <input
-                    placeholder="Short Excerpt"
-                    value={editingPost.excerpt || ''}
-                    onChange={(e) => setEditingPost({ ...editingPost, excerpt: e.target.value })}
-                    className="md:col-span-2 rounded-xl border border-slate-300 px-4 py-2.5 text-sm"
-                  />
+                  <div className="flex justify-end gap-3 pt-2">
+                    <button
+                      type="button"
+                      onClick={() => setEditingPost(null)}
+                      className="px-4 py-2 rounded-xl border text-sm font-semibold"
+                    >
+                      Cancel
+                    </button>
+                    <button
+                      type="button"
+                      onClick={savePost}
+                      className="inline-flex items-center gap-1.5 bg-[#005A8D] text-white font-bold px-6 py-2 rounded-xl text-sm"
+                    >
+                      <Save className="w-4 h-4" /> Save Article
+                    </button>
+                  </div>
                 </div>
-                <HtmlEditor
-                  value={editingPost.htmlContent || ''}
-                  onChange={(html) => setEditingPost({ ...editingPost, htmlContent: html })}
-                />
-                <div className="flex justify-end gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setEditingPost(null)}
-                    className="px-4 py-2 rounded-xl border text-sm"
-                  >
-                    Cancel
-                  </button>
-                  <button
-                    type="button"
-                    onClick={savePost}
-                    className="bg-[#005A8D] text-white font-bold px-6 py-2 rounded-xl text-sm"
-                  >
-                    Save Article
-                  </button>
-                </div>
+
+                {/* Right Column: Blog On-Page SEO, Alt Tags & Scripts */}
+                <aside className="xl:col-span-4 bg-white rounded-2xl border border-slate-200 p-5 space-y-3.5 shadow-2xs">
+                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-700 border-b border-slate-100 pb-2">
+                    Blog On-Page SEO &amp; Scripts
+                  </h3>
+
+                  <div className="grid grid-cols-2 gap-2.5">
+                    <div>
+                      <label className="block text-xs font-bold text-slate-600 mb-1">Status</label>
+                      <select
+                        value={editingPost.status || 'published'}
+                        onChange={(e) =>
+                          setEditingPost({
+                            ...editingPost,
+                            status: e.target.value as 'published' | 'draft',
+                          })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs bg-white"
+                      >
+                        <option value="published">Published</option>
+                        <option value="draft">Draft</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold text-slate-600 mb-1">
+                        Publish Date
+                      </label>
+                      <input
+                        type="date"
+                        value={editingPost.publishedAt || ''}
+                        onChange={(e) =>
+                          setEditingPost({ ...editingPost, publishedAt: e.target.value })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className="flex items-center justify-between mb-1">
+                      <label className="text-xs font-bold text-slate-600">Meta Title</label>
+                      <span className="text-[10px] font-mono text-slate-400">
+                        {(editingPost.metaTitle || '').length}/60
+                      </span>
+                    </div>
+                    <input
+                      value={editingPost.metaTitle || ''}
+                      onChange={(e) =>
+                        setEditingPost({ ...editingPost, metaTitle: e.target.value })
+                      }
+                      placeholder={`${editingPost.title || 'Article'} | Smart Opticals`}
+                      className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+                    />
+                  </div>
+
+                  <div>
+                    <div className="flex items-center justify-between mb-1">
+                      <label className="text-xs font-bold text-slate-600">Meta Description</label>
+                      <span className="text-[10px] font-mono text-slate-400">
+                        {(editingPost.metaDescription || '').length}/160
+                      </span>
+                    </div>
+                    <textarea
+                      rows={2}
+                      value={editingPost.metaDescription || ''}
+                      onChange={(e) =>
+                        setEditingPost({ ...editingPost, metaDescription: e.target.value })
+                      }
+                      placeholder="120–160 char summary for Google search..."
+                      className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-slate-600 mb-1">
+                      Focus / Meta Keywords
+                    </label>
+                    <input
+                      value={editingPost.seo?.metaKeywords || ''}
+                      onChange={(e) =>
+                        setEditingPost({
+                          ...editingPost,
+                          seo: { ...(editingPost.seo || {}), metaKeywords: e.target.value },
+                        })
+                      }
+                      placeholder="eye care, mississauga optometrist"
+                      className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs"
+                    />
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-2.5">
+                    <div>
+                      <label className="block text-xs font-bold text-slate-600 mb-1">Robots</label>
+                      <select
+                        value={editingPost.seo?.robots || 'index, follow'}
+                        onChange={(e) =>
+                          setEditingPost({
+                            ...editingPost,
+                            seo: {
+                              ...(editingPost.seo || {}),
+                              robots: e.target.value as PageSeo['robots'],
+                            },
+                          })
+                        }
+                        className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs bg-white"
+                      >
+                        <option value="index, follow">index, follow</option>
+                        <option value="noindex, follow">noindex, follow</option>
+                        <option value="index, nofollow">index, nofollow</option>
+                        <option value="noindex, nofollow">noindex, nofollow</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold text-slate-600 mb-1">
+                        Canonical URL
+                      </label>
+                      <input
+                        value={editingPost.seo?.canonicalUrl || ''}
+                        onChange={(e) =>
+                          setEditingPost({
+                            ...editingPost,
+                            seo: { ...(editingPost.seo || {}), canonicalUrl: e.target.value },
+                          })
+                        }
+                        placeholder="https://..."
+                        className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs font-mono"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="pt-2 border-t border-slate-100 space-y-2">
+                    <div className="text-[11px] font-bold uppercase text-slate-500">
+                      Open Graph (Social Share)
+                    </div>
+                    <input
+                      value={editingPost.seo?.ogTitle || ''}
+                      onChange={(e) =>
+                        setEditingPost({
+                          ...editingPost,
+                          seo: { ...(editingPost.seo || {}), ogTitle: e.target.value },
+                        })
+                      }
+                      placeholder="OG Title"
+                      className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs"
+                    />
+                    <input
+                      value={editingPost.seo?.ogDescription || ''}
+                      onChange={(e) =>
+                        setEditingPost({
+                          ...editingPost,
+                          seo: { ...(editingPost.seo || {}), ogDescription: e.target.value },
+                        })
+                      }
+                      placeholder="OG Description"
+                      className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs"
+                    />
+                    <input
+                      value={editingPost.seo?.ogImage || ''}
+                      onChange={(e) =>
+                        setEditingPost({
+                          ...editingPost,
+                          seo: { ...(editingPost.seo || {}), ogImage: e.target.value },
+                        })
+                      }
+                      placeholder="OG Image URL"
+                      className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-mono"
+                    />
+                  </div>
+
+                  <div className="pt-2 border-t border-slate-100 space-y-2">
+                    <div className="flex items-center justify-between">
+                      <label className="text-[11px] font-bold uppercase text-slate-500">
+                        Custom Scripts / JSON-LD
+                      </label>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const schema = `<script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "BlogPosting",\n  "headline": "${(editingPost.title || '').replace(/"/g, '')}",\n  "datePublished": "${editingPost.publishedAt || ''}",\n  "author": { "@type": "Organization", "name": "${(editingPost.author || 'Smart Opticals').replace(/"/g, '')}" }\n}\n</script>`;
+                          setEditingPost({
+                            ...editingPost,
+                            seo: {
+                              ...(editingPost.seo || {}),
+                              customHeadScripts: editingPost.seo?.customHeadScripts?.trim()
+                                ? `${editingPost.seo.customHeadScripts.trim()}\n\n${schema}`
+                                : schema,
+                            },
+                          });
+                        }}
+                        className="text-[11px] font-bold text-[#005A8D] hover:underline"
+                      >
+                        + Insert BlogPosting JSON-LD
+                      </button>
+                    </div>
+                    <textarea
+                      rows={4}
+                      spellCheck={false}
+                      value={editingPost.seo?.customHeadScripts || ''}
+                      onChange={(e) =>
+                        setEditingPost({
+                          ...editingPost,
+                          seo: { ...(editingPost.seo || {}), customHeadScripts: e.target.value },
+                        })
+                      }
+                      className="w-full rounded-xl border border-slate-300 bg-slate-950 text-emerald-300 font-mono text-[11px] p-2.5"
+                      placeholder='<script type="application/ld+json">...</script>'
+                    />
+                  </div>
+
+                  <div className="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-1">
+                    <div className="text-[10px] font-bold uppercase text-slate-400">
+                      Google Snippet Preview
+                    </div>
+                    <div className="text-xs text-emerald-700 truncate">
+                      smartopticals.ca/blog/{editingPost.slug || 'article'}
+                    </div>
+                    <div className="text-sm font-bold text-blue-700 truncate">
+                      {editingPost.metaTitle || `${editingPost.title || 'Article'} | Smart Opticals Blog`}
+                    </div>
+                    <div className="text-xs text-slate-600 line-clamp-2">
+                      {editingPost.metaDescription || editingPost.excerpt || 'Article excerpt preview...'}
+                    </div>
+                  </div>
+                </aside>
               </div>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1175,7 +1513,14 @@ export default function AdminDashboard() {
                           {apt.phone} {apt.email && `• ${apt.email}`}
                         </div>
                       </td>
-                      <td className="px-4 py-3">{apt.service}</td>
+                      <td className="px-4 py-3">
+                        <div>{apt.service}</div>
+                        {apt.notes && (
+                          <div className="text-xs text-slate-500 mt-1 max-w-xs whitespace-pre-wrap">
+                            &ldquo;{apt.notes}&rdquo;
+                          </div>
+                        )}
+                      </td>
                       <td className="px-4 py-3 text-xs">
                         {apt.preferredDate || 'Flexible'} {apt.preferredTime}
                       </td>

@@ -202,7 +202,7 @@ export default function EyewearInteractiveTools() {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-8">
       {/* Left Interactive Card: Try a Sunglass Tint */}
-      <div className="bg-white rounded-[24px] border border-[#DCE8F4] p-6 sm:p-8 shadow-2xs flex flex-col justify-between">
+      <div className="bg-white rounded-[24px] border border-[#DCE8F4] p-5 sm:p-8 shadow-2xs flex flex-col justify-between">
         <div>
           <h3 className="text-xl font-bold text-[#163A63]">Try a sunglass tint</h3>
           <p className="text-sm text-[#516378] mt-1">
@@ -301,7 +301,7 @@ export default function EyewearInteractiveTools() {
       </div>
 
       {/* Right Interactive Card: Find Frames for Your Face Shape */}
-      <div className="bg-white rounded-[24px] border border-[#DCE8F4] p-6 sm:p-8 shadow-2xs flex flex-col justify-between">
+      <div className="bg-white rounded-[24px] border border-[#DCE8F4] p-5 sm:p-8 shadow-2xs flex flex-col justify-between">
         <div>
           <h3 className="text-xl font-bold text-[#163A63]">Find frames for your face shape</h3>
           <p className="text-sm text-[#516378] mt-1">

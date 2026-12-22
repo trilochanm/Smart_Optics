@@ -21,10 +21,12 @@ import {
 } from 'lucide-react';
 import { readDb } from '@/lib/cms/db';
 import { getHeroFallbackImage, resolvePageSections } from '@/lib/cms/pageDefaults';
+import { renderHeadScripts } from '@/lib/cms/headScripts';
 import type { PageSectionKey } from '@/lib/cms/types';
 import SiteShell from '@/components/SiteShell';
 import QuickAppointmentCard from '@/components/QuickAppointmentCard';
 import FaqAccordion from '@/components/FaqAccordion';
+import BrandLogo from '@/components/BrandLogo';
 
 export const dynamic = 'force-dynamic';
 
@@ -38,9 +40,27 @@ export async function generateMetadata({
   const db = readDb();
   const page = db.pages.find((p) => p.slug === fullSlug && p.status === 'published');
   if (!page) return { title: 'Page Not Found | Smart Opticals' };
+  const title = page.metaTitle || `${page.title} | Smart Opticals`;
+  const description = page.metaDescription || page.subtitle;
+  const seo = page.seo || {};
+  const robotsVal = seo.robots || 'index, follow';
+
   return {
-    title: page.metaTitle || `${page.title} | Smart Opticals`,
-    description: page.metaDescription || page.subtitle,
+    title,
+    description,
+    ...(seo.metaKeywords ? { keywords: seo.metaKeywords } : {}),
+    ...(seo.canonicalUrl ? { alternates: { canonical: seo.canonicalUrl } } : {}),
+    robots: {
+      index: !robotsVal.includes('noindex'),
+      follow: !robotsVal.includes('nofollow'),
+    },
+    openGraph: {
+      title: seo.ogTitle || title,
+      description: seo.ogDescription || description,
+      ...(seo.ogImage || page.heroImage
+        ? { images: [{ url: seo.ogImage || page.heroImage }] }
+        : {}),
+    },
   };
 }
 
@@ -111,7 +131,7 @@ export default async function DynamicCmsPage({
                       {doc.image && (
                         <img
                           src={doc.image}
-                          alt={doc.name}
+                          alt={doc.imageAlt || doc.name}
                           className="w-full h-full object-cover"
                         />
                       )}
@@ -182,9 +202,7 @@ export default async function DynamicCmsPage({
                         idx % 2 === 1 ? 'bg-[#FDF2F8]' : 'bg-[#EEF5FB]'
                       }`}
                     >
-                      <span className="text-lg font-extrabold tracking-tight text-[#163A63]">
-                        {brand}
-                      </span>
+                      <BrandLogo name={brand} />
                     </div>
                     <div className="font-bold text-sm text-[#163A63]">{brand}</div>
                   </div>
@@ -453,6 +471,7 @@ export default async function DynamicCmsPage({
 
   return (
     <SiteShell>
+      {renderHeadScripts(page.seo?.customHeadScripts)}
       {/* 1. Hero Section */}
       <section className="relative bg-[#F4F9FD] py-12 sm:py-16 overflow-hidden border-b border-[#DCEEFB]">
         <div className="pointer-events-none absolute -top-20 right-10 w-80 h-80 rounded-full bg-[#DCEEFB]/70" />
@@ -478,7 +497,7 @@ export default async function DynamicCmsPage({
                 </div>
               )}
 
-              <h1 className="text-3xl sm:text-5xl font-extrabold text-[#163A63] tracking-tight leading-[1.08]">
+              <h1 className="text-[2rem] sm:text-4xl lg:text-5xl font-extrabold text-[#163A63] tracking-tight leading-[1.08]">
                 {sec.heroHeading}
               </h1>
 
@@ -489,16 +508,16 @@ export default async function DynamicCmsPage({
               )}
 
               {!isEyeExam && (
-                <div className="flex flex-wrap items-center gap-3 pt-1">
+                <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
                   <Link
                     href="/book-appointment"
-                    className="inline-flex items-center justify-center bg-[#CE278F] hover:bg-[#B01D78] text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-md transition"
+                    className="w-full sm:w-auto inline-flex items-center justify-center bg-[#CE278F] hover:bg-[#B01D78] text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-md transition"
                   >
                     Book Appointment
                   </Link>
                   <a
                     href={`tel:${clinicPhone.replace(/[^0-9]/g, '')}`}
-                    className="inline-flex items-center gap-2 bg-white hover:bg-[#F8FBFE] text-[#163A63] border border-[#D4E2F0] font-semibold text-sm px-6 py-3.5 rounded-full transition"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-[#F8FBFE] text-[#163A63] border border-[#D4E2F0] font-semibold text-sm px-6 py-3.5 rounded-full transition"
                   >
                     <Phone className="w-4 h-4 text-[#1D6DA8]" />
                     <span>{clinicPhone}</span>
@@ -511,7 +530,7 @@ export default async function DynamicCmsPage({
                   <div className="rounded-[24px] overflow-hidden bg-white p-2 shadow-[0_18px_45px_-15px_rgba(22,58,99,0.14)] border border-white">
                     <img
                       src={heroImage}
-                      alt={page.title}
+                      alt={page.seo?.heroImageAlt || page.title}
                       className="w-full aspect-[16/9] object-cover rounded-[18px]"
                     />
                   </div>

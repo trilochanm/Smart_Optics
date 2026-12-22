@@ -32,7 +32,14 @@ import {
 import HtmlEditor from './HtmlEditor';
 import PageLivePreview from './PageLivePreview';
 import { DEFAULT_SECTION_ORDER, resolvePageSections } from '@/lib/cms/pageDefaults';
-import type { CmsPage, CustomHtmlBlock, FaqItem, PageSectionKey, PageSections } from '@/lib/cms/types';
+import type {
+  CmsPage,
+  CustomHtmlBlock,
+  FaqItem,
+  PageSectionKey,
+  PageSections,
+  PageSeo,
+} from '@/lib/cms/types';
 
 interface PageFullEditorProps {
   page: Partial<CmsPage>;
@@ -136,6 +143,16 @@ export default function PageFullEditor({
       ...page,
       sections: {
         ...sec,
+        ...patch,
+      },
+    });
+  };
+
+  const updateSeo = (patch: Partial<PageSeo>) => {
+    onChange({
+      ...page,
+      seo: {
+        ...(page.seo || {}),
         ...patch,
       },
     });
@@ -357,6 +374,13 @@ export default function PageFullEditor({
                   ))}
                 </select>
               </div>
+              <input
+                type="text"
+                value={page.seo?.heroImageAlt || ''}
+                onChange={(e) => updateSeo({ heroImageAlt: e.target.value })}
+                className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-xs"
+                placeholder={`Hero Image Alt Tag (e.g., ${page.title || 'Optometry clinic'} in Mississauga)`}
+              />
             </div>
 
             {page.category !== 'eye-exams' && (
@@ -694,6 +718,16 @@ export default function PageFullEditor({
                             ))}
                           </select>
                         </div>
+                        <input
+                          value={m.imageAlt || ''}
+                          placeholder={`Photo Alt Tag (defaults to "${m.name}")`}
+                          onChange={(e) => {
+                            const next = [...sec.teamMembers];
+                            next[mIdx] = { ...next[mIdx], imageAlt: e.target.value };
+                            updateSections({ teamMembers: next });
+                          }}
+                          className="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs"
+                        />
                         <div className="flex items-start gap-2">
                           <textarea
                             rows={2}
@@ -1420,28 +1454,157 @@ export default function PageFullEditor({
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-2xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3.5 shadow-2xs">
               <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-700 border-b border-slate-100 pb-2">
-                SEO &amp; Search Preview
+                On-Page SEO, Alt Tags &amp; Custom Scripts
               </h3>
+
               <div>
-                <label className="block text-xs font-bold text-slate-600 mb-1">Meta Title</label>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="text-xs font-bold text-slate-600">Meta Title</label>
+                  <span className="text-[10px] font-mono text-slate-400">
+                    {(page.metaTitle || '').length}/60
+                  </span>
+                </div>
                 <input
                   type="text"
                   value={page.metaTitle || ''}
                   onChange={(e) => onChange({ ...page, metaTitle: e.target.value })}
                   className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+                  placeholder={`${page.title || 'Page'} | Smart Opticals`}
                 />
               </div>
+
               <div>
-                <label className="block text-xs font-bold text-slate-600 mb-1">
-                  Meta Description
-                </label>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="text-xs font-bold text-slate-600">Meta Description</label>
+                  <span className="text-[10px] font-mono text-slate-400">
+                    {(page.metaDescription || '').length}/160
+                  </span>
+                </div>
                 <textarea
                   rows={2}
                   value={page.metaDescription || ''}
                   onChange={(e) => onChange({ ...page, metaDescription: e.target.value })}
                   className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+                  placeholder="Compelling 120–160 character search description..."
+                />
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">
+                  Focus / Meta Keywords
+                </label>
+                <input
+                  type="text"
+                  value={page.seo?.metaKeywords || ''}
+                  onChange={(e) => updateSeo({ metaKeywords: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs"
+                  placeholder="eye exam mississauga, optometrist, optical store"
+                />
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div>
+                  <label className="block text-xs font-bold text-slate-600 mb-1">
+                    Robots Indexing
+                  </label>
+                  <select
+                    value={page.seo?.robots || 'index, follow'}
+                    onChange={(e) =>
+                      updateSeo({
+                        robots: e.target.value as PageSeo['robots'],
+                      })
+                    }
+                    className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs bg-white"
+                  >
+                    <option value="index, follow">index, follow</option>
+                    <option value="noindex, follow">noindex, follow</option>
+                    <option value="index, nofollow">index, nofollow</option>
+                    <option value="noindex, nofollow">noindex, nofollow</option>
+                  </select>
+                </div>
+                <div>
+                  <label className="block text-xs font-bold text-slate-600 mb-1">
+                    Hero Image Alt Tag
+                  </label>
+                  <input
+                    type="text"
+                    value={page.seo?.heroImageAlt || ''}
+                    onChange={(e) => updateSeo({ heroImageAlt: e.target.value })}
+                    className="w-full rounded-xl border border-slate-300 px-2.5 py-2 text-xs"
+                    placeholder={page.title || 'Alt description'}
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">
+                  Canonical URL (Optional)
+                </label>
+                <input
+                  type="text"
+                  value={page.seo?.canonicalUrl || ''}
+                  onChange={(e) => updateSeo({ canonicalUrl: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono"
+                  placeholder={`https://www.smartopticals.ca/${page.slug || ''}`}
+                />
+              </div>
+
+              <div className="pt-2 border-t border-slate-100 space-y-2">
+                <div className="text-[11px] font-bold uppercase text-slate-500">
+                  Open Graph (Social Sharing)
+                </div>
+                <input
+                  type="text"
+                  value={page.seo?.ogTitle || ''}
+                  onChange={(e) => updateSeo({ ogTitle: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs"
+                  placeholder="OG Title (defaults to Meta Title)"
+                />
+                <input
+                  type="text"
+                  value={page.seo?.ogDescription || ''}
+                  onChange={(e) => updateSeo({ ogDescription: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs"
+                  placeholder="OG Description (defaults to Meta Description)"
+                />
+                <input
+                  type="text"
+                  value={page.seo?.ogImage || ''}
+                  onChange={(e) => updateSeo({ ogImage: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-mono"
+                  placeholder="OG Image URL (defaults to Hero Image)"
+                />
+              </div>
+
+              <div className="pt-2 border-t border-slate-100 space-y-2">
+                <div className="flex items-center justify-between">
+                  <label className="text-[11px] font-bold uppercase text-slate-500">
+                    Per-Page Custom Scripts / JSON-LD
+                  </label>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const schema = `<script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "MedicalWebPage",\n  "name": "${(page.title || 'Service').replace(/"/g, '')}",\n  "description": "${(page.metaDescription || page.subtitle || '').replace(/"/g, '')}"\n}\n</script>`;
+                      updateSeo({
+                        customHeadScripts: page.seo?.customHeadScripts?.trim()
+                          ? `${page.seo.customHeadScripts.trim()}\n\n${schema}`
+                          : schema,
+                      });
+                    }}
+                    className="text-[11px] font-bold text-[#005A8D] hover:underline"
+                  >
+                    + Insert JSON-LD
+                  </button>
+                </div>
+                <textarea
+                  rows={4}
+                  spellCheck={false}
+                  value={page.seo?.customHeadScripts || ''}
+                  onChange={(e) => updateSeo({ customHeadScripts: e.target.value })}
+                  className="w-full rounded-xl border border-slate-300 bg-slate-950 text-emerald-300 font-mono text-[11px] p-2.5"
+                  placeholder='<script type="application/ld+json">...</script>'
                 />
               </div>
 

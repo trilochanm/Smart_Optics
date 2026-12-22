@@ -3,17 +3,11 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { Clock } from 'lucide-react';
+import type { HomeQuickCheckOption } from '@/lib/cms/types';
 
 type CheckKey = 'within-year' | '1-2-years' | 'over-2-years' | 'not-sure';
 
-const CHECK_OPTIONS: {
-  key: CheckKey;
-  label: string;
-  heading: string;
-  body: string;
-  cta: string;
-  href: string;
-}[] = [
+const DEFAULT_OPTIONS: HomeQuickCheckOption[] = [
   {
     key: 'within-year',
     label: 'Within a year',
@@ -48,14 +42,25 @@ const CHECK_OPTIONS: {
   },
 ];
 
-export default function QuickCheckBanner() {
+interface QuickCheckBannerProps {
+  eyebrow?: string;
+  heading?: string;
+  options?: HomeQuickCheckOption[];
+}
+
+export default function QuickCheckBanner({
+  eyebrow = 'Quick Check',
+  heading = 'When was your last eye exam?',
+  options,
+}: QuickCheckBannerProps) {
+  const list = options && options.length > 0 ? options : DEFAULT_OPTIONS;
   const [selected, setSelected] = useState<CheckKey>('1-2-years');
-  const active = CHECK_OPTIONS.find((o) => o.key === selected) || CHECK_OPTIONS[1];
+  const active = list.find((o) => o.key === selected) || list[0];
 
   return (
     <section className="py-14 sm:py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[28px] bg-[#13315C] px-7 py-10 sm:px-12 sm:py-12 shadow-[0_24px_60px_-20px_rgba(19,49,92,0.45)]">
+        <div className="relative overflow-hidden rounded-[24px] sm:rounded-[28px] bg-[#13315C] px-5 py-8 sm:px-12 sm:py-12 shadow-[0_24px_60px_-20px_rgba(19,49,92,0.45)]">
           {/* Decorative Ambient Rings (Matching Approved Artifact) */}
           <div
             aria-hidden="true"
@@ -71,15 +76,15 @@ export default function QuickCheckBanner() {
             <div className="lg:col-span-6 space-y-5">
               <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#F59CD2]">
                 <Clock className="w-3.5 h-3.5" />
-                <span>Quick Check</span>
+                <span>{eyebrow}</span>
               </div>
 
               <h2 className="text-2xl sm:text-[32px] font-extrabold text-white leading-tight">
-                When was your last eye exam?
+                {heading}
               </h2>
 
               <div className="flex flex-wrap gap-2.5 pt-1">
-                {CHECK_OPTIONS.map((opt) => {
+                {list.map((opt) => {
                   const isSelected = opt.key === selected;
                   return (
                     <button
