@@ -4,18 +4,7 @@ import React, { useState } from 'react';
 import { Calendar, CheckCircle2 } from 'lucide-react';
 import type { LocationItem } from '@/lib/cms/types';
 
-const SERVICES = [
-  'Adult & Senior Eye Exams',
-  "Children's Eye Exams",
-  'Diabetic Eye Exams',
-  'Dry Eye Therapy',
-  'Contact Lens Exams & Fittings',
-  'Eye Disease Diagnosis & Management',
-  'Emergency Eye Care',
-  'Myopia Control',
-  'Frames & Lenses Styling Consultation',
-  'Prescription Sunglasses Consultation',
-];
+const SERVICES = ['Eye Exams', 'Eye Wear'];
 
 export default function AppointmentForm({ locations }: { locations: LocationItem[] }) {
   const [form, setForm] = useState({

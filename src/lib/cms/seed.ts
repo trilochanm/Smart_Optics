@@ -1,5 +1,8 @@
 import crypto from 'crypto';
 import type { CmsDatabase } from './types';
+import { createBrandPages } from './brandPages';
+import { createLocationPages } from './locationPages';
+import { DEFAULT_MENUS } from './defaultMenus';
 
 export function hashPassword(password: string): string {
   return crypto.createHash('sha256').update(`smart-opticals-salt:${password}`).digest('hex');
@@ -128,139 +131,7 @@ export function createSeedData(): CmsDatabase {
       adminPasswordHash: hashPassword('admin123'),
     },
 
-    menus: [
-      {
-        id: 'menu-home',
-        label: 'Home',
-        href: '/',
-        type: 'link',
-        sortOrder: 1,
-      },
-      {
-        id: 'menu-eye-exams',
-        label: 'Eye Exams',
-        href: '/eye-exams/adult-senior-eye-exams',
-        type: 'mega',
-        megaHeaderTitle: 'COMPREHENSIVE OPTOMETRY & EYE CARE SERVICES',
-        megaHeaderSubtitle: 'Mississauga Clinic • OHIP & Direct Insurance Billing Accepted',
-        megaFooterText:
-          'Not sure which eye exam you need? Our licensed optometrists care for patients of all ages.',
-        megaFooterCtaLabel: 'Book an Eye Exam',
-        megaFooterCtaHref: '/book-appointment',
-        columns: [
-          {
-            title: 'ROUTINE & FAMILY EXAMS',
-            items: [
-              { label: 'Adult & Senior Eye Exams', href: '/eye-exams/adult-senior-eye-exams' },
-              { label: "Children's Eye Exams", href: '/eye-exams/childrens-eye-exams' },
-              { label: 'Diabetic Eye Exams', href: '/eye-exams/diabetic-eye-exams' },
-            ],
-          },
-          {
-            title: 'SPECIALTY CLINICS',
-            items: [
-              { label: 'Dry Eye Therapy', href: '/eye-exams/dry-eye-therapy' },
-              { label: 'Contact Lens Exams & Fittings', href: '/eye-exams/contact-lens-exams-fittings' },
-              { label: 'Myopia Control', href: '/eye-exams/myopia-control' },
-            ],
-          },
-          {
-            title: 'MEDICAL & URGENT CARE',
-            items: [
-              { label: 'Eye Disease Diagnosis & Management', href: '/eye-exams/eye-disease-diagnosis-management' },
-              { label: 'Emergency Eye Care', href: '/eye-exams/emergency-eye-care' },
-            ],
-          },
-        ],
-        sortOrder: 2,
-      },
-      {
-        id: 'menu-eyewear',
-        label: 'Eyewear',
-        href: '/eyewear/frames-lenses',
-        type: 'mega',
-        megaHeaderTitle: 'LUXURY DESIGNER EYEWEAR & PRECISION LENSES',
-        megaHeaderSubtitle: '35+ Global Designer Brands • Custom Lens Crafting',
-        megaFooterText:
-          'Need help choosing frames that flatter your face shape? Visit our Mississauga showroom for complimentary styling.',
-        megaFooterCtaLabel: 'Explore All Collections',
-        megaFooterCtaHref: '/eyewear/frames-lenses',
-        columns: [
-          {
-            title: 'OPTICAL FRAMES & LENSES',
-            items: [
-              { label: 'Frames & Lenses', href: '/eyewear/frames-lenses' },
-              { label: 'Prescription Eyewear', href: '/eyewear/prescription-eyewear' },
-            ],
-          },
-          {
-            title: 'SUN PROTECTION',
-            items: [
-              { label: 'Sunglasses', href: '/eyewear/sunglasses' },
-              { label: 'Prescription Sunglasses', href: '/eyewear/prescription-sunglasses' },
-            ],
-          },
-          {
-            title: 'CONTACT LENSES',
-            items: [
-              { label: 'Contact Lenses', href: '/eyewear/contact-lenses' },
-            ],
-          },
-        ],
-        sortOrder: 3,
-      },
-      {
-        id: 'menu-about',
-        label: 'About Us',
-        href: '/about/our-practice',
-        type: 'mega',
-        megaHeaderTitle: 'ABOUT SMART OPTICALS MISSISSAUGA',
-        megaHeaderSubtitle: 'Trusted Family Eye Care • Britannia Rd West',
-        megaFooterText:
-          'Serving Meadowvale, Churchill Meadows, Streetsville, and Central Erin Mills with compassionate vision care.',
-        megaFooterCtaLabel: 'Contact Our Team',
-        megaFooterCtaHref: '/contact',
-        columns: [
-          {
-            title: 'OUR CLINIC',
-            items: [
-              { label: 'Our Practice', href: '/about/our-practice' },
-              { label: 'Meet Our Optometrists', href: '/about/meet-our-optometrists' },
-              { label: 'Our Story', href: '/about/our-story' },
-            ],
-          },
-        ],
-        sortOrder: 4,
-      },
-      {
-        id: 'menu-blog',
-        label: 'Blog',
-        href: '/blog',
-        type: 'link',
-        sortOrder: 5,
-      },
-      {
-        id: 'menu-gallery',
-        label: 'Gallery',
-        href: '/gallery',
-        type: 'link',
-        sortOrder: 6,
-      },
-      {
-        id: 'menu-contact',
-        label: 'Contact Us',
-        href: '/contact',
-        type: 'link',
-        sortOrder: 7,
-      },
-      {
-        id: 'menu-book',
-        label: 'Book Appointment',
-        href: '/book-appointment',
-        type: 'cta',
-        sortOrder: 8,
-      },
-    ],
+    menus: DEFAULT_MENUS,
 
     pages: [
       {
@@ -652,51 +523,26 @@ export function createSeedData(): CmsDatabase {
           <p>Over the years, we have grown through word-of-mouth from thousands of happy families, students, professionals, and seniors who trust us with their most precious sense. Whether it’s a child’s very first pair of glasses or a luxury progressive sunglass upgrade, we treat every patient like family.</p>
         `,
       },
+      ...createBrandPages(now),
+      ...createLocationPages(now),
     ],
 
     brands: [
-      // Luxury & Designer (from Westpoint Optical Mississauga Rodeo Drive + Smart Opticals)
+      // Brands available at Smart Opticals (https://www.smartopticals.ca/)
       { id: 'b-1', name: 'Prada', category: 'Luxury & Designer', tagline: 'Avant-garde Italian elegance', featured: true, sortOrder: 1 },
       { id: 'b-2', name: 'Versace', category: 'Luxury & Designer', tagline: 'Bold Mediterranean glamour', featured: true, sortOrder: 2 },
       { id: 'b-3', name: 'Tom Ford', category: 'Luxury & Designer', tagline: 'Iconic architectural luxury', featured: true, sortOrder: 3 },
       { id: 'b-4', name: 'Gucci', category: 'Luxury & Designer', tagline: 'Eclectic contemporary couture', featured: true, sortOrder: 4 },
-      { id: 'b-5', name: 'Dior', category: 'Luxury & Designer', tagline: 'Parisian haute fashion', featured: true, sortOrder: 5 },
-      { id: 'b-6', name: 'Fendi', category: 'Luxury & Designer', tagline: 'Roman craftsmanship & flair', featured: true, sortOrder: 6 },
-      { id: 'b-7', name: 'Balenciaga', category: 'Luxury & Designer', tagline: 'Sculptural modern silhouettes', featured: true, sortOrder: 7 },
-      { id: 'b-8', name: 'Burberry', category: 'Luxury & Designer', tagline: 'Timeless British heritage', featured: true, sortOrder: 8 },
-      { id: 'b-9', name: 'Dolce & Gabbana', category: 'Luxury & Designer', tagline: 'Expressive Sicilian luxury', featured: true, sortOrder: 9 },
-      { id: 'b-10', name: 'Giorgio Armani', category: 'Luxury & Designer', tagline: 'Understated Italian refinement', featured: true, sortOrder: 10 },
-      { id: 'b-11', name: 'Emporio Armani', category: 'Luxury & Designer', tagline: 'Sleek urban sophistication', featured: false, sortOrder: 11 },
-      { id: 'b-12', name: 'Bvlgari', category: 'Luxury & Designer', tagline: 'Jewel-inspired statement frames', featured: true, sortOrder: 12 },
-      { id: 'b-13', name: 'Cartier', category: 'Luxury & Designer', tagline: 'Maison of precious eyewear', featured: true, sortOrder: 13 },
-      { id: 'b-14', name: 'Fred', category: 'Luxury & Designer', tagline: 'French Riviera luxury craftsmanship', featured: false, sortOrder: 14 },
-      { id: 'b-15', name: 'Givenchy', category: 'Luxury & Designer', tagline: 'Sharp Parisian minimalism', featured: false, sortOrder: 15 },
-      { id: 'b-16', name: 'Jimmy Choo', category: 'Luxury & Designer', tagline: 'Red-carpet glamour & sparkle', featured: false, sortOrder: 16 },
-      { id: 'b-17', name: 'Kate Spade', category: 'Luxury & Designer', tagline: 'Playful New York chic', featured: false, sortOrder: 17 },
-      { id: 'b-18', name: 'Michael Kors', category: 'Luxury & Designer', tagline: 'Jet-set effortless polish', featured: false, sortOrder: 18 },
-      { id: 'b-19', name: 'Montblanc', category: 'Luxury & Designer', tagline: 'Precision European luxury', featured: true, sortOrder: 19 },
-      { id: 'b-20', name: 'Polo Ralph Lauren', category: 'Luxury & Designer', tagline: 'Classic American tailoring', featured: false, sortOrder: 20 },
-      { id: 'b-21', name: 'Salvatore Ferragamo', category: 'Luxury & Designer', tagline: 'Florentine artisanal beauty', featured: false, sortOrder: 21 },
-      { id: 'b-22', name: 'Tiffany & Co.', category: 'Luxury & Designer', tagline: 'Signature elegance & detail', featured: true, sortOrder: 22 },
-      { id: 'b-23', name: 'Yves Saint Laurent', category: 'Luxury & Designer', tagline: 'Iconic YSL Parisian edge', featured: true, sortOrder: 23 },
-      { id: 'b-24', name: 'DITA', category: 'Luxury & Designer', tagline: 'Handcrafted Japanese ultra-luxury', featured: true, sortOrder: 24 },
-      { id: 'b-25', name: 'Masunaga', category: 'Luxury & Designer', tagline: 'Heritage Fukui titanium artistry', featured: false, sortOrder: 25 },
-      { id: 'b-26', name: 'Cazal', category: 'Luxury & Designer', tagline: 'Legendary bold German design', featured: false, sortOrder: 26 },
-      { id: 'b-27', name: 'Kazuo Kawasaki', category: 'Luxury & Designer', tagline: 'Featherlight rimless innovation', featured: false, sortOrder: 27 },
-      // Performance & Lifestyle
-      { id: 'b-28', name: 'Ray-Ban', category: 'Performance & Lifestyle', tagline: 'Timeless Aviators & Wayfarers', featured: true, sortOrder: 28 },
-      { id: 'b-29', name: 'Oakley', category: 'Performance & Lifestyle', tagline: 'Prizm sport optics & durability', featured: true, sortOrder: 29 },
-      { id: 'b-30', name: 'Vogue Eyewear', category: 'Performance & Lifestyle', tagline: 'Trend-forward everyday styles', featured: false, sortOrder: 30 },
-      { id: 'b-31', name: 'Coach', category: 'Performance & Lifestyle', tagline: 'Modern American heritage', featured: false, sortOrder: 31 },
-      { id: 'b-32', name: 'Guess', category: 'Performance & Lifestyle', tagline: 'Youthful fashion-forward frames', featured: false, sortOrder: 32 },
-      { id: 'b-33', name: 'Skechers', category: 'Performance & Lifestyle', tagline: 'Lightweight comfort eyewear', featured: false, sortOrder: 33 },
-      // Kids & Youth
-      { id: 'b-34', name: 'Nano Vista', category: 'Kids & Youth', tagline: 'Indestructible flexible kids frames', featured: true, sortOrder: 34 },
-      { id: 'b-35', name: 'Ray-Ban Junior', category: 'Kids & Youth', tagline: 'Iconic styles sized for kids', featured: true, sortOrder: 35 },
-      { id: 'b-36', name: 'Armani Junior', category: 'Kids & Youth', tagline: 'Refined designer youth frames', featured: false, sortOrder: 36 },
-      { id: 'b-37', name: 'Disney', category: 'Kids & Youth', tagline: 'Fun magical styles kids love', featured: false, sortOrder: 37 },
-      { id: 'b-38', name: 'Marvel', category: 'Kids & Youth', tagline: 'Superhero-inspired durable frames', featured: false, sortOrder: 38 },
-      { id: 'b-39', name: 'Puma Kids', category: 'Kids & Youth', tagline: 'Active sporty frames for youth', featured: false, sortOrder: 39 },
+      { id: 'b-5', name: 'Burberry', category: 'Luxury & Designer', tagline: 'Timeless British heritage', featured: true, sortOrder: 5 },
+      { id: 'b-6', name: 'Armani', category: 'Luxury & Designer', tagline: 'Refined Italian craftsmanship', featured: true, sortOrder: 6 },
+      { id: 'b-7', name: 'Polo', category: 'Luxury & Designer', tagline: 'Classic American tailoring', featured: false, sortOrder: 7 },
+      { id: 'b-8', name: 'Ray-Ban', category: 'Performance & Lifestyle', tagline: 'Timeless Aviators & Wayfarers', featured: true, sortOrder: 8 },
+      { id: 'b-9', name: 'Oakley', category: 'Performance & Lifestyle', tagline: 'Prizm sport optics & durability', featured: true, sortOrder: 9 },
+      { id: 'b-10', name: 'Vogue', category: 'Performance & Lifestyle', tagline: 'Trend-forward everyday styles', featured: false, sortOrder: 10 },
+      { id: 'b-11', name: 'Coach', category: 'Performance & Lifestyle', tagline: 'Modern American heritage', featured: false, sortOrder: 11 },
+      { id: 'b-12', name: 'Guess', category: 'Performance & Lifestyle', tagline: 'Youthful fashion-forward frames', featured: false, sortOrder: 12 },
+      { id: 'b-13', name: 'Skechers', category: 'Performance & Lifestyle', tagline: 'Lightweight comfort eyewear', featured: false, sortOrder: 13 },
+      { id: 'b-14', name: 'Ray-Ban Meta', category: 'Performance & Lifestyle', tagline: 'Smart glasses with Meta AI & 12 MP camera', featured: true, sortOrder: 14 },
     ],
 
     gallery: [

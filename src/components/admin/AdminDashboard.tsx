@@ -30,6 +30,8 @@ import {
 import HtmlEditor from './HtmlEditor';
 import PageFullEditor from './PageFullEditor';
 import HomePageEditor from './HomePageEditor';
+import MediaLibraryTab from './MediaLibraryTab';
+import MenuManagerTab from './MenuManagerTab';
 import type {
   CmsPage,
   PageSeo,
@@ -1168,84 +1170,7 @@ export default function AdminDashboard() {
 
         {/* GALLERY & MEDIA TAB */}
         {tab === 'gallery' && (
-          <div className="space-y-6">
-            <h1 className="text-2xl font-extrabold text-slate-900">Gallery &amp; Media Library</h1>
-
-            <form
-              onSubmit={addGalleryItem}
-              className="bg-white rounded-2xl border border-slate-200 p-6 grid grid-cols-1 md:grid-cols-3 gap-4"
-            >
-              <input
-                type="text"
-                placeholder="Photo Title"
-                value={galleryTitle}
-                onChange={(e) => setGalleryTitle(e.target.value)}
-                className="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-              />
-              <input
-                type="text"
-                placeholder="Caption"
-                value={galleryCaption}
-                onChange={(e) => setGalleryCaption(e.target.value)}
-                className="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-              />
-              <select
-                value={galleryCategory}
-                onChange={(e) => setGalleryCategory(e.target.value as GalleryItem['category'])}
-                className="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white"
-              >
-                <option value="Store Interior">Store Interior</option>
-                <option value="Designer Frames">Designer Frames</option>
-                <option value="Sunglasses">Sunglasses</option>
-                <option value="Eye Exam Suite">Eye Exam Suite</option>
-              </select>
-              <input
-                type="file"
-                accept="image/*"
-                onChange={(e) => setGalleryFile(e.target.files?.[0] || null)}
-                className="rounded-xl border border-slate-300 px-3 py-2 text-xs"
-              />
-              <input
-                type="text"
-                placeholder="Or paste Image URL (https://...)"
-                value={galleryUrl}
-                onChange={(e) => setGalleryUrl(e.target.value)}
-                className="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"
-              />
-              <button
-                type="submit"
-                className="inline-flex items-center justify-center gap-2 bg-[#C42382] text-white font-bold text-sm rounded-xl px-4 py-2.5"
-              >
-                <Upload className="w-4 h-4" />
-                Upload / Add Photo
-              </button>
-            </form>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-              {gallery.map((g) => (
-                <div
-                  key={g.id}
-                  className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm"
-                >
-                  <img src={g.imageUrl} alt={g.title} className="w-full h-36 object-cover" />
-                  <div className="p-3 flex items-center justify-between gap-2">
-                    <div className="min-w-0">
-                      <div className="text-xs font-bold text-slate-900 truncate">{g.title}</div>
-                      <div className="text-[11px] text-slate-500">{g.category}</div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => deleteGalleryItem(g.id)}
-                      className="p-1.5 text-red-600 hover:bg-red-50 rounded-lg"
-                      title="Delete photo"
-                    >
-                      <Trash2 className="w-4 h-4" />
-                    </button>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <MediaLibraryTab gallery={gallery} onRefresh={loadAll} notify={notify} />
         )}
 
         {/* BRANDS TAB */}
@@ -1463,29 +1388,7 @@ export default function AdminDashboard() {
 
         {/* MEGA MENU TAB */}
         {tab === 'menus' && (
-          <div className="space-y-4">
-            <div className="flex items-center justify-between">
-              <div>
-                <h1 className="text-2xl font-extrabold text-slate-900">Mega Menu &amp; Navigation</h1>
-                <p className="text-sm text-slate-500">
-                  Edit menu items, mega-menu columns, links, headers, and CTA button in JSON.
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={saveMenus}
-                className="inline-flex items-center gap-2 bg-[#005A8D] text-white font-bold text-sm px-6 py-2.5 rounded-xl"
-              >
-                <Save className="w-4 h-4" /> Save Navigation
-              </button>
-            </div>
-            <textarea
-              value={menuJson}
-              onChange={(e) => setMenuJson(e.target.value)}
-              rows={22}
-              className="w-full font-mono text-xs bg-white border border-slate-300 rounded-2xl p-4 focus:outline-none focus:ring-2 focus:ring-[#005A8D]"
-            />
-          </div>
+          <MenuManagerTab menus={menus} pages={pages} onSaved={loadAll} notify={notify} />
         )}
 
         {/* APPOINTMENTS TAB */}

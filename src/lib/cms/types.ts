@@ -2,6 +2,8 @@ export interface MegaMenuLink {
   label: string;
   href: string;
   description?: string;
+  icon?: string;
+  urgent?: boolean;
 }
 
 export interface MegaMenuColumn {
@@ -14,6 +16,7 @@ export interface MenuItem {
   label: string;
   href: string;
   type: 'link' | 'mega' | 'cta';
+  megaStyle?: 'full' | 'compact';
   megaHeaderTitle?: string;
   megaHeaderSubtitle?: string;
   megaFooterText?: string;
@@ -133,7 +136,7 @@ export interface CmsPage {
   slug: string;
   title: string;
   subtitle: string;
-  category: 'eye-exams' | 'eyewear' | 'about' | 'custom';
+  category: 'eye-exams' | 'eyewear' | 'about' | 'locations' | 'custom';
   heroImage: string;
   htmlContent: string;
   metaTitle: string;
@@ -159,6 +162,8 @@ export interface GalleryItem {
   id: string;
   title: string;
   caption: string;
+  altText?: string;
+  mediaType?: 'image' | 'video';
   category: 'Store Interior' | 'Designer Frames' | 'Eye Exam Suite' | 'Sunglasses';
   imageUrl: string;
   sortOrder: number;
@@ -346,6 +351,11 @@ export interface HomeContent {
   blogEyebrow?: string;
   blogHeading?: string;
   blogCtaLabel?: string;
+
+  showInsurance?: boolean;
+  insuranceHeading?: string;
+  insuranceSubtitle?: string;
+  insuranceMoreLabel?: string;
 
   showContact?: boolean;
   contactEyebrow?: string;

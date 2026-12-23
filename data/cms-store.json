@@ -141,56 +141,74 @@
       "label": "Eye Exams",
       "href": "/eye-exams/adult-senior-eye-exams",
       "type": "mega",
-      "megaHeaderTitle": "COMPREHENSIVE OPTOMETRY & EYE CARE SERVICES",
-      "megaHeaderSubtitle": "Mississauga Clinic • OHIP & Direct Insurance Billing Accepted",
-      "megaFooterText": "Not sure which eye exam you need? Our licensed optometrists care for patients of all ages.",
-      "megaFooterCtaLabel": "Book an Eye Exam",
+      "megaStyle": "full",
+      "megaHeaderTitle": "Not sure where to start?",
+      "megaHeaderSubtitle": "Comprehensive optometry & eye care services for every age",
+      "megaFooterText": "Begin with a comprehensive eye exam and we’ll guide the rest.",
+      "megaFooterCtaLabel": "Book an exam",
       "megaFooterCtaHref": "/book-appointment",
       "columns": [
         {
-          "title": "ROUTINE & FAMILY EXAMS",
+          "title": "Routine & Family Exams",
           "items": [
             {
               "label": "Adult & Senior Eye Exams",
-              "href": "/eye-exams/adult-senior-eye-exams"
+              "href": "/eye-exams/adult-senior-eye-exams",
+              "description": "Complete vision and eye-health checks that adapt as your eyes change.",
+              "icon": "eye"
             },
             {
               "label": "Children's Eye Exams",
-              "href": "/eye-exams/childrens-eye-exams"
+              "href": "/eye-exams/childrens-eye-exams",
+              "description": "Gentle, playful exams designed to support growing eyes and school learning.",
+              "icon": "smile"
             },
             {
               "label": "Diabetic Eye Exams",
-              "href": "/eye-exams/diabetic-eye-exams"
+              "href": "/eye-exams/diabetic-eye-exams",
+              "description": "Regular retinal checks to spot diabetes-related changes early.",
+              "icon": "droplet"
             }
           ]
         },
         {
-          "title": "SPECIALTY CLINICS",
+          "title": "Specialty Clinics",
           "items": [
             {
               "label": "Dry Eye Therapy",
-              "href": "/eye-exams/dry-eye-therapy"
+              "href": "/eye-exams/dry-eye-therapy",
+              "description": "Targeted relief for gritty, tired or watery eyes.",
+              "icon": "droplets"
             },
             {
               "label": "Contact Lens Exams & Fittings",
-              "href": "/eye-exams/contact-lens-exams-fittings"
+              "href": "/eye-exams/contact-lens-exams-fittings",
+              "description": "Exact measurements and trial lenses for comfortable, clear wear.",
+              "icon": "circle-dot"
             },
             {
               "label": "Myopia Control",
-              "href": "/eye-exams/myopia-control"
+              "href": "/eye-exams/myopia-control",
+              "description": "Evidence-based options to slow nearsightedness in children and teens.",
+              "icon": "target"
             }
           ]
         },
         {
-          "title": "MEDICAL & URGENT CARE",
+          "title": "Medical & Urgent Care",
           "items": [
             {
               "label": "Eye Disease Diagnosis & Management",
-              "href": "/eye-exams/eye-disease-diagnosis-management"
+              "href": "/eye-exams/eye-disease-diagnosis-management",
+              "description": "Ongoing monitoring and care for glaucoma, cataracts and macular health.",
+              "icon": "search"
             },
             {
               "label": "Emergency Eye Care",
-              "href": "/eye-exams/emergency-eye-care"
+              "href": "/eye-exams/emergency-eye-care",
+              "description": "Same-day attention for sudden vision changes, pain or eye injuries.",
+              "icon": "zap",
+              "urgent": true
             }
           ]
         }
@@ -202,44 +220,39 @@
       "label": "Eyewear",
       "href": "/eyewear/frames-lenses",
       "type": "mega",
-      "megaHeaderTitle": "LUXURY DESIGNER EYEWEAR & PRECISION LENSES",
-      "megaHeaderSubtitle": "35+ Global Designer Brands • Custom Lens Crafting",
-      "megaFooterText": "Need help choosing frames that flatter your face shape? Visit our Mississauga showroom for complimentary styling.",
-      "megaFooterCtaLabel": "Explore All Collections",
+      "megaStyle": "compact",
+      "megaHeaderTitle": "Designer Eyewear & Lenses",
+      "megaFooterText": "Explore authentic designer frames and precision lenses.",
+      "megaFooterCtaLabel": "Explore Frames & Lenses",
       "megaFooterCtaHref": "/eyewear/frames-lenses",
       "columns": [
         {
-          "title": "OPTICAL FRAMES & LENSES",
+          "title": "Eyewear Collections",
           "items": [
             {
               "label": "Frames & Lenses",
-              "href": "/eyewear/frames-lenses"
+              "href": "/eyewear/frames-lenses",
+              "description": "Curated frames paired with thin, durable lenses."
+            },
+            {
+              "label": "Sunglasses",
+              "href": "/eyewear/sunglasses",
+              "description": "Everyday shades with full UV protection."
+            },
+            {
+              "label": "Contact Lenses",
+              "href": "/eyewear/contact-lenses",
+              "description": "Daily, monthly and specialty contact lenses."
             },
             {
               "label": "Prescription Eyewear",
-              "href": "/eyewear/prescription-eyewear"
-            }
-          ]
-        },
-        {
-          "title": "SUN PROTECTION",
-          "items": [
-            {
-              "label": "Sunglasses",
-              "href": "/eyewear/sunglasses"
+              "href": "/eyewear/prescription-eyewear",
+              "description": "Single vision, progressives and blue-light options."
             },
             {
               "label": "Prescription Sunglasses",
-              "href": "/eyewear/prescription-sunglasses"
-            }
-          ]
-        },
-        {
-          "title": "CONTACT LENSES",
-          "items": [
-            {
-              "label": "Contact Lenses",
-              "href": "/eyewear/contact-lenses"
+              "href": "/eyewear/prescription-sunglasses",
+              "description": "Your prescription, with sun protection built in."
             }
           ]
         }
@@ -251,14 +264,11 @@
       "label": "About Us",
       "href": "/about/our-practice",
       "type": "mega",
-      "megaHeaderTitle": "ABOUT SMART OPTICALS MISSISSAUGA",
-      "megaHeaderSubtitle": "Trusted Family Eye Care • Britannia Rd West",
-      "megaFooterText": "Serving Meadowvale, Churchill Meadows, Streetsville, and Central Erin Mills with compassionate vision care.",
-      "megaFooterCtaLabel": "Contact Our Team",
-      "megaFooterCtaHref": "/contact",
+      "megaStyle": "compact",
+      "megaHeaderTitle": "About Smart Opticals",
       "columns": [
         {
-          "title": "OUR CLINIC",
+          "title": "Our Clinic",
           "items": [
             {
               "label": "Our Practice",
@@ -271,6 +281,10 @@
             {
               "label": "Our Story",
               "href": "/about/our-story"
+            },
+            {
+              "label": "Advanced Eye Care Technology",
+              "href": "/about/advanced-eye-care-technology"
             }
           ]
         }
@@ -278,16 +292,53 @@
       "sortOrder": 4
     },
     {
-      "id": "menu-blog",
-      "label": "Blog",
-      "href": "/blog",
-      "type": "link",
+      "id": "menu-location",
+      "label": "Location",
+      "href": "/optical-store-churchill-meadows",
+      "type": "mega",
+      "megaStyle": "full",
+      "megaHeaderTitle": "Mississauga Optical Studio",
+      "megaHeaderSubtitle": "2275 Britannia Road West, Unit #7 — serving West Mississauga",
+      "megaFooterText": "2275 Britannia Road West, Unit #7 — serving West Mississauga.",
+      "megaFooterCtaLabel": "Book Your Appointment",
+      "megaFooterCtaHref": "/book-appointment",
+      "columns": [
+        {
+          "title": "Mississauga Neighbourhoods Served",
+          "items": [
+            {
+              "label": "Optical Store Churchill Meadows",
+              "href": "/optical-store-churchill-meadows",
+              "description": "Comprehensive eye exams, designer glasses, and contact lenses near Churchill Meadows.",
+              "icon": "map-pin"
+            },
+            {
+              "label": "Optical Store Meadowvale",
+              "href": "/optical-store-meadowvale",
+              "description": "Family vision care, prescription eyewear, and direct insurance billing near Meadowvale.",
+              "icon": "map-pin"
+            },
+            {
+              "label": "Optical Store Central Erin Mills",
+              "href": "/optical-store-central-erin-mills",
+              "description": "Eye exams, stylish frames, and custom contact lens fittings near Central Erin Mills.",
+              "icon": "map-pin"
+            },
+            {
+              "label": "Optical Store Streetsville",
+              "href": "/optical-store-streetsville",
+              "description": "Quality eye care, sunglasses, and personalized frame styling near Streetsville.",
+              "icon": "map-pin"
+            }
+          ]
+        }
+      ],
       "sortOrder": 5
     },
     {
-      "id": "menu-gallery",
-      "label": "Gallery",
-      "href": "/gallery",
+      "id": "menu-blog",
+      "label": "Blog",
+      "href": "/blog",
       "type": "link",
       "sortOrder": 6
     },
@@ -395,8 +446,14 @@
           "Prada",
           "Versace",
           "Burberry",
-          "Essilor",
-          "ZEISS"
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
         ],
         "showPracticeGallery": true,
         "practiceEyebrow": "Take A Look Inside",
@@ -712,6 +769,1262 @@
       "createdAt": "2026-12-14T16:17:42.563Z",
       "updatedAt": "2026-12-14T16:17:42.563Z",
       "htmlContent": "\n          <h2>Vision Care Designed Around Real People</h2>\n          <p>Smart Opticals was founded in Mississauga with a clear mission: to bridge the gap between clinical optometry and contemporary fashion eyewear—without rushed appointments or confusing pricing.</p>\n          <p>Over the years, we have grown through word-of-mouth from thousands of happy families, students, professionals, and seniors who trust us with their most precious sense. Whether it’s a child’s very first pair of glasses or a luxury progressive sunglass upgrade, we treat every patient like family.</p>\n        "
+    },
+    {
+      "id": "pg-brand-armani",
+      "slug": "designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga",
+      "title": "Giorgio Armani Eyewear Mississauga",
+      "subtitle": "Experience refined Italian luxury, superior comfort, and timeless silhouettes at Smart Opticals in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Giorgio Armani Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Looking for genuine Giorgio Armani eyewear in Mississauga? Visit Smart Opticals and get latest collections of glasses & sunglasses.",
+      "status": "published",
+      "sortOrder": 20,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Giorgio Armani Eyewear Mississauga</h2>\n      <p>Experience the next level of polished with Armani eyeglasses. Created for those who trust the look of luxury and the feel of effortless sophistication, each set of eyewear delivers superior comfort, high-end artistry, and stunning style. From desk to dinner, Armani eyewear keeps up with every occasion.</p>\n      <h3>Why Choose Giorgio Armani Eyewear</h3>\n      <ul>\n        <li>Armani Eye Glasses – Fashion Meets Vision Sense</li>\n        <li>Timeless Elegance. Unmatched Clarity. Armani Eyewear.</li>\n        <li>View the World through Armani: The essence of style, your view on life.</li>\n        <li>Classic Design. Modern Edge. Only from Armani.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Giorgio Armani frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Giorgio Armani Eyewear",
+        "heroHeading": "Giorgio Armani Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Giorgio Armani Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Giorgio Armani frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Giorgio Armani frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Giorgio Armani frames?",
+            "answer": "Absolutely. We fit Giorgio Armani frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Giorgio Armani glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-vogue",
+      "slug": "designer-eyeglasses-mississauga/vogue-eyewear-mississauga",
+      "title": "Vogue Eyewear Mississauga",
+      "subtitle": "Contemporary fashion-forward shapes, vibrant colours, and lightweight everyday comfort in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-04.jpg",
+      "metaTitle": "Vogue Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Get Vogue eyewear in Mississauga at Smart Opticals. Stop by today to find stylish, modern frames that match your look.",
+      "status": "published",
+      "sortOrder": 21,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Vogue Eyewear Mississauga</h2>\n      <p>Vogue Eyewear is contemporary fashion for the young, open-minded, and fashion-conscious, bringing the most exciting new trends to life with up-to-date style. With stylish designs and bright colours, it suits many tastes while providing dependable quality for both prescription glasses and sunglasses.</p>\n      <h3>Why Choose Vogue Eyewear</h3>\n      <ul>\n        <li>Stylish and trendy designs</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Variety of sizes and colours</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>As suitable for everyday wear as it is for special occasions</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Vogue frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Vogue Eyewear",
+        "heroHeading": "Vogue Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Vogue Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Vogue frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Vogue frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Vogue frames?",
+            "answer": "Absolutely. We fit Vogue frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Vogue glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-versace",
+      "slug": "designer-eyeglasses-mississauga/versace-eyewear-mississauga",
+      "title": "Versace Eyewear Mississauga",
+      "subtitle": "Bold Italian luxury featuring iconic Medusa emblems and Greek key detailing at Smart Opticals Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-05.jpg",
+      "metaTitle": "Versace Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Versace eyewear in Mississauga at Smart Opticals. Visit today to find statement frames that elevate your style.",
+      "status": "published",
+      "sortOrder": 22,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Versace Eyewear Mississauga</h2>\n      <p>Versace eyewear showcases the bold luxury and unmistakable Italian style that have become iconic around the world. Featuring signature details such as the Medusa emblem and Greek key motifs, these frames blend maximal luxury with modern confidence and precision optical craftsmanship.</p>\n      <h3>Why Choose Versace Eyewear</h3>\n      <ul>\n        <li>Iconic Medusa and Greek key elements</li>\n        <li>Luxurious and fashion-forward designs</li>\n        <li>Durable, high-quality materials</li>\n        <li>UV-protective lenses</li>\n        <li>Great for making a statement with any outfit</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Versace frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Versace Eyewear",
+        "heroHeading": "Versace Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Versace Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Versace frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Versace frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Versace frames?",
+            "answer": "Absolutely. We fit Versace frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Versace glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-tom-ford",
+      "slug": "designer-eyeglasses-mississauga/tom-ford-eyewear-mississauga",
+      "title": "Tom Ford Eyewear Mississauga",
+      "subtitle": "Architectural silhouettes, signature T-bar detailing, and modern luxury fitted by our Mississauga opticians.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Tom Ford Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Get Tom Ford eyewear in Mississauga at Smart Opticals. Book your visit today and find bold, luxury frames with expert guidance.",
+      "status": "published",
+      "sortOrder": 23,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Tom Ford Eyewear Mississauga</h2>\n      <p>Tom Ford eyewear meets the cutting edge of modernity while retaining timeless luxury, with a subtle and confident style. With its signature T-shaped metal inserts and sleek silhouettes, every pair exudes sophistication. Designed with careful attention to detail, Tom Ford frames deliver unmatched comfort and bold presence.</p>\n      <h3>Why Choose Tom Ford Eyewear</h3>\n      <ul>\n        <li>Signature T-bar detailing</li>\n        <li>Sleek, minimalist designs</li>\n        <li>Premium quality materials</li>\n        <li>Polarized and UV-protective lenses</li>\n        <li>Great for a smart, suave look</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Tom Ford frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Tom Ford Eyewear",
+        "heroHeading": "Tom Ford Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Tom Ford Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Tom Ford frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Tom Ford frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Tom Ford frames?",
+            "answer": "Absolutely. We fit Tom Ford frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Tom Ford glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-skechers",
+      "slug": "designer-eyeglasses-mississauga/skechers-eyewear-mississauga",
+      "title": "Skechers Eyewear Mississauga",
+      "subtitle": "Lightweight, durable, and sporty-casual frames built for all-day comfort in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-03.jpg",
+      "metaTitle": "Skechers Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Skechers eyewear in Mississauga at Smart Opticals. Visit us to find lightweight, comfortable frames that suit your everyday style.",
+      "status": "published",
+      "sortOrder": 24,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Skechers Eyewear Mississauga</h2>\n      <p>Skechers eyewear focuses on detail, design, and fit to offer stylish and comfortable eyewear for everyday wear. Lightweight and durable for daily routines, these glasses are designed with both practicality and longevity in mind—offering contemporary shapes and vibrant colours for active, fast-paced living.</p>\n      <h3>Why Choose Skechers Eyewear</h3>\n      <ul>\n        <li>Lightweight and durable frames</li>\n        <li>Sporty and casual designs</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Available in a variety of colours and styles</li>\n        <li>Impact-resistant lenses with UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Skechers frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Skechers Eyewear",
+        "heroHeading": "Skechers Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Skechers Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Skechers frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Skechers frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Skechers frames?",
+            "answer": "Absolutely. We fit Skechers frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Skechers glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-ray-ban",
+      "slug": "designer-eyeglasses-mississauga/ray-ban-eyewear-mississauga",
+      "title": "Ray-Ban Eyewear Mississauga",
+      "subtitle": "Iconic Aviator, Wayfarer, Clubmaster, and Round frames with authentic prescription and sun lenses.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Ray-Ban Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Ray-Ban eyewear in Mississauga at Smart Opticals. Visit today to find classic styles with expert fitting and personalized service.",
+      "status": "published",
+      "sortOrder": 25,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Ray-Ban Eyewear Mississauga</h2>\n      <p>Iconic style and classic design are the hallmarks of Ray-Ban eyewear. Renowned for timeless silhouettes such as Aviator, Wayfarer, Clubmaster, and Round, Ray-Ban crafts frames with premium materials to provide lasting comfort and unmistakable character for every face shape and lifestyle.</p>\n      <h3>Why Choose Ray-Ban Eyewear</h3>\n      <ul>\n        <li>Classics such as Aviator, Wayfarer, and Clubmaster</li>\n        <li>Durable, high-quality materials</li>\n        <li>Crystal-clear, UV-protective lenses</li>\n        <li>Versatile designs for any occasion</li>\n        <li>An icon of individualism and timeless design</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Ray-Ban Eyewear",
+        "heroHeading": "Ray-Ban Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Ray-Ban Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Ray-Ban frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Ray-Ban frames?",
+            "answer": "Absolutely. We fit Ray-Ban frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Ray-Ban glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-prada",
+      "slug": "designer-eyeglasses-mississauga/prada-eyewear-mississauga",
+      "title": "Prada Eyewear Mississauga",
+      "subtitle": "Sleek Italian minimalism, refined finishes, and distinctive fashion-forward frames at Smart Opticals.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Prada Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Prada eyewear in Mississauga at Smart Opticals. Get premium designer frames with expert fitting for comfort, style and everyday wear.",
+      "status": "published",
+      "sortOrder": 26,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Prada Eyewear Mississauga</h2>\n      <p>Prada glasses offer elegance with refined architectural lines, featuring sophisticated details and a contemporary look. Approachable for everyday wear yet unmistakably high fashion, Prada combines classic Italian heritage with daring modern proportions for those who value quality and design.</p>\n      <h3>Why Choose Prada Eyewear</h3>\n      <ul>\n        <li>Sleek, minimalist silhouettes</li>\n        <li>Luxurious materials and finishes</li>\n        <li>Distinctive, fashion-forward designs</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>Ideal for elegant, contemporary style</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Prada frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Prada Eyewear",
+        "heroHeading": "Prada Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Prada Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Prada frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Prada frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Prada frames?",
+            "answer": "Absolutely. We fit Prada frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Prada glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-polo",
+      "slug": "designer-eyeglasses-mississauga/polo-eyewear-mississauga",
+      "title": "POLO Eyewear Mississauga",
+      "subtitle": "Classic American heritage, refined profiles, and comfortable everyday sophistication.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-03.jpg",
+      "metaTitle": "POLO Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Buy POLO eyewear in Mississauga at Smart Opticals. We offer stylish Polo frames with comfortable designs and expert guidance to help you find the right fit.",
+      "status": "published",
+      "sortOrder": 27,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>POLO Eyewear Mississauga</h2>\n      <p>POLO eyeglasses express the classic American look of tailored elegance and relaxed style. The clean, refined profile and signature detailing of each pair embody the iconic sensibility of Polo Ralph Lauren—engineered for effortless transition from casual weekends to business attire.</p>\n      <h3>Why Choose POLO Eyewear</h3>\n      <ul>\n        <li>Classic and preppy designs</li>\n        <li>Durable and lightweight materials</li>\n        <li>Comfortable fit for daily wear</li>\n        <li>Subtle logo detailing</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic POLO frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "POLO Eyewear",
+        "heroHeading": "POLO Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About POLO Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your POLO frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every POLO frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into POLO frames?",
+            "answer": "Absolutely. We fit POLO frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for POLO glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-oakley",
+      "slug": "designer-eyeglasses-mississauga/oakley-eyewear-mississauga",
+      "title": "Oakley Eyewear Mississauga",
+      "subtitle": "High-contrast Prizm lens technology, impact resistance, and athletic precision in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Oakley Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Looking for Oakley eyewear in Mississauga? Visit Smart Opticals for stylish Oakley frames, sunglasses, and expert eye care services.",
+      "status": "published",
+      "sortOrder": 28,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Oakley Eyewear Mississauga</h2>\n      <p>Oakley eyewear is known for high-contrast styling and award-winning optical engineering built for performance. With bold athletic silhouettes and crystal-clear optics optimized for protection, every Oakley frame provides a secure, lightweight fit for sport, driving, and everyday wear.</p>\n      <h3>Why Choose Oakley Eyewear</h3>\n      <ul>\n        <li>High-performance Prizm lens technology</li>\n        <li>Durable, impact-resistant materials</li>\n        <li>Sporty, aerodynamic designs</li>\n        <li>Secure and comfortable fit</li>\n        <li>Optimal clarity and UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Oakley frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Oakley Eyewear",
+        "heroHeading": "Oakley Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Oakley Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Oakley frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Oakley frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Oakley frames?",
+            "answer": "Absolutely. We fit Oakley frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Oakley glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-guess",
+      "slug": "designer-eyeglasses-mississauga/guess-eyewear-mississauga",
+      "title": "GUESS Eyewear Mississauga",
+      "subtitle": "Glamorous silhouettes, metallic accents, and trend-setting eyewear for everyday confidence.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-04.jpg",
+      "metaTitle": "GUESS Eyewear Mississauga | Latest Collection – Smart Opticals",
+      "metaDescription": "Shop premium GUESS eyewear in Mississauga at Smart Opticals. We have latest GUESS collections of glasses & sunglasses.",
+      "status": "published",
+      "sortOrder": 29,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>GUESS Eyewear Mississauga</h2>\n      <p>GUESS eyewear combines modern fashion with a polished look and feel that stays on trend. Renowned for sleek silhouettes and signature metallic trim, the collection offers everything from subtle everyday sophistication to bold statement frames.</p>\n      <h3>Why Choose GUESS Eyewear</h3>\n      <ul>\n        <li>Fashionable styles with signature logo and metallic trim</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Vibrant colour and pattern options</li>\n        <li>Perfect for fashion-forward everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic GUESS frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "GUESS Eyewear",
+        "heroHeading": "GUESS Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About GUESS Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your GUESS frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every GUESS frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into GUESS frames?",
+            "answer": "Absolutely. We fit GUESS frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for GUESS glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-coach",
+      "slug": "designer-eyeglasses-mississauga/coach-eyewear-mississauga",
+      "title": "Coach Eyewear Mississauga",
+      "subtitle": "100% authentic Coach optical frames and sunglasses with timeless New York craftsmanship.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-05.jpg",
+      "metaTitle": "Buy Coach Eyewear in Mississauga | Smart Opticals",
+      "metaDescription": "Get 100% authentic Coach eyewear in Mississauga at Smart Opticals. Genuine frames, premium quality & unbeatable service.",
+      "status": "published",
+      "sortOrder": 30,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Coach Eyewear Mississauga</h2>\n      <p>Coach eyewear appeals to those who appreciate enduring product quality, feminine and classic detailing, and effortless wearability. Each pair reflects Coach’s signature New York heritage—blending timeless shapes with refined modern accents for comfortable all-day wear.</p>\n      <h3>Why Choose Coach Eyewear</h3>\n      <ul>\n        <li>Elegant and timeless designs</li>\n        <li>Signature logo and refined detailing</li>\n        <li>High-quality, durable materials</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Coach frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Coach Eyewear",
+        "heroHeading": "Coach Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Coach Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Coach frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Coach frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Coach frames?",
+            "answer": "Absolutely. We fit Coach frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Coach glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-burberry",
+      "slug": "designer-eyeglasses-mississauga/burberry-eyewear-mississauga",
+      "title": "Burberry Eyewear Mississauga",
+      "subtitle": "Classic British heritage, signature check detailing, and bespoke optical fitting in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Buy Burberry Eyewear in Mississauga | Smart Opticals",
+      "metaDescription": "Looking for genuine Burberry eyewear in Mississauga? Smart Opticals stocks the latest collections — glasses & sunglasses. Visit us today.",
+      "status": "published",
+      "sortOrder": 31,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Burberry Eyewear Mississauga</h2>\n      <p>Burberry eyewear represents refined British design with a modern edge. Every pair mirrors the house’s long heritage and skilled craftsmanship, featuring signature details including the iconic Burberry check and discreet logo temples paired with premium acetate and metal frames.</p>\n      <h3>Why Choose Burberry Eyewear</h3>\n      <ul>\n        <li>Iconic Burberry check detailing</li>\n        <li>Sophisticated and classic designs</li>\n        <li>Premium quality materials</li>\n        <li>Comfortable and durable frames</li>\n        <li>Perfect for elegant, everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Burberry frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Burberry Eyewear",
+        "heroHeading": "Burberry Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Burberry Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Burberry frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Burberry frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Burberry frames?",
+            "answer": "Absolutely. We fit Burberry frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Burberry glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-gucci",
+      "slug": "designer-eyeglasses-mississauga/gucci-eyewear-mississauga",
+      "title": "Gucci Eyewear Mississauga",
+      "subtitle": "Eclectic Italian couture, bold silhouettes, and signature house detailing at Smart Opticals.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Gucci Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Explore authentic Gucci eyeglasses and sunglasses in Mississauga at Smart Opticals with custom prescription lenses and expert fitting.",
+      "status": "published",
+      "sortOrder": 32,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Gucci Eyewear Mississauga</h2>\n      <p>Gucci eyewear brings unmistakable Italian luxury and expressive contemporary style to everyday vision. From refined tortoise acetates to statement geometric frames with iconic house accents, our opticians help pair your Gucci frame with ultra-thin, anti-reflective, or sun prescription lenses.</p>\n      <h3>Why Choose Gucci Eyewear</h3>\n      <ul>\n        <li>Signature Italian couture aesthetics</li>\n        <li>Premium acetate and lightweight metal frames</li>\n        <li>Compatible with single-vision, progressive, and sun lenses</li>\n        <li>Expert frame adjustment and styling in Mississauga</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Gucci frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Gucci Eyewear",
+        "heroHeading": "Gucci Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Gucci Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Gucci frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Gucci frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Gucci frames?",
+            "answer": "Absolutely. We fit Gucci frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Gucci glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-ray-ban-meta",
+      "slug": "designer-eyeglasses-mississauga/ray-ban-meta-glasses-mississauga",
+      "title": "Ray-Ban Meta Glasses Mississauga",
+      "subtitle": "Iconic Ray-Ban style meets Meta AI, 12 MP hands-free camera, open-ear audio, and prescription lens options.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Ray-Ban Meta Glasses Mississauga | Smart Opticals",
+      "metaDescription": "Buy Ray-Ban Meta glasses in Mississauga at Smart Opticals. Visit today to explore smart features and get expert help choosing your pair.",
+      "status": "published",
+      "sortOrder": 33,
+      "createdAt": "2026-12-22T14:18:58.568Z",
+      "updatedAt": "2026-12-22T14:18:58.568Z",
+      "htmlContent": "\n      <h2>Ray-Ban Meta Glasses Mississauga</h2>\n      <p>Ray-Ban Meta Glasses combine iconic style with cutting-edge smart technology. Designed in collaboration with Meta, these glasses feature a built-in 12 MP camera, open-ear speakers, and voice control powered by Meta AI. Capture photos and 1080p videos hands-free, stream music, take calls, and get real-time information or translations—all with lightweight comfort and prescription, polarized, or Transitions® lens options.</p>\n      <h3>Key Features of Ray-Ban Meta Glasses</h3>\n      <ul>\n        <li>12 MP Camera & 1080p Video – Capture high-quality photos and videos hands-free.</li>\n        <li>Meta AI Integration – Get real-time answers, translations, and object recognition with voice commands.</li>\n        <li>Open-Ear Audio – Listen to music, take calls, and hear notifications without blocking ambient sound.</li>\n        <li>Touch & Voice Controls – Easily manage features with simple gestures or “Hey Meta” commands.</li>\n        <li>All-Day Battery Life – Up to 4 hours on a single charge, with 32 extra hours via the charging case.</li>\n        <li>Prescription & Lens Options – Customize with polarized, Transitions®, or prescription lenses.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban Meta frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Ray-Ban Meta Eyewear",
+        "heroHeading": "Ray-Ban Meta Glasses Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Ray-Ban Meta Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Ray-Ban Meta frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban Meta frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Ray-Ban Meta frames?",
+            "answer": "Absolutely. We fit Ray-Ban Meta frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Ray-Ban Meta glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-loc-churchill-meadows",
+      "slug": "optical-store-churchill-meadows",
+      "title": "Optical Store in Churchill Meadows",
+      "subtitle": "Eye Exams, Glasses and Contact Lenses in One Convenient Place",
+      "category": "locations",
+      "heroImage": "/images/site/eye-clinic.jpg",
+      "metaTitle": "Optical Store in Churchill Meadows | Smart Opticals",
+      "metaDescription": "Find an optical store in Churchill Meadows for eye exams, glasses, contact lenses and stylish eyewear. Visit Smart Opticals for quality vision care.",
+      "status": "published",
+      "sortOrder": 40,
+      "createdAt": "2026-12-23T08:03:06.849Z",
+      "updatedAt": "2026-12-23T08:03:06.849Z",
+      "htmlContent": "<p>From children&#8217;s eye care to eyewear for adults and seniors, our team provides services and guidance based on individual vision needs. You can also browse different frame styles, lens options, and contact lenses with support from our experienced team.</p>\n<h3>Your Nearby Destination for Vision Care</h3>\n<p>Keeping up with regular eye care is an important part of looking after your vision. Having an optical store that offers both eye examinations and eyewear makes it easier to manage your needs in one visit.</p>\n<p>Our Britannia Road West location serves patients from Churchill Meadows and nearby Mississauga neighbourhoods. You can visit us for routine eye examinations, prescription eyewear, contact lenses, sunglasses, and help selecting frames that suit your prescription and lifestyle.</p>\n<h2>Vision Care for Children, Adults and Seniors</h2>\n<p>Everyone&#8217;s eyesight is different, and vision requirements can change over the years. Our services are designed to accommodate patients at different stages of life.</p>\n<h3><b>Eye Care for Children</b></h3>\n<p>A child&#8217;s vision can change as they grow. Regular eye examinations can help assess developing eyesight and identify vision concerns that may affect school, reading, or other activities. If glasses are recommended, we can also help you find comfortable and practical frames.</p>\n<h3><b>Options for Teens</b></h3>\n<p>Students spend time reading, studying, using digital devices, playing sports, and taking part in social activities. Prescription glasses and contact lenses can provide different solutions depending on individual needs and preferences.</p>\n<h3><b>Vision Services for Adults</b></h3>\n<p>Work, commuting, driving, computer use, reading, and hobbies can all influence the type of eyewear you need. We can help you choose glasses or contact lenses that fit your prescription and daily routine.</p>\n<h3><b>Eye Care for Seniors</b></h3>\n<p>Vision can change with age and may affect activities such as reading, driving, or seeing clearly at different distances. Regular examinations and suitable eyewear can help address changing visual requirements.</p>\n<h2>Get More Value From Your Insurance Benefits</h2>\n<p>We offer direct billing with several major insurance providers to help simplify the payment process for eligible services and purchases.</p>\n<p>Our eyewear selection includes:</p>\n<ul><li>Prescription glasses</li><li>Reading glasses</li><li>Prescription sunglasses</li><li>Safety eyewear</li><li>Blue-light lens options</li><li>Frames in a variety of shapes and sizes</li></ul>\n<p>Our team can help you compare different choices based on your prescription, frame fit, comfort, appearance, and everyday requirements.</p>\n<p>You may need lightweight glasses for long workdays, durable frames for a child, or a stylish pair that works with your everyday wardrobe. We can help you look at different options and narrow down the choices based on what matters most to you.</p>\n<p>Instead of choosing a frame based only on appearance, our team can help you consider how it fits, feels, and works with your prescription.</p>\n<p><b>Daily Disposable Lenses</b></p>\n<p>A convenient choice for patients who prefer a fresh pair of lenses each day.</p>\n<p><b>Bi-Weekly Lenses</b></p>\n<p>These lenses are replaced every two weeks according to the recommended wearing and replacement schedule.</p>\n<p><b>Monthly Lenses</b></p>\n<p>A monthly replacement option for patients who prefer this type of contact lens routine.</p>\n<p><b>Toric Lenses</b></p>\n<p>Designed to provide vision correction for patients with astigmatism and other specific prescription requirements.</p>\n<p><b>Multifocal Lenses</b></p>\n<p>These lenses can correct at multiple distances for suitable patients who require multifocal vision correction.</p>\n<p>If you are trying contact lenses for the first time, our team can explain the available choices and guide proper use and care.</p>\n<p>Available eye care services include:</p>\n<p><b>Comprehensive Eye Exams</b><b> </b>Routine assessments to evaluate your vision and current visual needs.</p>\n<p><b>Children&#8217;s Eye Exams</b><b> </b>Eye examinations focused on the vision needs of younger patients.</p>\n<p><b>Senior Eye Exams</b><b> </b>Vision assessments that take age-related changes into consideration.</p>\n<p><b>Diabetic Eye Exams</b><b> </b>Eye examinations for patients managing diabetes.</p>\n<p><b>Contact Lens Exams</b><b> </b>Assessments for people who currently wear contact lenses or are considering them.</p>\n<p>If you have noticed blurry vision, difficulty focusing, or changes in how you see, speak with our team about arranging an eye examination.</p>\n<h3><b>What Makes Our Optical Store a Convenient Choice?</b></h3>\n<p>Choosing an optical store is about more than finding a place to purchase glasses. You want access to eye care, eyewear choices, and assistance when you need it.</p>\n<p><b>Services for the Entire Family</b></p>\n<p>Eye examinations and eyewear options are available for children, teens, adults, and seniors.</p>\n<p><b>Eye Care and Eyewear Together</b></p>\n<p>You can arrange an eye examination and then explore frames, lenses, or contact lenses based on your vision needs.</p>\n<p><b>Assistance With Eyewear Selection</b></p>\n<p>Our team can help you compare frames and lens choices by considering fit, comfort, prescription requirements, lifestyle, and personal taste.</p>\n<p><b>Multiple Contact Lens Choices</b></p>\n<p>Daily, bi-weekly, monthly, toric, and multifocal lenses are available for different vision correction needs.</p>\n<p><b>Recognized Brands</b></p>\n<p>Browse eyewear collections from established brands and find frames in styles that suit your preferences.</p>\n<p><b>Direct Billing</b></p>\n<p>Direct billing is available with several major insurance providers for eligible services and purchases, subject to your individual plan.</p>\n<p>We offer daily, bi-weekly, monthly, toric, and multifocal contact lens options. Your prescription and visual needs will help determine the most appropriate choice.</p>\n<p>You can contact our team to arrange an eye examination or discuss your eyewear needs. We can also answer questions before your visit.</p>\n<h2>Take Care of Your Vision With the Right Support</h2>\n<p>Good eyewear starts with understanding your vision needs. From routine eye examinations and children&#8217;s vision care to prescription glasses, sunglasses, and contact lenses, our team is here to help you make informed choices.</p>\n<p>If you&#8217;re looking for an optical store near Churchill Meadows, visit us on Britannia Road West for professional eye care and eyewear options for the whole family.</p>",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "editorial",
+          "practice",
+          "brands",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Churchill Meadows · Mississauga",
+        "heroHeading": "Optical Store in Churchill Meadows",
+        "summaryBullets": [
+          "Comprehensive Eye Exams",
+          "Designer Eyewear & Contacts",
+          "Direct Insurance Billing"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "Serving Churchill Meadows",
+        "featureHeading": "Why Churchill Meadows families choose Smart Opticals",
+        "featureCards": [
+          {
+            "title": "Eye Care for Every Age",
+            "desc": "Unhurried eye exams for children, teens, adults, and seniors—all under one welcoming roof."
+          },
+          {
+            "title": "Prescription Glasses & Sun",
+            "desc": "Custom single-vision, progressive, high-index, blue-light, and polarized sun lenses fitted with care."
+          },
+          {
+            "title": "Contact Lens Fittings",
+            "desc": "Daily, bi-weekly, monthly, toric, and multifocal lenses tailored to your eyes and routine."
+          },
+          {
+            "title": "Direct Insurance Billing",
+            "desc": "Seamless direct billing with Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life & RBC."
+          }
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore Designer Eyewear Collections",
+        "editorialEyebrow": "Churchill Meadows Optical Guide",
+        "editorialHeading": "Optical Store in Churchill Meadows",
+        "faqs": [
+          {
+            "question": "Do you offer children's eye exams near Churchill Meadows?",
+            "answer": "Yes. Children's eye examinations are available, along with frame and lens options for younger patients."
+          },
+          {
+            "question": "Can I get prescription glasses and sunglasses fitted after my exam?",
+            "answer": "Yes. After your examination, you can browse prescription frames and lens options based on your updated prescription and personal requirements."
+          },
+          {
+            "question": "What contact lens options do you carry for Churchill Meadows patients?",
+            "answer": "Yes. Direct billing is available with several major insurance providers for eligible services and purchases. Coverage depends on your specific insurance plan."
+          },
+          {
+            "question": "Do you offer direct insurance billing?",
+            "answer": "Yes. Our team can help you compare frame sizes, shapes, fits, and styles while considering your prescription and comfort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-loc-meadowvale",
+      "slug": "optical-store-meadowvale",
+      "title": "Optical Store in Meadowvale",
+      "subtitle": "Comprehensive Eye Exams, Designer Frames & Contact Lenses Near Meadowvale",
+      "category": "locations",
+      "heroImage": "/images/gallery/gallery-01.jpg",
+      "metaTitle": "Optical Store in Meadowvale | Smart Opticals",
+      "metaDescription": "Find an optical store in Meadowvale for eye exams, glasses, contact lenses and stylish eyewear. Visit Smart Opticals for quality vision care.",
+      "status": "published",
+      "sortOrder": 41,
+      "createdAt": "2026-12-23T08:03:06.849Z",
+      "updatedAt": "2026-12-23T08:03:06.849Z",
+      "htmlContent": "<p>Our team can assist with routine eye care, children&#8217;s vision needs, prescription eyewear, sunglasses, and contact lenses. If you are replacing an old pair of glasses or choosing eyewear for the first time, we can help you find an option that fits comfortably and works for your everyday routine.</p>\n<h3>Convenient Eye Care Near Meadowvale</h3>\n<p>Finding the right optical store can make routine vision care much easier. Having access to eye exams, eyewear, and professional guidance in one place means you can take care of different vision needs without visiting multiple locations.</p>\n<p>Smart Opticals welcomes patients from Meadowvale and nearby Mississauga neighbourhoods. Our services include comprehensive eye exams, prescription glasses, contact lenses, sunglasses, and frame selection.</p>\n<p>From checking your current vision to choosing eyewear after your appointment, our team can support you through the process.</p>\n<h2>Vision Services Designed Around Your Needs</h2>\n<p>Good vision care can look different at every stage of life. A child&#8217;s developing eyesight, an adult&#8217;s changing prescription, and the vision needs of an older adult may require different considerations.</p>\n<p>Our optical store provides eye care and eyewear options for the entire family.</p>\n<h3>Children's Vision Care</h3>\n<p>Children may not always recognize or communicate that they are having difficulty seeing. Routine eye exams can help assess vision as it develops. If glasses are recommended, we can help you find comfortable frames that are appropriate for your child&#8217;s age and daily activities.</p>\n<h3>Eyewear for Students and Teens</h3>\n<p>Schoolwork, digital devices, sports, and other activities can all influence eyewear choices. We offer prescription glasses and contact lens options for teens and young adults, along with a range of frame styles to suit different preferences.</p>\n<h3>Everyday Eye Care for Adults</h3>\n<p>Your vision needs may be connected to work, driving, reading, computer use, or other daily tasks. Our team can help you review eyewear choices based on your prescription and how you use your vision throughout the day.</p>\n<p>Vision changes can affect activities such as reading, driving, shopping, and using digital devices. Regular eye care and appropriate eyewear can help you stay comfortable and confident during everyday activities.</p>\n<h2>Insurance Providers We Work With</h2>\n<p>Coverage and reimbursement limits vary by individual insurance plan. Our team can help you understand the direct billing process and answer questions about using your available benefits at our store.</p>\n<p>At Smart Opticals, you can browse options such as:</p>\n<ul><li>Prescription eyewear</li><li>Reading glasses</li><li>Prescription sunglasses</li><li>Safety glasses</li><li>Blue-light lens options</li><li>Frames in different shapes, sizes, and styles</li></ul>\n<p>Our team can help you narrow down your choices according to your prescription, preferred appearance, comfort requirements, and everyday routine.</p>\n<p>We can help you consider important details such as:</p>\n<ul><li>Frame width and size</li><li>Fit around the nose and ears</li><li>Lens requirements</li><li>Face shape</li><li>Comfort</li><li>Daily activities</li><li>Personal style</li></ul>\n<p>You might be searching for a lightweight pair for work, durable glasses for a child, or a more distinctive style for everyday wear. Our team can help you compare your options before making a decision.</p>\n<p>Our team can help you consider important details such as:</p>\n<p><b>Fit</b><b> </b>A properly fitted frame should sit comfortably without constant adjustment.</p>\n<p><b>Size</b><b> </b>The frame should work well with your face and prescription.</p>\n<p><b>Style</b><b> </b>Choose a shape and design that matches your personal preference.</p>\n<p><b>Lifestyle</b><b> </b>Your work, school, driving, hobbies, and daily routine can all influence the type of eyewear that works best for you.</p>\n<p>You can compare different options in person and get guidance before making your selection.</p>\n<p>Smart Opticals offers:</p>\n<p><b>Comprehensive Eye Examinations</b><b> </b>Routine assessments for your overall vision and current visual requirements.</p>\n<p><b>Eye Exams for Children</b><b> </b>Vision assessments designed around the needs of growing children.</p>\n<p><b>Senior Eye Examinations</b><b> </b>Eye care that considers vision changes commonly associated with aging.</p>\n<p><b>Diabetic Eye Examinations</b><b> </b>Eye exams for patients living with diabetes as part of their ongoing vision care.</p>\n<p><b>Contact Lens Assessments</b><b> </b>Professional assessment and guidance for current and prospective contact lens wearers.</p>\n<p>If you have noticed a change in your eyesight or it has been a while since your last examination, contact our team to arrange an appointment.</p>\n<h3><b>Why Meadowvale Customers Visit Smart Opticals</b></h3>\n<p>Finding an optical store you can return to for ongoing eye care and eyewear needs can make managing your vision simpler.</p>\n<p>Smart Opticals combines professional eye care with a selection of eyewear and contact lens options, allowing patients to take care of multiple vision needs in one location.</p>\n<p><b>Services for Different Age Groups</b></p>\n<p>Our eye care and eyewear services are available for children, teenagers, adults, and seniors.</p>\n<p><b>Professional Eyewear Assistance</b></p>\n<p>Our team can help you compare frames and lenses while considering your prescription, comfort, lifestyle, and preferences.</p>\n<p><b>Glasses and Contact Lenses</b></p>\n<p>From prescription glasses and sunglasses to different contact lens types, we offer choices for a variety of visual requirements.</p>\n<p><b>Convenient Location</b></p>\n<p>Our Britannia Road West location is convenient for Meadowvale residents and customers from nearby Mississauga communities.</p>\n<p><b>Brand Selection</b></p>\n<p>Browse collections from recognized eyewear brands and find styles that fit your individual preferences.</p>\n<p><b>Direct Billing Available</b></p>\n<p>We offer direct billing with several major insurance providers for eligible services and purchases, subject to your individual plan coverage.</p>\n<p>You can choose from prescription glasses, reading glasses, prescription sunglasses, safety eyewear, and different frame styles and sizes. Lens options can be selected according to your prescription and visual requirements.</p>\n<p>We offer daily, bi-weekly, monthly, toric, and multifocal contact lenses. The most suitable option depends on your prescription, vision requirements, and lifestyle.</p>\n<p>We offer direct billing with several major insurance providers. Coverage differs between plans, so our team can help you with the direct billing process for eligible services and purchases.</p>\n<p>You can contact us to schedule an eye exam. Our team can help you choose an appointment that suits your needs and answer questions before your visit.</p>\n<h2>Make Your Next Vision Appointment Simple</h2>\n<p>From routine eye exams to selecting new glasses or contact lenses, we offer vision care and eyewear services for Meadowvale customers and families.</p>\n<p>If you are searching for an optical store near Meadowvale, visit us for comprehensive eye exams, prescription eyewear, sunglasses, contact lenses, and assistance choosing the right options for your vision and lifestyle.</p>",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "editorial",
+          "practice",
+          "brands",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Meadowvale · Mississauga",
+        "heroHeading": "Optical Store in Meadowvale",
+        "summaryBullets": [
+          "Comprehensive Eye Exams",
+          "Designer Eyewear & Contacts",
+          "Direct Insurance Billing"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "Serving Meadowvale",
+        "featureHeading": "Why Meadowvale families choose Smart Opticals",
+        "featureCards": [
+          {
+            "title": "Eye Care for Every Age",
+            "desc": "Unhurried eye exams for children, teens, adults, and seniors—all under one welcoming roof."
+          },
+          {
+            "title": "Prescription Glasses & Sun",
+            "desc": "Custom single-vision, progressive, high-index, blue-light, and polarized sun lenses fitted with care."
+          },
+          {
+            "title": "Contact Lens Fittings",
+            "desc": "Daily, bi-weekly, monthly, toric, and multifocal lenses tailored to your eyes and routine."
+          },
+          {
+            "title": "Direct Insurance Billing",
+            "desc": "Seamless direct billing with Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life & RBC."
+          }
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore Designer Eyewear Collections",
+        "editorialEyebrow": "Meadowvale Optical Guide",
+        "editorialHeading": "Optical Store in Meadowvale",
+        "faqs": [
+          {
+            "question": "Do you offer children's eye exams near Meadowvale?",
+            "answer": "Yes. We offer children's eye exams and eyewear options suitable for younger patients."
+          },
+          {
+            "question": "Can I get prescription glasses and sunglasses fitted after my exam?",
+            "answer": "Yes. Our team can help you compare frame shapes, sizes, fits, lens requirements, comfort, and styles to narrow down your options."
+          },
+          {
+            "question": "What contact lens options do you carry for Meadowvale patients?",
+            "answer": "Yes. We offer a selection of recognized eyewear brands with different frame styles and designs. Visit our brand pages to view individual collections."
+          },
+          {
+            "question": "Do you offer direct insurance billing?",
+            "answer": "Yes. We offer direct billing with several major Canadian insurance providers for eligible eye care services and eyewear purchases."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-loc-central-erin-mills",
+      "slug": "optical-store-central-erin-mills",
+      "title": "Optical Store Central Erin Mills",
+      "subtitle": "Eye Exams, Contact Lenses and Stylish Frames Near Central Erin Mills",
+      "category": "locations",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Optical Store Central Erin Mills | Smart Opticals",
+      "metaDescription": "Visit an optical store Central Erin Mills for eye exams, contact lenses and stylish frames. Get quality vision care at Smart Opticals.",
+      "status": "published",
+      "sortOrder": 42,
+      "createdAt": "2026-12-23T08:03:06.849Z",
+      "updatedAt": "2026-12-23T08:03:06.849Z",
+      "htmlContent": "<p>Serving customers from Central Erin Mills and nearby Mississauga communities, our store offers eye exams, prescription glasses, frames, contact lenses, and sunglasses for the whole family. Our team is available to help you from your eye exam through to selecting eyewear that feels comfortable and suits your everyday lifestyle.</p>\n<h2>We Offer Eye Care for Every Age </h2>\n<p>Your vision needs can change throughout life. Children may need eye exams as their vision develops, adults may need regular checks or updated prescriptions, and seniors may need eyewear suited to changing visual needs.</p>\n<p>Our eye care services include:</p>\n<ul><li>Comprehensive eye exams</li><li>Children&#8217;s eye exams</li><li>Senior eye exams</li><li>Diabetic eye exams</li><li>Contact lens exams</li></ul>\n<p>Whether you are booking an eye exam for yourself or your child, our team can help you choose the right next step for your vision care.</p>\n<h2>Insurance We Accept </h2>\n<p>Our eyewear options include:</p>\n<ul><li>Prescription glasses</li><li>Reading glasses</li><li>Prescription sunglasses</li><li>Safety eyewear</li><li>Blue-light lens options</li><li>Different frame styles and sizes</li></ul>\n<p>Need help choosing? Our team can help you compare frames based on fit, comfort, prescription requirements, lifestyle, and personal style.</p>\n<p>With a range of frame styles and sizes, you can find options suited to different ages, preferences, and vision needs.</p>\n<p>Our team can help you consider important details such as:</p>\n<p><b>Fit</b><b> </b>A properly fitted frame should sit comfortably without constant adjustment.</p>\n<p><b>Size</b><b> </b>The frame should work well with your face and prescription.</p>\n<p><b>Style</b><b> </b>Choose a shape and design that matches your personal preference.</p>\n<p><b>Lifestyle</b><b> </b>Your work, school, driving, hobbies, and daily routine can all influence the type of eyewear that works best for you.</p>\n<p>You can compare different options in person and get guidance before making your selection.</p>\n<p>Our contact lens options include:</p>\n<ul><li>Daily contact lenses</li><li>Bi-weekly contact lenses</li><li>Monthly contact lenses</li><li>Toric contact lenses</li><li>Multifocal contact lenses</li></ul>\n<p>If you are trying contact lenses for the first time or need to update your current lenses, our team can help you understand your available options.</p>\n<h3><b>Why Choose Us?</b></h3>\n<p>Finding the right optical store means having access to reliable eye care, quality eyewear, and helpful guidance in one convenient place.</p>\n<h3><b>Eye Care for All Ages</b></h3>\n<p>We provide eye exams and eyewear options for children, teens, adults, and seniors, helping families manage their vision needs at every stage of life.</p>\n<h3><b>A Wide Choice of Eyewear</b></h3>\n<p>You can choose from prescription glasses, stylish frames, reading glasses, prescription sunglasses, and other eyewear options to suit your vision and lifestyle.</p>\n<h3><b>Personalized Frame Guidance</b></h3>\n<p>Our team can help you select frames based on your prescription, face shape, comfort, lifestyle, and personal style, so you can feel confident in your choice.</p>\n<h3><b>Contact Lens Options</b></h3>\n<p>We offer different types of contact lenses, including daily, bi-weekly, monthly, toric, and multifocal options to suit different vision needs.</p>\n<h3><b>Recognized Eyewear Brands</b></h3>\n<p>Explore a selection of established eyewear brands with different frame styles and designs to match your personal preferences.</p>\n<h3><b>Direct Billing</b></h3>\n<p>We offer direct billing with several major insurance providers, making it easier to use your eligible vision benefits based on your individual insurance plan.</p>\n<h2>Ready for New Eyewear? </h2>\n<p>From your child’s first eye exam to finding comfortable glasses for everyday wear, we offer eye care and eyewear options for children, teens, adults, and seniors.</p>\n<p>If you’re looking for an optical store near Central Erin Mills, visit us for eye exams, prescription glasses, frames, contact lenses, sunglasses, and personalized guidance to help you find eyewear that suits your vision, lifestyle, and personal style.</p>",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "editorial",
+          "practice",
+          "brands",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Central Erin Mills · Mississauga",
+        "heroHeading": "Optical Store Central Erin Mills",
+        "summaryBullets": [
+          "Comprehensive Eye Exams",
+          "Designer Eyewear & Contacts",
+          "Direct Insurance Billing"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "Serving Central Erin Mills",
+        "featureHeading": "Why Central Erin Mills families choose Smart Opticals",
+        "featureCards": [
+          {
+            "title": "Eye Care for Every Age",
+            "desc": "Unhurried eye exams for children, teens, adults, and seniors—all under one welcoming roof."
+          },
+          {
+            "title": "Prescription Glasses & Sun",
+            "desc": "Custom single-vision, progressive, high-index, blue-light, and polarized sun lenses fitted with care."
+          },
+          {
+            "title": "Contact Lens Fittings",
+            "desc": "Daily, bi-weekly, monthly, toric, and multifocal lenses tailored to your eyes and routine."
+          },
+          {
+            "title": "Direct Insurance Billing",
+            "desc": "Seamless direct billing with Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life & RBC."
+          }
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore Designer Eyewear Collections",
+        "editorialEyebrow": "Central Erin Mills Optical Guide",
+        "editorialHeading": "Optical Store Central Erin Mills",
+        "faqs": [
+          {
+            "question": "Do you offer children's eye exams near Central Erin Mills?",
+            "answer": "Yes. Children's eye exams are available, along with eyewear options for younger patients."
+          },
+          {
+            "question": "Can I get prescription glasses and sunglasses fitted after my exam?",
+            "answer": "Yes. You can choose from prescription frames and lens options based on your vision needs, lifestyle, and preferences."
+          },
+          {
+            "question": "What contact lens options do you carry for Central Erin Mills patients?",
+            "answer": "Yes. Options include daily, bi-weekly, monthly, toric, and multifocal contact lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing?",
+            "answer": "Yes. Prescription sunglasses are available in different styles for customers who need vision correction outdoors."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-loc-streetsville",
+      "slug": "optical-store-streetsville",
+      "title": "Optical Store in Streetsville",
+      "subtitle": "Quality Vision Care, Prescription Eyewear & Contact Lenses Near Streetsville",
+      "category": "locations",
+      "heroImage": "/images/site/why-choose-us.jpg",
+      "metaTitle": "Optical Store in Streetsville | Smart Opticals",
+      "metaDescription": "Find an optical store in Streetsville for eye exams, eyewear, contact lenses and more. Visit Smart Opticals for quality vision care and stylish frames.",
+      "status": "published",
+      "sortOrder": 43,
+      "createdAt": "2026-12-23T08:03:06.849Z",
+      "updatedAt": "2026-12-23T08:03:06.849Z",
+      "htmlContent": "<p>Looking for an optical store near Streetsville for your next eye exam, new glasses, contact lenses, or sunglasses? Smart Opticals provides eye care and eyewear services for children, teens, adults, and seniors, all in one convenient location on Britannia Road West in Mississauga.</p>\n<h2>Comprehensive Eye Exams</h2>\n<h2>Children's Eye Exams</h2>\n<h2>Senior Eye Exams</h2>\n<h2>Diabetic Eye Exams</h2>\n<h2>Contact Lens Exams</h2>\n<p>At our store, you can choose from a variety of eyewear options, including:</p>\n<ul><li>Prescription glasses</li><li>Reading glasses</li><li>Prescription sunglasses</li><li>Safety eyewear</li><li>Blue-light lens options</li><li>Different frame styles and sizes</li></ul>\n<p>Our team can help you consider the frame size, fit, lens requirements, comfort, and style before you make your choice.</p>\n<p>The right frame can depend on more than its appearance. Your prescription, face shape, frame size, comfort, lifestyle, and personal preferences can all influence your choice.</p>\n<p>Looking for something simple for everyday wear? Need a professional frame for work? Shopping for your child? Prefer a bold style?</p>\n<p>Our team can help you compare different options and find frames that work for your vision, your comfort, and your style.</p>\n<h3><b>Daily Contact Lenses</b></h3>\n<p>A convenient option for people who prefer a fresh pair each day.</p>\n<h3><b>Bi-Weekly Contact Lenses</b></h3>\n<p>Designed for a two-week replacement schedule when recommended for your needs.</p>\n<h3><b>Monthly Contact Lenses</b></h3>\n<p>An option for those who prefer a monthly replacement routine.</p>\n<h3><b>Toric Contact Lenses</b></h3>\n<p>Designed for specific vision correction needs, including astigmatism.</p>\n<h3><b>Multifocal Contact Lenses</b></h3>\n<p>An option for people who need vision correction at different distances.</p>\n<p>If you&#8217;re new to contact lenses, our team can help you understand the available options and care requirements.</p>\n<h3><b>Eye Care for the Whole Family</b></h3>\n<p>We provide eye exams and eyewear options for children, teens, adults, and seniors, making it easier for every member of your family to access the care they need.</p>\n<h3><b>Eye Care &amp; Eyewear in One Place</b></h3>\n<p>You can book an eye exam, update your prescription, choose new frames, or explore contact lenses in one convenient location.</p>\n<h3><b>Help When Choosing Eyewear</b></h3>\n<p>Our team can guide you through different frame and lens options based on your prescription, comfort, lifestyle, and personal preferences.</p>\n<h3><b>A Variety of Eyewear Options</b></h3>\n<p>From prescription glasses and reading glasses to sunglasses, frames, and contact lenses, we offer options to suit different vision needs and everyday lifestyles.</p>\n<h3><b>Recognized Eyewear Brands</b></h3>\n<p>You can browse collections from established eyewear brands and find frame styles that match your personal taste and preferences.</p>\n<h3><b>Direct Billing</b></h3>\n<p>We offer direct billing with several major insurance providers, helping make eligible eye care and eyewear expenses more convenient to manage through your available benefits.</p>\n<h2>Your Vision Deserves the Right Care </h2>\n<p>From a child&#8217;s first eye exam to finding your next pair of glasses, we provide eye care and eyewear options for the whole family.</p>\n<p>If you&#8217;re looking for an optical store in Streetsville, visit us for eye exams, glasses, contact lenses, sunglasses, and personalized eyewear guidance.</p>",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "editorial",
+          "practice",
+          "brands",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Streetsville · Mississauga",
+        "heroHeading": "Optical Store in Streetsville",
+        "summaryBullets": [
+          "Comprehensive Eye Exams",
+          "Designer Eyewear & Contacts",
+          "Direct Insurance Billing"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "Serving Streetsville",
+        "featureHeading": "Why Streetsville families choose Smart Opticals",
+        "featureCards": [
+          {
+            "title": "Eye Care for Every Age",
+            "desc": "Unhurried eye exams for children, teens, adults, and seniors—all under one welcoming roof."
+          },
+          {
+            "title": "Prescription Glasses & Sun",
+            "desc": "Custom single-vision, progressive, high-index, blue-light, and polarized sun lenses fitted with care."
+          },
+          {
+            "title": "Contact Lens Fittings",
+            "desc": "Daily, bi-weekly, monthly, toric, and multifocal lenses tailored to your eyes and routine."
+          },
+          {
+            "title": "Direct Insurance Billing",
+            "desc": "Seamless direct billing with Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life & RBC."
+          }
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore Designer Eyewear Collections",
+        "editorialEyebrow": "Streetsville Optical Guide",
+        "editorialHeading": "Optical Store in Streetsville",
+        "faqs": [
+          {
+            "question": "Do you offer children's eye exams near Streetsville?",
+            "answer": "Yes, we provide prescription sunglasses with customized lens options such as single vision, bifocal, and progressive lenses to suit your vision needs and daily lifestyle."
+          },
+          {
+            "question": "Can I get prescription glasses and sunglasses fitted after my exam?",
+            "answer": "Yes, all our sunglasses come with 100% UV400 protection to help shield your eyes from harmful UVA and UVB rays."
+          },
+          {
+            "question": "What contact lens options do you carry for Streetsville patients?",
+            "answer": "Yes, we carry polarized sunglasses that reduce glare from reflective surfaces like roads and water, making them ideal for driving and outdoor activities."
+          },
+          {
+            "question": "Do you offer direct insurance billing?",
+            "answer": "Yes, we offer designer sunglasses from leading brands that combine modern style with high-quality lens technology and eye protection."
+          }
+        ]
+      }
     }
   ],
   "brands": [
@@ -749,283 +2062,83 @@
     },
     {
       "id": "b-5",
-      "name": "Dior",
+      "name": "Burberry",
       "category": "Luxury & Designer",
-      "tagline": "Parisian haute fashion",
+      "tagline": "Timeless British heritage",
       "featured": true,
       "sortOrder": 5
     },
     {
       "id": "b-6",
-      "name": "Fendi",
+      "name": "Armani",
       "category": "Luxury & Designer",
-      "tagline": "Roman craftsmanship & flair",
+      "tagline": "Refined Italian craftsmanship",
       "featured": true,
       "sortOrder": 6
     },
     {
       "id": "b-7",
-      "name": "Balenciaga",
+      "name": "Polo",
       "category": "Luxury & Designer",
-      "tagline": "Sculptural modern silhouettes",
-      "featured": true,
+      "tagline": "Classic American tailoring",
+      "featured": false,
       "sortOrder": 7
     },
     {
       "id": "b-8",
-      "name": "Burberry",
-      "category": "Luxury & Designer",
-      "tagline": "Timeless British heritage",
+      "name": "Ray-Ban",
+      "category": "Performance & Lifestyle",
+      "tagline": "Timeless Aviators & Wayfarers",
       "featured": true,
       "sortOrder": 8
     },
     {
       "id": "b-9",
-      "name": "Dolce & Gabbana",
-      "category": "Luxury & Designer",
-      "tagline": "Expressive Sicilian luxury",
+      "name": "Oakley",
+      "category": "Performance & Lifestyle",
+      "tagline": "Prizm sport optics & durability",
       "featured": true,
       "sortOrder": 9
     },
     {
       "id": "b-10",
-      "name": "Giorgio Armani",
-      "category": "Luxury & Designer",
-      "tagline": "Understated Italian refinement",
-      "featured": true,
+      "name": "Vogue",
+      "category": "Performance & Lifestyle",
+      "tagline": "Trend-forward everyday styles",
+      "featured": false,
       "sortOrder": 10
     },
     {
       "id": "b-11",
-      "name": "Emporio Armani",
-      "category": "Luxury & Designer",
-      "tagline": "Sleek urban sophistication",
+      "name": "Coach",
+      "category": "Performance & Lifestyle",
+      "tagline": "Modern American heritage",
       "featured": false,
       "sortOrder": 11
     },
     {
       "id": "b-12",
-      "name": "Bvlgari",
-      "category": "Luxury & Designer",
-      "tagline": "Jewel-inspired statement frames",
-      "featured": true,
-      "sortOrder": 12
-    },
-    {
-      "id": "b-13",
-      "name": "Cartier",
-      "category": "Luxury & Designer",
-      "tagline": "Maison of precious eyewear",
-      "featured": true,
-      "sortOrder": 13
-    },
-    {
-      "id": "b-14",
-      "name": "Fred",
-      "category": "Luxury & Designer",
-      "tagline": "French Riviera luxury craftsmanship",
-      "featured": false,
-      "sortOrder": 14
-    },
-    {
-      "id": "b-15",
-      "name": "Givenchy",
-      "category": "Luxury & Designer",
-      "tagline": "Sharp Parisian minimalism",
-      "featured": false,
-      "sortOrder": 15
-    },
-    {
-      "id": "b-16",
-      "name": "Jimmy Choo",
-      "category": "Luxury & Designer",
-      "tagline": "Red-carpet glamour & sparkle",
-      "featured": false,
-      "sortOrder": 16
-    },
-    {
-      "id": "b-17",
-      "name": "Kate Spade",
-      "category": "Luxury & Designer",
-      "tagline": "Playful New York chic",
-      "featured": false,
-      "sortOrder": 17
-    },
-    {
-      "id": "b-18",
-      "name": "Michael Kors",
-      "category": "Luxury & Designer",
-      "tagline": "Jet-set effortless polish",
-      "featured": false,
-      "sortOrder": 18
-    },
-    {
-      "id": "b-19",
-      "name": "Montblanc",
-      "category": "Luxury & Designer",
-      "tagline": "Precision European luxury",
-      "featured": true,
-      "sortOrder": 19
-    },
-    {
-      "id": "b-20",
-      "name": "Polo Ralph Lauren",
-      "category": "Luxury & Designer",
-      "tagline": "Classic American tailoring",
-      "featured": false,
-      "sortOrder": 20
-    },
-    {
-      "id": "b-21",
-      "name": "Salvatore Ferragamo",
-      "category": "Luxury & Designer",
-      "tagline": "Florentine artisanal beauty",
-      "featured": false,
-      "sortOrder": 21
-    },
-    {
-      "id": "b-22",
-      "name": "Tiffany & Co.",
-      "category": "Luxury & Designer",
-      "tagline": "Signature elegance & detail",
-      "featured": true,
-      "sortOrder": 22
-    },
-    {
-      "id": "b-23",
-      "name": "Yves Saint Laurent",
-      "category": "Luxury & Designer",
-      "tagline": "Iconic YSL Parisian edge",
-      "featured": true,
-      "sortOrder": 23
-    },
-    {
-      "id": "b-24",
-      "name": "DITA",
-      "category": "Luxury & Designer",
-      "tagline": "Handcrafted Japanese ultra-luxury",
-      "featured": true,
-      "sortOrder": 24
-    },
-    {
-      "id": "b-25",
-      "name": "Masunaga",
-      "category": "Luxury & Designer",
-      "tagline": "Heritage Fukui titanium artistry",
-      "featured": false,
-      "sortOrder": 25
-    },
-    {
-      "id": "b-26",
-      "name": "Cazal",
-      "category": "Luxury & Designer",
-      "tagline": "Legendary bold German design",
-      "featured": false,
-      "sortOrder": 26
-    },
-    {
-      "id": "b-27",
-      "name": "Kazuo Kawasaki",
-      "category": "Luxury & Designer",
-      "tagline": "Featherlight rimless innovation",
-      "featured": false,
-      "sortOrder": 27
-    },
-    {
-      "id": "b-28",
-      "name": "Ray-Ban",
-      "category": "Performance & Lifestyle",
-      "tagline": "Timeless Aviators & Wayfarers",
-      "featured": true,
-      "sortOrder": 28
-    },
-    {
-      "id": "b-29",
-      "name": "Oakley",
-      "category": "Performance & Lifestyle",
-      "tagline": "Prizm sport optics & durability",
-      "featured": true,
-      "sortOrder": 29
-    },
-    {
-      "id": "b-30",
-      "name": "Vogue Eyewear",
-      "category": "Performance & Lifestyle",
-      "tagline": "Trend-forward everyday styles",
-      "featured": false,
-      "sortOrder": 30
-    },
-    {
-      "id": "b-31",
-      "name": "Coach",
-      "category": "Performance & Lifestyle",
-      "tagline": "Modern American heritage",
-      "featured": false,
-      "sortOrder": 31
-    },
-    {
-      "id": "b-32",
       "name": "Guess",
       "category": "Performance & Lifestyle",
       "tagline": "Youthful fashion-forward frames",
       "featured": false,
-      "sortOrder": 32
+      "sortOrder": 12
     },
     {
-      "id": "b-33",
+      "id": "b-13",
       "name": "Skechers",
       "category": "Performance & Lifestyle",
       "tagline": "Lightweight comfort eyewear",
       "featured": false,
-      "sortOrder": 33
+      "sortOrder": 13
     },
     {
-      "id": "b-34",
-      "name": "Nano Vista",
-      "category": "Kids & Youth",
-      "tagline": "Indestructible flexible kids frames",
+      "id": "b-14",
+      "name": "Ray-Ban Meta",
+      "category": "Performance & Lifestyle",
+      "tagline": "Smart glasses with Meta AI & 12 MP camera",
       "featured": true,
-      "sortOrder": 34
-    },
-    {
-      "id": "b-35",
-      "name": "Ray-Ban Junior",
-      "category": "Kids & Youth",
-      "tagline": "Iconic styles sized for kids",
-      "featured": true,
-      "sortOrder": 35
-    },
-    {
-      "id": "b-36",
-      "name": "Armani Junior",
-      "category": "Kids & Youth",
-      "tagline": "Refined designer youth frames",
-      "featured": false,
-      "sortOrder": 36
-    },
-    {
-      "id": "b-37",
-      "name": "Disney",
-      "category": "Kids & Youth",
-      "tagline": "Fun magical styles kids love",
-      "featured": false,
-      "sortOrder": 37
-    },
-    {
-      "id": "b-38",
-      "name": "Marvel",
-      "category": "Kids & Youth",
-      "tagline": "Superhero-inspired durable frames",
-      "featured": false,
-      "sortOrder": 38
-    },
-    {
-      "id": "b-39",
-      "name": "Puma Kids",
-      "category": "Kids & Youth",
-      "tagline": "Active sporty frames for youth",
-      "featured": false,
-      "sortOrder": 39
+      "sortOrder": 14
     }
   ],
   "gallery": [

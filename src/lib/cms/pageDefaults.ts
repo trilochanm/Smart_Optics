@@ -210,8 +210,8 @@ export function resolvePageSections(
     brandItems:
       s.brandItems ??
       (isSunglasses
-        ? ['Ray-Ban', 'Oakley', 'Maui Jim', 'Prada', 'Versace', 'Transitions', 'Gucci', 'Carrera']
-        : ['Ray-Ban', 'Tom Ford', 'Gucci', 'Prada', 'Versace', 'Burberry', 'Essilor', 'ZEISS']),
+        ? ['Ray-Ban', 'Oakley', 'Prada', 'Versace', 'Gucci', 'Tom Ford', 'Armani', 'Polo']
+        : ['Ray-Ban', 'Tom Ford', 'Gucci', 'Prada', 'Versace', 'Burberry', 'Armani', 'Vogue', 'Oakley', 'Coach', 'Polo', 'Guess', 'Skechers', 'Ray-Ban Meta']),
 
     showPracticeGallery: s.showPracticeGallery ?? isOurPractice,
     practiceEyebrow: s.practiceEyebrow ?? 'Take A Look Inside',

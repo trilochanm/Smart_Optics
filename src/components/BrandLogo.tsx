@@ -5,332 +5,78 @@ interface BrandLogoProps {
   className?: string;
 }
 
-export default function BrandLogo({ name, className = '' }: BrandLogoProps) {
+const BRAND_IMAGE_MAP: Record<string, string> = {
+  armani: '/images/brands/armani.png',
+  'emporio armani': '/images/brands/armani.png',
+  'giorgio armani': '/images/brands/armani.png',
+  vogue: '/images/brands/vogue.png',
+  'vogue eyewear': '/images/brands/vogue.png',
+  versace: '/images/brands/versace.png',
+  'tom ford': '/images/brands/tomford.png',
+  tomford: '/images/brands/tomford.png',
+  skechers: '/images/brands/skechers.png',
+  'ray-ban': '/images/brands/rayban.png',
+  rayban: '/images/brands/rayban.png',
+  'ray-ban meta': '/images/brands/rayban-meta.png',
+  'ray-ban meta glasses': '/images/brands/rayban-meta.png',
+  prada: '/images/brands/prada.png',
+  polo: '/images/brands/polo.png',
+  'polo ralph lauren': '/images/brands/polo.png',
+  oakley: '/images/brands/oakley.png',
+  guess: '/images/brands/guess.png',
+  coach: '/images/brands/coach.png',
+  burberry: '/images/brands/burberry.png',
+  gucci: '/images/brands/gucci.png',
+};
+
+const BRAND_HREF_MAP: Record<string, string> = {
+  armani: '/designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga',
+  'emporio armani': '/designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga',
+  'giorgio armani': '/designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga',
+  vogue: '/designer-eyeglasses-mississauga/vogue-eyewear-mississauga',
+  'vogue eyewear': '/designer-eyeglasses-mississauga/vogue-eyewear-mississauga',
+  versace: '/designer-eyeglasses-mississauga/versace-eyewear-mississauga',
+  'tom ford': '/designer-eyeglasses-mississauga/tom-ford-eyewear-mississauga',
+  tomford: '/designer-eyeglasses-mississauga/tom-ford-eyewear-mississauga',
+  skechers: '/designer-eyeglasses-mississauga/skechers-eyewear-mississauga',
+  'ray-ban': '/designer-eyeglasses-mississauga/ray-ban-eyewear-mississauga',
+  rayban: '/designer-eyeglasses-mississauga/ray-ban-eyewear-mississauga',
+  'ray-ban meta': '/designer-eyeglasses-mississauga/ray-ban-meta-glasses-mississauga',
+  'ray-ban meta glasses': '/designer-eyeglasses-mississauga/ray-ban-meta-glasses-mississauga',
+  prada: '/designer-eyeglasses-mississauga/prada-eyewear-mississauga',
+  polo: '/designer-eyeglasses-mississauga/polo-eyewear-mississauga',
+  'polo ralph lauren': '/designer-eyeglasses-mississauga/polo-eyewear-mississauga',
+  oakley: '/designer-eyeglasses-mississauga/oakley-eyewear-mississauga',
+  guess: '/designer-eyeglasses-mississauga/guess-eyewear-mississauga',
+  coach: '/designer-eyeglasses-mississauga/coach-eyewear-mississauga',
+  burberry: '/designer-eyeglasses-mississauga/burberry-eyewear-mississauga',
+  gucci: '/designer-eyeglasses-mississauga/gucci-eyewear-mississauga',
+};
+
+export function getBrandHref(name: string): string | null {
+  return BRAND_HREF_MAP[name.trim().toLowerCase()] ?? null;
+}
+
+export function BrandLogo({ name, className = '' }: BrandLogoProps) {
   const key = name.trim().toLowerCase();
+  const src = BRAND_IMAGE_MAP[key];
 
-  if (key.includes('ray-ban') || key.includes('rayban')) {
+  if (src) {
     return (
-      <svg viewBox="0 0 180 64" className={`w-32 h-12 ${className}`} aria-label="Ray-Ban">
-        <rect x="14" y="8" width="152" height="48" rx="8" fill="#E31837" />
-        <text
-          x="90"
-          y="41"
-          textAnchor="middle"
-          fill="#FFFFFF"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontStyle="italic"
-          fontWeight="700"
-          fontSize="26"
-          letterSpacing="-0.5"
-        >
-          Ray-Ban
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('tom ford')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Tom Ford">
-        <text
-          x="90"
-          y="34"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontWeight="700"
-          fontSize="20"
-          letterSpacing="3.5"
-        >
-          TOM FORD
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('gucci')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Gucci">
-        <text
-          x="90"
-          y="36"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontWeight="600"
-          fontSize="24"
-          letterSpacing="5"
-        >
-          GUCCI
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('prada')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Prada">
-        <text
-          x="90"
-          y="34"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontWeight="700"
-          fontSize="23"
-          letterSpacing="4.5"
-        >
-          PRADA
-        </text>
-        <text
-          x="90"
-          y="48"
-          textAnchor="middle"
-          fill="#4B5563"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="600"
-          fontSize="8"
-          letterSpacing="3"
-        >
-          MILANO
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('versace')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Versace">
-        <text
-          x="90"
-          y="35"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontWeight="700"
-          fontSize="21"
-          letterSpacing="4"
-        >
-          VERSACE
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('burberry')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Burberry">
-        <text
-          x="90"
-          y="34"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="system-ui, -apple-system, sans-serif"
-          fontWeight="800"
-          fontSize="19"
-          letterSpacing="3.5"
-        >
-          BURBERRY
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('essilor')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Essilor">
-        <path
-          d="M28,28 A14,14 0 1,1 52,36"
-          fill="none"
-          stroke="#0072CE"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-        <text
-          x="104"
-          y="35"
-          textAnchor="middle"
-          fill="#004C97"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="700"
-          fontSize="22"
-          letterSpacing="0.5"
-        >
-          essilor
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('zeiss')) {
-    return (
-      <svg viewBox="0 0 120 64" className={`w-24 h-12 ${className}`} aria-label="ZEISS">
-        <path d="M26,8 L94,8 L94,38 Q94,54 60,58 Q26,54 26,38 Z" fill="#00509E" />
-        <text
-          x="60"
-          y="36"
-          textAnchor="middle"
-          fill="#FFFFFF"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="800"
-          fontSize="17"
-          letterSpacing="1.5"
-        >
-          ZEISS
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('oakley')) {
-    return (
-      <svg viewBox="0 0 160 60" className={`w-32 h-12 ${className}`} aria-label="Oakley">
-        <ellipse
-          cx="80"
-          cy="22"
-          rx="26"
-          ry="11"
-          fill="none"
-          stroke="#111827"
-          strokeWidth="4.5"
-        />
-        <text
-          x="80"
-          y="49"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="800"
-          fontSize="12"
-          letterSpacing="4"
-        >
-          OAKLEY
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('maui jim')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Maui Jim">
-        <text
-          x="90"
-          y="36"
-          textAnchor="middle"
-          fill="#0F4C81"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontStyle="italic"
-          fontWeight="700"
-          fontSize="24"
-        >
-          Maui Jim
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('transitions')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Transitions">
-        <circle cx="30" cy="28" r="10" fill="#163A63" />
-        <path d="M30,18 A10,10 0 0,1 30,38 Z" fill="#3898D8" />
-        <text
-          x="104"
-          y="34"
-          textAnchor="middle"
-          fill="#163A63"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="700"
-          fontSize="18"
-          letterSpacing="0.5"
-        >
-          Transitions
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('carrera')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Carrera">
-        <text
-          x="90"
-          y="36"
-          textAnchor="middle"
-          fill="#C8102E"
-          fontFamily="system-ui, sans-serif"
-          fontStyle="italic"
-          fontWeight="900"
-          fontSize="22"
-          letterSpacing="2"
-        >
-          CARRERA
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('lindberg')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Lindberg">
-        <text
-          x="90"
-          y="34"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="300"
-          fontSize="19"
-          letterSpacing="4.5"
-        >
-          LINDBERG
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('hoya')) {
-    return (
-      <svg viewBox="0 0 160 56" className={`w-32 h-11 ${className}`} aria-label="HOYA">
-        <text
-          x="80"
-          y="36"
-          textAnchor="middle"
-          fill="#0066B3"
-          fontFamily="system-ui, sans-serif"
-          fontWeight="900"
-          fontSize="24"
-          letterSpacing="3"
-        >
-          HOYA
-        </text>
-      </svg>
-    );
-  }
-
-  if (key.includes('persol')) {
-    return (
-      <svg viewBox="0 0 180 56" className={`w-36 h-11 ${className}`} aria-label="Persol">
-        <text
-          x="90"
-          y="36"
-          textAnchor="middle"
-          fill="#111827"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontStyle="italic"
-          fontWeight="700"
-          fontSize="25"
-          letterSpacing="1"
-        >
-          Persol
-        </text>
-      </svg>
+      <img
+        src={src}
+        alt={`${name} eyewear logo`}
+        className={`max-h-14 w-auto object-contain select-none ${className}`}
+        loading="lazy"
+      />
     );
   }
 
   return (
-    <span className={`text-lg font-extrabold tracking-tight text-[#163A63] ${className}`}>
+    <span className={`font-display font-bold text-lg tracking-wide text-[#163A63] ${className}`}>
       {name}
     </span>
   );
 }
+
+export default BrandLogo;

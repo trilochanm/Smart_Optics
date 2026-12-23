@@ -4,21 +4,7 @@ import React, { useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import type { LocationItem } from '@/lib/cms/types';
 
-const DEFAULT_SERVICES = [
-  'Adult & Senior Eye Exams',
-  "Children's Eye Exams",
-  'Diabetic Eye Exams',
-  'Dry Eye Therapy',
-  'Contact Lens Exams & Fittings',
-  'Eye Disease Diagnosis & Management',
-  'Emergency Eye Care',
-  'Myopia Control',
-  'Frames & Lenses',
-  'Sunglasses',
-  'Contact Lenses',
-  'Prescription Eyewear',
-  'Prescription Sunglasses',
-];
+const DEFAULT_SERVICES = ['Eye Exams', 'Eye Wear'];
 
 interface QuickAppointmentCardProps {
   defaultService?: string;
@@ -31,16 +17,17 @@ export default function QuickAppointmentCard({
   locations,
   phone,
 }: QuickAppointmentCardProps) {
-  const serviceOptions =
-    defaultService && !DEFAULT_SERVICES.includes(defaultService)
-      ? [defaultService, ...DEFAULT_SERVICES]
-      : DEFAULT_SERVICES;
+  const serviceOptions = DEFAULT_SERVICES;
+  const initialService =
+    defaultService && /wear|frame|lens|glass|sun|ray-ban|prada|gucci|versace|tom ford|oakley|burberry|armani|vogue|coach|guess|polo|skechers/i.test(defaultService)
+      ? 'Eye Wear'
+      : 'Eye Exams';
 
   const [form, setForm] = useState({
     fullName: '',
     phone: '',
     email: '',
-    service: defaultService || serviceOptions[0],
+    service: initialService,
     preferredDate: '',
     hasInsurance: '' as '' | 'Yes' | 'No',
     insuranceProvider: '',

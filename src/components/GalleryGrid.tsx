@@ -49,11 +49,20 @@ export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
             onClick={() => openLightbox(idx)}
             className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/80 shadow-sm hover:shadow-xl transition text-left"
           >
-            <img
-              src={item.imageUrl}
-              alt={item.title}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            />
+            {item.mediaType === 'video' || /\.(mp4|webm|mov|m4v|ogg)(\?.*)?$/i.test(item.imageUrl) ? (
+              <video
+                src={item.imageUrl}
+                className="w-full h-full object-cover"
+                muted
+                playsInline
+              />
+            ) : (
+              <img
+                src={item.imageUrl}
+                alt={item.altText || item.title}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            )}
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-between p-4">
               <div className="self-end bg-white/20 backdrop-blur-sm text-white p-2 rounded-full">
                 <ZoomIn className="w-4 h-4" />
@@ -103,11 +112,20 @@ export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
             className="max-w-4xl w-full flex flex-col items-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
-              src={activeItem.imageUrl}
-              alt={activeItem.title}
-              className="max-h-[78vh] w-auto rounded-xl shadow-2xl object-contain"
-            />
+            {activeItem.mediaType === 'video' || /\.(mp4|webm|mov|m4v|ogg)(\?.*)?$/i.test(activeItem.imageUrl) ? (
+              <video
+                src={activeItem.imageUrl}
+                controls
+                autoPlay
+                className="max-h-[78vh] w-auto rounded-xl shadow-2xl object-contain"
+              />
+            ) : (
+              <img
+                src={activeItem.imageUrl}
+                alt={activeItem.altText || activeItem.title}
+                className="max-h-[78vh] w-auto rounded-xl shadow-2xl object-contain"
+              />
+            )}
             <div className="mt-4 text-center text-white">
               <p className="font-bold text-lg">{activeItem.title}</p>
               {activeItem.caption && (

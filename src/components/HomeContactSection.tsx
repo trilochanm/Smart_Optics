@@ -5,18 +5,7 @@ import { MapPin, Phone, Mail, Clock, AlertTriangle, CheckCircle2 } from 'lucide-
 import type { LocationItem, SiteSettings } from '@/lib/cms/types';
 import type { ResolvedHomeContent } from '@/lib/cms/homeDefaults';
 
-const SERVICES = [
-  'Adult & Senior Eye Exams',
-  "Children's Eye Exams",
-  'Diabetic Eye Exams',
-  'Dry Eye Therapy',
-  'Contact Lens Exams & Fittings',
-  'Eye Disease Diagnosis & Management',
-  'Emergency Eye Care',
-  'Myopia Control',
-  'Frames & Lenses Styling',
-  'Prescription Sunglasses',
-];
+const SERVICES = ['Eye Exams', 'Eye Wear'];
 
 interface HomeContactSectionProps {
   settings: Omit<SiteSettings, 'adminPasswordHash'>;

@@ -26,7 +26,7 @@ import type { PageSectionKey } from '@/lib/cms/types';
 import SiteShell from '@/components/SiteShell';
 import QuickAppointmentCard from '@/components/QuickAppointmentCard';
 import FaqAccordion from '@/components/FaqAccordion';
-import BrandLogo from '@/components/BrandLogo';
+import BrandLogo, { getBrandHref } from '@/components/BrandLogo';
 
 export const dynamic = 'force-dynamic';
 
@@ -94,6 +94,8 @@ export default async function DynamicCmsPage({
       ? 'Eyewear'
       : page.category === 'about'
       ? 'About Us'
+      : page.category === 'locations'
+      ? 'Locations'
       : 'Services';
 
   const primaryLocation = db.locations[0];
@@ -191,22 +193,21 @@ export default async function DynamicCmsPage({
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#163A63] mt-1 mb-8">
                 {sec.brandsHeading}
               </h2>
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
-                {sec.brandItems.map((brand, idx) => (
-                  <div
-                    key={`${brand}-${idx}`}
-                    className="bg-white rounded-2xl p-4 border border-white shadow-[0_8px_24px_-12px_rgba(22,58,99,0.1)] text-center space-y-3"
-                  >
-                    <div
-                      className={`rounded-xl h-24 flex items-center justify-center px-4 ${
-                        idx % 2 === 1 ? 'bg-[#FDF2F8]' : 'bg-[#EEF5FB]'
-                      }`}
-                    >
-                      <BrandLogo name={brand} />
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+                {sec.brandItems.map((brand, idx) => {
+                  const href = getBrandHref(brand);
+                  const cardClass =
+                    'bg-white rounded-2xl p-5 border border-[#FADCF0]/70 shadow-[0_8px_24px_-12px_rgba(22,58,99,0.1)] h-28 flex items-center justify-center hover:border-[#CE278F]/50 hover:shadow-[0_12px_28px_-10px_rgba(22,58,99,0.16)] transition-all';
+                  return href ? (
+                    <Link key={`${brand}-${idx}`} href={href} className={cardClass} aria-label={`${brand} Eyewear Mississauga`}>
+                      <BrandLogo name={brand} className="max-h-16" />
+                    </Link>
+                  ) : (
+                    <div key={`${brand}-${idx}`} className={cardClass}>
+                      <BrandLogo name={brand} className="max-h-16" />
                     </div>
-                    <div className="font-bold text-sm text-[#163A63]">{brand}</div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </section>
@@ -251,6 +252,14 @@ export default async function DynamicCmsPage({
                   <span className="text-xs font-extrabold uppercase tracking-widest text-[#CE278F] block mb-2">
                     {sec.editorialEyebrow}
                   </span>
+                  {page.slug.startsWith('designer-eyeglasses-mississauga/') && (
+                    <div className="inline-flex items-center bg-white border border-[#E5EEF7] rounded-2xl px-6 py-4 shadow-2xs mb-6">
+                      <BrandLogo
+                        name={page.title.replace(/\s*(Eyewear|Glasses)\s*Mississauga.*$/i, '').trim()}
+                        className="max-h-14"
+                      />
+                    </div>
+                  )}
                   <div
                     className="cms-prose"
                     dangerouslySetInnerHTML={{ __html: page.htmlContent }}
@@ -293,6 +302,35 @@ export default async function DynamicCmsPage({
                           Book Appointment
                         </Link>
                       </div>
+                      {page.category === 'locations' && (
+                        <div className="pt-4 border-t border-[#DCE7F2] space-y-2.5">
+                          <div className="text-xs font-extrabold uppercase tracking-wider text-[#163A63]">
+                            Direct Insurance Billing
+                          </div>
+                          <div className="grid grid-cols-3 gap-2">
+                            {[
+                              { name: 'Manulife', src: '/images/insurance/manulife.png' },
+                              { name: 'GreenShield', src: '/images/insurance/greenshield.jpg' },
+                              { name: 'Desjardins', src: '/images/insurance/desjardins.png' },
+                              { name: 'Canada Life', src: '/images/insurance/canada-life.png' },
+                              { name: 'Blue Cross', src: '/images/insurance/bluecross.png' },
+                              { name: 'Sun Life', src: '/images/insurance/sunlife.png' },
+                            ].map((ins) => (
+                              <div
+                                key={ins.name}
+                                className="bg-white rounded-xl p-2 h-11 flex items-center justify-center border border-[#E5EEF7]"
+                              >
+                                <img
+                                  src={ins.src}
+                                  alt={ins.name}
+                                  className="max-h-7 w-auto object-contain"
+                                  loading="lazy"
+                                />
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </aside>
                 )}

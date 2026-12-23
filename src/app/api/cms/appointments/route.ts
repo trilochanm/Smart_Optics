@@ -23,7 +23,7 @@ export async function POST(request: Request) {
     email: body.email?.trim() || '',
     phone: body.phone.trim(),
     location: body.location?.trim() || db.locations[0]?.name || 'Smart Opticals Britannia Road West',
-    service: body.service?.trim() || 'Adult & Senior Eye Exams',
+    service: body.service?.trim() || 'Eye Exams',
     preferredDate: body.preferredDate || '',
     preferredTime: body.preferredTime || '',
     insuranceProvider: body.insuranceProvider?.trim() || '',

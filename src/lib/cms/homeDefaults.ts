@@ -216,6 +216,13 @@ export function resolveHomeContent(
     blogHeading: h.blogHeading ?? 'Clear advice for healthy eyes',
     blogCtaLabel: h.blogCtaLabel ?? 'View all articles',
 
+    showInsurance: h.showInsurance ?? true,
+    insuranceHeading: h.insuranceHeading ?? 'Our Insurance Partners',
+    insuranceSubtitle:
+      h.insuranceSubtitle ??
+      'We’re associated with several insurance providers and offer direct billing to minimize expenses for glasses and vision care.',
+    insuranceMoreLabel: h.insuranceMoreLabel ?? 'And Several More...',
+
     showContact: h.showContact ?? true,
     contactEyebrow: h.contactEyebrow ?? 'Contact Us',
     contactHeading: h.contactHeading ?? 'Come see us',

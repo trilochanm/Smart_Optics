@@ -5,11 +5,56 @@ import { generateId, readDb, writeDb } from '@/lib/cms/db';
 import { isAdminAuthenticated } from '@/lib/cms/auth';
 import type { GalleryItem } from '@/lib/cms/types';
 
-export async function GET() {
+const VIDEO_EXTS = new Set(['.mp4', '.webm', '.mov', '.m4v', '.ogg']);
+
+function detectMediaType(urlOrName: string, mime?: string): 'image' | 'video' {
+  if (mime?.startsWith('video/')) return 'video';
+  const clean = urlOrName.split('?')[0].toLowerCase();
+  const ext = path.extname(clean);
+  return VIDEO_EXTS.has(ext) ? 'video' : 'image';
+}
+
+function scanPublicMedia(): { url: string; name: string; folder: string; mediaType: 'image' | 'video' }[] {
+  const results: { url: string; name: string; folder: string; mediaType: 'image' | 'video' }[] = [];
+  const roots = [
+    path.join(process.cwd(), 'public', 'images'),
+    path.join(process.cwd(), 'public', 'media'),
+  ];
+
+  function walk(dir: string, urlPrefix: string, folderLabel: string) {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full, `${urlPrefix}/${entry.name}`, entry.name);
+      } else {
+        const ext = path.extname(entry.name).toLowerCase();
+        if (['.jpg', '.jpeg', '.png', '.webp', '.gif', '.svg', '.mp4', '.webm', '.mov', '.m4v'].includes(ext)) {
+          results.push({
+            url: `${urlPrefix}/${entry.name}`,
+            name: entry.name,
+            folder: folderLabel,
+            mediaType: VIDEO_EXTS.has(ext) ? 'video' : 'image',
+          });
+        }
+      }
+    }
+  }
+
+  walk(roots[0], '/images', 'images');
+  walk(roots[1], '/media', 'media');
+  return results;
+}
+
+export async function GET(request: Request) {
   const db = readDb();
+  const { searchParams } = new URL(request.url);
+  const includeServer = searchParams.get('includeServer') === '1';
+
   return NextResponse.json({
     count: db.gallery.length,
     data: [...db.gallery].sort((a, b) => a.sortOrder - b.sortOrder),
+    ...(includeServer ? { serverFiles: scanPublicMedia() } : {}),
   });
 }
 
@@ -24,27 +69,34 @@ export async function POST(request: Request) {
   if (contentType.includes('multipart/form-data')) {
     const formData = await request.formData();
     const file = formData.get('file') as File | null;
-    const title = String(formData.get('title') || 'Gallery Photo').trim();
+    const title = String(formData.get('title') || 'Media Asset').trim();
     const caption = String(formData.get('caption') || '').trim();
+    const altText = String(formData.get('altText') || title).trim();
     const category = String(formData.get('category') || 'Store Interior') as GalleryItem['category'];
 
     if (!file) {
-      return NextResponse.json({ error: 'No image file provided' }, { status: 400 });
+      return NextResponse.json({ error: 'No media file provided' }, { status: 400 });
     }
 
+    const mediaType = detectMediaType(file.name, file.type);
     const bytes = Buffer.from(await file.arrayBuffer());
-    const ext = path.extname(file.name) || '.jpg';
+    const ext = path.extname(file.name) || (mediaType === 'video' ? '.mp4' : '.jpg');
     const safeName = `upload-${Date.now()}${ext.toLowerCase()}`;
-    const targetDir = path.join(process.cwd(), 'public', 'images', 'gallery');
+    const subDir = mediaType === 'video' ? path.join('public', 'media') : path.join('public', 'images', 'gallery');
+    const targetDir = path.join(process.cwd(), subDir);
     fs.mkdirSync(targetDir, { recursive: true });
     fs.writeFileSync(path.join(targetDir, safeName), bytes);
+
+    const publicUrl = mediaType === 'video' ? `/media/${safeName}` : `/images/gallery/${safeName}`;
 
     const item: GalleryItem = {
       id: generateId('g'),
       title,
       caption,
+      altText,
+      mediaType,
       category,
-      imageUrl: `/images/gallery/${safeName}`,
+      imageUrl: publicUrl,
       sortOrder: db.gallery.length + 1,
       createdAt: new Date().toISOString(),
     };
@@ -54,12 +106,16 @@ export async function POST(request: Request) {
   }
 
   const body = (await request.json()) as Partial<GalleryItem>;
+  const imageUrl = body.imageUrl?.trim() || '/images/gallery/gallery-01.jpg';
+  const mediaType = body.mediaType || detectMediaType(imageUrl);
   const item: GalleryItem = {
     id: generateId('g'),
-    title: body.title?.trim() || 'Gallery Photo',
+    title: body.title?.trim() || (mediaType === 'video' ? 'Gallery Video' : 'Gallery Photo'),
     caption: body.caption?.trim() || '',
+    altText: body.altText?.trim() || body.title?.trim() || '',
+    mediaType,
     category: body.category || 'Store Interior',
-    imageUrl: body.imageUrl?.trim() || '/images/gallery/gallery-01.jpg',
+    imageUrl,
     sortOrder: body.sortOrder ?? db.gallery.length + 1,
     createdAt: new Date().toISOString(),
   };

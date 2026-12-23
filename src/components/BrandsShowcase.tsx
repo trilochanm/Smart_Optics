@@ -3,9 +3,10 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { Sparkles, ArrowRight } from 'lucide-react';
+import BrandLogo, { getBrandHref } from '@/components/BrandLogo';
 import type { BrandItem } from '@/lib/cms/types';
 
-const CATEGORIES = ['All', 'Luxury & Designer', 'Performance & Lifestyle', 'Kids & Youth'] as const;
+const CATEGORIES = ['All', 'Luxury & Designer', 'Performance & Lifestyle'] as const;
 
 export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
   const [activeCat, setActiveCat] = useState<(typeof CATEGORIES)[number]>('All');
@@ -50,28 +51,20 @@ export default function BrandsShowcase({ brands }: { brands: BrandItem[] }) {
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5">
-          {filtered.map((brand) => (
-            <div
-              key={brand.id}
-              className="group bg-white rounded-2xl border border-[#DCEEFB] hover:border-[#CE278F]/50 hover:shadow-[0_12px_30px_-10px_rgba(22,58,99,0.12)] p-4 flex flex-col justify-between transition-all"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-1.5">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#CE278F] bg-[#FCE7F5] px-2.5 py-0.5 rounded-full">
-                    {brand.category === 'Luxury & Designer'
-                      ? 'Luxury'
-                      : brand.category === 'Kids & Youth'
-                      ? 'Kids'
-                      : 'Lifestyle'}
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-[#163A63] group-hover:text-[#CE278F] transition tracking-tight">
-                  {brand.name}
-                </h3>
-                <p className="text-xs text-[#516378] mt-1 line-clamp-2">{brand.tagline}</p>
+          {filtered.map((brand) => {
+            const href = getBrandHref(brand.name);
+            const cardClass =
+              'group bg-white rounded-2xl border border-[#DCEEFB] hover:border-[#CE278F]/50 hover:shadow-[0_12px_30px_-10px_rgba(22,58,99,0.12)] p-4 flex flex-col items-center justify-center h-28 transition-all';
+            return href ? (
+              <Link key={brand.id} href={href} className={cardClass} aria-label={`${brand.name} Eyewear Mississauga`}>
+                <BrandLogo name={brand.name} className="max-h-14" />
+              </Link>
+            ) : (
+              <div key={brand.id} className={cardClass}>
+                <BrandLogo name={brand.name} className="max-h-14" />
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         <div className="mt-10 text-center">

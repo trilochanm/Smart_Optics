@@ -448,6 +448,48 @@ export default function HomePage() {
         </section>
       )}
 
+      {/* 8.5 Our Insurance Partners */}
+      {hc.showInsurance && (
+        <section id="insurance-partners" className="py-16 sm:py-20 bg-white border-b border-[#E8F0F8]">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 className="text-3xl sm:text-[40px] font-extrabold text-[#163A63] tracking-tight">
+              {hc.insuranceHeading}
+            </h2>
+            <p className="text-[#516378] mt-3 max-w-2xl mx-auto text-[15px] sm:text-base leading-relaxed">
+              {hc.insuranceSubtitle}
+            </p>
+
+            <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4 items-center">
+              {[
+                { name: 'Manulife Financial', src: '/images/insurance/manulife.png' },
+                { name: 'GreenShield', src: '/images/insurance/greenshield.jpg' },
+                { name: 'Desjardins Insurance', src: '/images/insurance/desjardins.png' },
+                { name: 'Canada Life', src: '/images/insurance/canada-life.png' },
+                { name: 'Blue Cross', src: '/images/insurance/bluecross.png' },
+                { name: 'Sun Life', src: '/images/insurance/sunlife.png' },
+                { name: 'RBC Insurance', src: '/images/insurance/rbc.png' },
+              ].map((partner) => (
+                <div
+                  key={partner.name}
+                  className="bg-white rounded-2xl border border-[#E5EEF7] p-4 h-24 flex items-center justify-center shadow-[0_6px_20px_-10px_rgba(22,58,99,0.08)] hover:border-[#F3B8DC] hover:shadow-[0_10px_24px_-10px_rgba(22,58,99,0.14)] transition-all"
+                >
+                  <img
+                    src={partner.src}
+                    alt={partner.name}
+                    className="max-h-14 w-auto object-contain select-none"
+                    loading="lazy"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <p className="mt-8 text-base sm:text-lg font-bold text-[#163A63]">
+              {hc.insuranceMoreLabel}
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 9. Contact Us + Book Appointment + Location Map */}
       {hc.showContact && (
         <HomeContactSection settings={settings} primaryLocation={primaryLocation} content={hc} />
