@@ -260,6 +260,13 @@
       "sortOrder": 3
     },
     {
+      "id": "menu-our-brands",
+      "label": "Our Brands",
+      "href": "/our-brands",
+      "type": "link",
+      "sortOrder": 4
+    },
+    {
       "id": "menu-about",
       "label": "About Us",
       "href": "/about/our-practice",
@@ -289,7 +296,7 @@
           ]
         }
       ],
-      "sortOrder": 4
+      "sortOrder": 5
     },
     {
       "id": "menu-location",
@@ -333,28 +340,28 @@
           ]
         }
       ],
-      "sortOrder": 5
+      "sortOrder": 6
     },
     {
       "id": "menu-blog",
       "label": "Blog",
       "href": "/blog",
       "type": "link",
-      "sortOrder": 6
+      "sortOrder": 7
     },
     {
       "id": "menu-contact",
       "label": "Contact Us",
       "href": "/contact",
       "type": "link",
-      "sortOrder": 7
+      "sortOrder": 8
     },
     {
       "id": "menu-book",
       "label": "Book Appointment",
       "href": "/book-appointment",
       "type": "cta",
-      "sortOrder": 8
+      "sortOrder": 9
     }
   ],
   "pages": [
@@ -771,958 +778,6 @@
       "htmlContent": "\n          <h2>Vision Care Designed Around Real People</h2>\n          <p>Smart Opticals was founded in Mississauga with a clear mission: to bridge the gap between clinical optometry and contemporary fashion eyewear—without rushed appointments or confusing pricing.</p>\n          <p>Over the years, we have grown through word-of-mouth from thousands of happy families, students, professionals, and seniors who trust us with their most precious sense. Whether it’s a child’s very first pair of glasses or a luxury progressive sunglass upgrade, we treat every patient like family.</p>\n        "
     },
     {
-      "id": "pg-brand-armani",
-      "slug": "designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga",
-      "title": "Giorgio Armani Eyewear Mississauga",
-      "subtitle": "Experience refined Italian luxury, superior comfort, and timeless silhouettes at Smart Opticals in Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-02.jpg",
-      "metaTitle": "Giorgio Armani Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Looking for genuine Giorgio Armani eyewear in Mississauga? Visit Smart Opticals and get latest collections of glasses & sunglasses.",
-      "status": "published",
-      "sortOrder": 20,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Giorgio Armani Eyewear Mississauga</h2>\n      <p>Experience the next level of polished with Armani eyeglasses. Created for those who trust the look of luxury and the feel of effortless sophistication, each set of eyewear delivers superior comfort, high-end artistry, and stunning style. From desk to dinner, Armani eyewear keeps up with every occasion.</p>\n      <h3>Why Choose Giorgio Armani Eyewear</h3>\n      <ul>\n        <li>Armani Eye Glasses – Fashion Meets Vision Sense</li>\n        <li>Timeless Elegance. Unmatched Clarity. Armani Eyewear.</li>\n        <li>View the World through Armani: The essence of style, your view on life.</li>\n        <li>Classic Design. Modern Edge. Only from Armani.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Giorgio Armani frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Giorgio Armani Eyewear",
-        "heroHeading": "Giorgio Armani Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Giorgio Armani Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Giorgio Armani frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Giorgio Armani frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Giorgio Armani frames?",
-            "answer": "Absolutely. We fit Giorgio Armani frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Giorgio Armani glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-vogue",
-      "slug": "designer-eyeglasses-mississauga/vogue-eyewear-mississauga",
-      "title": "Vogue Eyewear Mississauga",
-      "subtitle": "Contemporary fashion-forward shapes, vibrant colours, and lightweight everyday comfort in Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-04.jpg",
-      "metaTitle": "Vogue Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Get Vogue eyewear in Mississauga at Smart Opticals. Stop by today to find stylish, modern frames that match your look.",
-      "status": "published",
-      "sortOrder": 21,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Vogue Eyewear Mississauga</h2>\n      <p>Vogue Eyewear is contemporary fashion for the young, open-minded, and fashion-conscious, bringing the most exciting new trends to life with up-to-date style. With stylish designs and bright colours, it suits many tastes while providing dependable quality for both prescription glasses and sunglasses.</p>\n      <h3>Why Choose Vogue Eyewear</h3>\n      <ul>\n        <li>Stylish and trendy designs</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Variety of sizes and colours</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>As suitable for everyday wear as it is for special occasions</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Vogue frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Vogue Eyewear",
-        "heroHeading": "Vogue Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Vogue Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Vogue frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Vogue frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Vogue frames?",
-            "answer": "Absolutely. We fit Vogue frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Vogue glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-versace",
-      "slug": "designer-eyeglasses-mississauga/versace-eyewear-mississauga",
-      "title": "Versace Eyewear Mississauga",
-      "subtitle": "Bold Italian luxury featuring iconic Medusa emblems and Greek key detailing at Smart Opticals Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-05.jpg",
-      "metaTitle": "Versace Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Shop Versace eyewear in Mississauga at Smart Opticals. Visit today to find statement frames that elevate your style.",
-      "status": "published",
-      "sortOrder": 22,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Versace Eyewear Mississauga</h2>\n      <p>Versace eyewear showcases the bold luxury and unmistakable Italian style that have become iconic around the world. Featuring signature details such as the Medusa emblem and Greek key motifs, these frames blend maximal luxury with modern confidence and precision optical craftsmanship.</p>\n      <h3>Why Choose Versace Eyewear</h3>\n      <ul>\n        <li>Iconic Medusa and Greek key elements</li>\n        <li>Luxurious and fashion-forward designs</li>\n        <li>Durable, high-quality materials</li>\n        <li>UV-protective lenses</li>\n        <li>Great for making a statement with any outfit</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Versace frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Versace Eyewear",
-        "heroHeading": "Versace Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Versace Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Versace frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Versace frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Versace frames?",
-            "answer": "Absolutely. We fit Versace frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Versace glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-tom-ford",
-      "slug": "designer-eyeglasses-mississauga/tom-ford-eyewear-mississauga",
-      "title": "Tom Ford Eyewear Mississauga",
-      "subtitle": "Architectural silhouettes, signature T-bar detailing, and modern luxury fitted by our Mississauga opticians.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-02.jpg",
-      "metaTitle": "Tom Ford Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Get Tom Ford eyewear in Mississauga at Smart Opticals. Book your visit today and find bold, luxury frames with expert guidance.",
-      "status": "published",
-      "sortOrder": 23,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Tom Ford Eyewear Mississauga</h2>\n      <p>Tom Ford eyewear meets the cutting edge of modernity while retaining timeless luxury, with a subtle and confident style. With its signature T-shaped metal inserts and sleek silhouettes, every pair exudes sophistication. Designed with careful attention to detail, Tom Ford frames deliver unmatched comfort and bold presence.</p>\n      <h3>Why Choose Tom Ford Eyewear</h3>\n      <ul>\n        <li>Signature T-bar detailing</li>\n        <li>Sleek, minimalist designs</li>\n        <li>Premium quality materials</li>\n        <li>Polarized and UV-protective lenses</li>\n        <li>Great for a smart, suave look</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Tom Ford frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Tom Ford Eyewear",
-        "heroHeading": "Tom Ford Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Tom Ford Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Tom Ford frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Tom Ford frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Tom Ford frames?",
-            "answer": "Absolutely. We fit Tom Ford frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Tom Ford glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-skechers",
-      "slug": "designer-eyeglasses-mississauga/skechers-eyewear-mississauga",
-      "title": "Skechers Eyewear Mississauga",
-      "subtitle": "Lightweight, durable, and sporty-casual frames built for all-day comfort in Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-03.jpg",
-      "metaTitle": "Skechers Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Shop Skechers eyewear in Mississauga at Smart Opticals. Visit us to find lightweight, comfortable frames that suit your everyday style.",
-      "status": "published",
-      "sortOrder": 24,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Skechers Eyewear Mississauga</h2>\n      <p>Skechers eyewear focuses on detail, design, and fit to offer stylish and comfortable eyewear for everyday wear. Lightweight and durable for daily routines, these glasses are designed with both practicality and longevity in mind—offering contemporary shapes and vibrant colours for active, fast-paced living.</p>\n      <h3>Why Choose Skechers Eyewear</h3>\n      <ul>\n        <li>Lightweight and durable frames</li>\n        <li>Sporty and casual designs</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Available in a variety of colours and styles</li>\n        <li>Impact-resistant lenses with UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Skechers frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Skechers Eyewear",
-        "heroHeading": "Skechers Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Skechers Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Skechers frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Skechers frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Skechers frames?",
-            "answer": "Absolutely. We fit Skechers frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Skechers glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-ray-ban",
-      "slug": "designer-eyeglasses-mississauga/ray-ban-eyewear-mississauga",
-      "title": "Ray-Ban Eyewear Mississauga",
-      "subtitle": "Iconic Aviator, Wayfarer, Clubmaster, and Round frames with authentic prescription and sun lenses.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-06.jpg",
-      "metaTitle": "Ray-Ban Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Shop Ray-Ban eyewear in Mississauga at Smart Opticals. Visit today to find classic styles with expert fitting and personalized service.",
-      "status": "published",
-      "sortOrder": 25,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Ray-Ban Eyewear Mississauga</h2>\n      <p>Iconic style and classic design are the hallmarks of Ray-Ban eyewear. Renowned for timeless silhouettes such as Aviator, Wayfarer, Clubmaster, and Round, Ray-Ban crafts frames with premium materials to provide lasting comfort and unmistakable character for every face shape and lifestyle.</p>\n      <h3>Why Choose Ray-Ban Eyewear</h3>\n      <ul>\n        <li>Classics such as Aviator, Wayfarer, and Clubmaster</li>\n        <li>Durable, high-quality materials</li>\n        <li>Crystal-clear, UV-protective lenses</li>\n        <li>Versatile designs for any occasion</li>\n        <li>An icon of individualism and timeless design</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Ray-Ban Eyewear",
-        "heroHeading": "Ray-Ban Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Ray-Ban Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Ray-Ban frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Ray-Ban frames?",
-            "answer": "Absolutely. We fit Ray-Ban frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Ray-Ban glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-prada",
-      "slug": "designer-eyeglasses-mississauga/prada-eyewear-mississauga",
-      "title": "Prada Eyewear Mississauga",
-      "subtitle": "Sleek Italian minimalism, refined finishes, and distinctive fashion-forward frames at Smart Opticals.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-02.jpg",
-      "metaTitle": "Prada Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Shop Prada eyewear in Mississauga at Smart Opticals. Get premium designer frames with expert fitting for comfort, style and everyday wear.",
-      "status": "published",
-      "sortOrder": 26,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Prada Eyewear Mississauga</h2>\n      <p>Prada glasses offer elegance with refined architectural lines, featuring sophisticated details and a contemporary look. Approachable for everyday wear yet unmistakably high fashion, Prada combines classic Italian heritage with daring modern proportions for those who value quality and design.</p>\n      <h3>Why Choose Prada Eyewear</h3>\n      <ul>\n        <li>Sleek, minimalist silhouettes</li>\n        <li>Luxurious materials and finishes</li>\n        <li>Distinctive, fashion-forward designs</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>Ideal for elegant, contemporary style</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Prada frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Prada Eyewear",
-        "heroHeading": "Prada Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Prada Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Prada frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Prada frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Prada frames?",
-            "answer": "Absolutely. We fit Prada frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Prada glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-polo",
-      "slug": "designer-eyeglasses-mississauga/polo-eyewear-mississauga",
-      "title": "POLO Eyewear Mississauga",
-      "subtitle": "Classic American heritage, refined profiles, and comfortable everyday sophistication.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-03.jpg",
-      "metaTitle": "POLO Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Buy POLO eyewear in Mississauga at Smart Opticals. We offer stylish Polo frames with comfortable designs and expert guidance to help you find the right fit.",
-      "status": "published",
-      "sortOrder": 27,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>POLO Eyewear Mississauga</h2>\n      <p>POLO eyeglasses express the classic American look of tailored elegance and relaxed style. The clean, refined profile and signature detailing of each pair embody the iconic sensibility of Polo Ralph Lauren—engineered for effortless transition from casual weekends to business attire.</p>\n      <h3>Why Choose POLO Eyewear</h3>\n      <ul>\n        <li>Classic and preppy designs</li>\n        <li>Durable and lightweight materials</li>\n        <li>Comfortable fit for daily wear</li>\n        <li>Subtle logo detailing</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic POLO frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "POLO Eyewear",
-        "heroHeading": "POLO Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About POLO Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your POLO frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every POLO frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into POLO frames?",
-            "answer": "Absolutely. We fit POLO frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for POLO glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-oakley",
-      "slug": "designer-eyeglasses-mississauga/oakley-eyewear-mississauga",
-      "title": "Oakley Eyewear Mississauga",
-      "subtitle": "High-contrast Prizm lens technology, impact resistance, and athletic precision in Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-06.jpg",
-      "metaTitle": "Oakley Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Looking for Oakley eyewear in Mississauga? Visit Smart Opticals for stylish Oakley frames, sunglasses, and expert eye care services.",
-      "status": "published",
-      "sortOrder": 28,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Oakley Eyewear Mississauga</h2>\n      <p>Oakley eyewear is known for high-contrast styling and award-winning optical engineering built for performance. With bold athletic silhouettes and crystal-clear optics optimized for protection, every Oakley frame provides a secure, lightweight fit for sport, driving, and everyday wear.</p>\n      <h3>Why Choose Oakley Eyewear</h3>\n      <ul>\n        <li>High-performance Prizm lens technology</li>\n        <li>Durable, impact-resistant materials</li>\n        <li>Sporty, aerodynamic designs</li>\n        <li>Secure and comfortable fit</li>\n        <li>Optimal clarity and UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Oakley frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Oakley Eyewear",
-        "heroHeading": "Oakley Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Oakley Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Oakley frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Oakley frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Oakley frames?",
-            "answer": "Absolutely. We fit Oakley frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Oakley glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-guess",
-      "slug": "designer-eyeglasses-mississauga/guess-eyewear-mississauga",
-      "title": "GUESS Eyewear Mississauga",
-      "subtitle": "Glamorous silhouettes, metallic accents, and trend-setting eyewear for everyday confidence.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-04.jpg",
-      "metaTitle": "GUESS Eyewear Mississauga | Latest Collection – Smart Opticals",
-      "metaDescription": "Shop premium GUESS eyewear in Mississauga at Smart Opticals. We have latest GUESS collections of glasses & sunglasses.",
-      "status": "published",
-      "sortOrder": 29,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>GUESS Eyewear Mississauga</h2>\n      <p>GUESS eyewear combines modern fashion with a polished look and feel that stays on trend. Renowned for sleek silhouettes and signature metallic trim, the collection offers everything from subtle everyday sophistication to bold statement frames.</p>\n      <h3>Why Choose GUESS Eyewear</h3>\n      <ul>\n        <li>Fashionable styles with signature logo and metallic trim</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Vibrant colour and pattern options</li>\n        <li>Perfect for fashion-forward everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic GUESS frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "GUESS Eyewear",
-        "heroHeading": "GUESS Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About GUESS Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your GUESS frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every GUESS frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into GUESS frames?",
-            "answer": "Absolutely. We fit GUESS frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for GUESS glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-coach",
-      "slug": "designer-eyeglasses-mississauga/coach-eyewear-mississauga",
-      "title": "Coach Eyewear Mississauga",
-      "subtitle": "100% authentic Coach optical frames and sunglasses with timeless New York craftsmanship.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-05.jpg",
-      "metaTitle": "Buy Coach Eyewear in Mississauga | Smart Opticals",
-      "metaDescription": "Get 100% authentic Coach eyewear in Mississauga at Smart Opticals. Genuine frames, premium quality & unbeatable service.",
-      "status": "published",
-      "sortOrder": 30,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Coach Eyewear Mississauga</h2>\n      <p>Coach eyewear appeals to those who appreciate enduring product quality, feminine and classic detailing, and effortless wearability. Each pair reflects Coach’s signature New York heritage—blending timeless shapes with refined modern accents for comfortable all-day wear.</p>\n      <h3>Why Choose Coach Eyewear</h3>\n      <ul>\n        <li>Elegant and timeless designs</li>\n        <li>Signature logo and refined detailing</li>\n        <li>High-quality, durable materials</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Coach frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Coach Eyewear",
-        "heroHeading": "Coach Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Coach Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Coach frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Coach frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Coach frames?",
-            "answer": "Absolutely. We fit Coach frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Coach glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-burberry",
-      "slug": "designer-eyeglasses-mississauga/burberry-eyewear-mississauga",
-      "title": "Burberry Eyewear Mississauga",
-      "subtitle": "Classic British heritage, signature check detailing, and bespoke optical fitting in Mississauga.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-02.jpg",
-      "metaTitle": "Buy Burberry Eyewear in Mississauga | Smart Opticals",
-      "metaDescription": "Looking for genuine Burberry eyewear in Mississauga? Smart Opticals stocks the latest collections — glasses & sunglasses. Visit us today.",
-      "status": "published",
-      "sortOrder": 31,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Burberry Eyewear Mississauga</h2>\n      <p>Burberry eyewear represents refined British design with a modern edge. Every pair mirrors the house’s long heritage and skilled craftsmanship, featuring signature details including the iconic Burberry check and discreet logo temples paired with premium acetate and metal frames.</p>\n      <h3>Why Choose Burberry Eyewear</h3>\n      <ul>\n        <li>Iconic Burberry check detailing</li>\n        <li>Sophisticated and classic designs</li>\n        <li>Premium quality materials</li>\n        <li>Comfortable and durable frames</li>\n        <li>Perfect for elegant, everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Burberry frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Burberry Eyewear",
-        "heroHeading": "Burberry Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Burberry Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Burberry frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Burberry frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Burberry frames?",
-            "answer": "Absolutely. We fit Burberry frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Burberry glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-gucci",
-      "slug": "designer-eyeglasses-mississauga/gucci-eyewear-mississauga",
-      "title": "Gucci Eyewear Mississauga",
-      "subtitle": "Eclectic Italian couture, bold silhouettes, and signature house detailing at Smart Opticals.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-02.jpg",
-      "metaTitle": "Gucci Eyewear Mississauga | Smart Opticals",
-      "metaDescription": "Explore authentic Gucci eyeglasses and sunglasses in Mississauga at Smart Opticals with custom prescription lenses and expert fitting.",
-      "status": "published",
-      "sortOrder": 32,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Gucci Eyewear Mississauga</h2>\n      <p>Gucci eyewear brings unmistakable Italian luxury and expressive contemporary style to everyday vision. From refined tortoise acetates to statement geometric frames with iconic house accents, our opticians help pair your Gucci frame with ultra-thin, anti-reflective, or sun prescription lenses.</p>\n      <h3>Why Choose Gucci Eyewear</h3>\n      <ul>\n        <li>Signature Italian couture aesthetics</li>\n        <li>Premium acetate and lightweight metal frames</li>\n        <li>Compatible with single-vision, progressive, and sun lenses</li>\n        <li>Expert frame adjustment and styling in Mississauga</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Gucci frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Gucci Eyewear",
-        "heroHeading": "Gucci Eyewear Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Gucci Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Gucci frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Gucci frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Gucci frames?",
-            "answer": "Absolutely. We fit Gucci frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Gucci glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
-      "id": "pg-brand-ray-ban-meta",
-      "slug": "designer-eyeglasses-mississauga/ray-ban-meta-glasses-mississauga",
-      "title": "Ray-Ban Meta Glasses Mississauga",
-      "subtitle": "Iconic Ray-Ban style meets Meta AI, 12 MP hands-free camera, open-ear audio, and prescription lens options.",
-      "category": "eyewear",
-      "heroImage": "/images/gallery/gallery-06.jpg",
-      "metaTitle": "Ray-Ban Meta Glasses Mississauga | Smart Opticals",
-      "metaDescription": "Buy Ray-Ban Meta glasses in Mississauga at Smart Opticals. Visit today to explore smart features and get expert help choosing your pair.",
-      "status": "published",
-      "sortOrder": 33,
-      "createdAt": "2026-12-22T14:18:58.568Z",
-      "updatedAt": "2026-12-22T14:18:58.568Z",
-      "htmlContent": "\n      <h2>Ray-Ban Meta Glasses Mississauga</h2>\n      <p>Ray-Ban Meta Glasses combine iconic style with cutting-edge smart technology. Designed in collaboration with Meta, these glasses feature a built-in 12 MP camera, open-ear speakers, and voice control powered by Meta AI. Capture photos and 1080p videos hands-free, stream music, take calls, and get real-time information or translations—all with lightweight comfort and prescription, polarized, or Transitions® lens options.</p>\n      <h3>Key Features of Ray-Ban Meta Glasses</h3>\n      <ul>\n        <li>12 MP Camera & 1080p Video – Capture high-quality photos and videos hands-free.</li>\n        <li>Meta AI Integration – Get real-time answers, translations, and object recognition with voice commands.</li>\n        <li>Open-Ear Audio – Listen to music, take calls, and hear notifications without blocking ambient sound.</li>\n        <li>Touch & Voice Controls – Easily manage features with simple gestures or “Hey Meta” commands.</li>\n        <li>All-Day Battery Life – Up to 4 hours on a single charge, with 32 extra hours via the charging case.</li>\n        <li>Prescription & Lens Options – Customize with polarized, Transitions®, or prescription lenses.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban Meta frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
-      "sections": {
-        "sectionOrder": [
-          "features",
-          "brands",
-          "practice",
-          "editorial",
-          "checklist",
-          "expect",
-          "faqs",
-          "serving"
-        ],
-        "heroBadge": "Ray-Ban Meta Eyewear",
-        "heroHeading": "Ray-Ban Meta Glasses Mississauga",
-        "summaryBullets": [
-          "100% Authentic Frames",
-          "Custom Rx Lenses",
-          "Direct Insurance Billing"
-        ],
-        "brandsEyebrow": "Brands We Carry",
-        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
-        "brandItems": [
-          "Ray-Ban",
-          "Tom Ford",
-          "Gucci",
-          "Prada",
-          "Versace",
-          "Burberry",
-          "Armani",
-          "Vogue",
-          "Oakley",
-          "Coach",
-          "Polo",
-          "Guess",
-          "Skechers",
-          "Ray-Ban Meta"
-        ],
-        "editorialEyebrow": "Collection Overview",
-        "editorialHeading": "About Ray-Ban Meta Eyewear in Mississauga",
-        "faqs": [
-          {
-            "question": "Are your Ray-Ban Meta frames 100% authentic?",
-            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban Meta frame includes manufacturer warranty coverage."
-          },
-          {
-            "question": "Can I put my prescription lenses into Ray-Ban Meta frames?",
-            "answer": "Absolutely. We fit Ray-Ban Meta frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
-          },
-          {
-            "question": "Do you offer direct insurance billing for Ray-Ban Meta glasses?",
-            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
-          }
-        ]
-      }
-    },
-    {
       "id": "pg-loc-churchill-meadows",
       "slug": "optical-store-churchill-meadows",
       "title": "Optical Store in Churchill Meadows",
@@ -2022,6 +1077,1027 @@
           {
             "question": "Do you offer direct insurance billing?",
             "answer": "Yes, we offer designer sunglasses from leading brands that combine modern style with high-quality lens technology and eye protection."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-our-brands",
+      "slug": "our-brands",
+      "title": "Our Brands",
+      "subtitle": "Explore authentic designer eyeglasses, sunglasses, and Ray-Ban Meta smart glasses—fitted with precision lenses in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Our Brands | Designer Eyewear & Sunglasses in Mississauga | Smart Opticals",
+      "metaDescription": "Discover authentic designer eyewear brands at Smart Opticals in Mississauga including Prada, Versace, Tom Ford, Gucci, Burberry, Armani, Ray-Ban, Oakley, Vogue, Coach, Polo, Guess, Skechers & Ray-Ban Meta.",
+      "status": "published",
+      "sortOrder": 19,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Curated Designer &amp; Performance Eyewear in Mississauga</h2>\n      <p>At <strong>Smart Opticals</strong>, every frame on our wall is 100% authentic and backed by manufacturer warranty. Click any brand logo above to explore its collection, signature styles, and prescription lens options.</p>\n      <h3>Custom Lenses for Every Frame</h3>\n      <ul>\n        <li><strong>Single-Vision &amp; Digital Progressives:</strong> Crisp clarity across distance, computer, and reading zones.</li>\n        <li><strong>High-Index Ultra-Thin Lenses:</strong> Lightweight, slim profiles even for strong prescriptions.</li>\n        <li><strong>Blue-Light, Transitions® &amp; Polarized Sun:</strong> Protection for screens, night driving, and bright Ontario sun.</li>\n        <li><strong>Direct Insurance Billing:</strong> Seamless direct billing to major Canadian vision insurance providers.</li>\n      </ul>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "brands",
+          "features",
+          "editorial",
+          "practice",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Brands We Carry",
+        "heroHeading": "Authentic Designer Eyewear Brands in Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Prescription Lenses",
+          "Direct Insurance Billing"
+        ],
+        "showBrandsGrid": true,
+        "brandsEyebrow": "Click Any Brand To Explore",
+        "brandsHeading": "Our Eyewear & Sunglasses Brands",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "showFeatureGrid": true,
+        "featureEyebrow": "Why Shop With Us",
+        "featureHeading": "Expert optician styling & precision lenses",
+        "editorialEyebrow": "Our Collection",
+        "faqs": [
+          {
+            "question": "Are all designer frames at Smart Opticals 100% authentic?",
+            "answer": "Yes. We are an authorized Mississauga retailer for every brand we carry, and all frames include original manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I get prescription lenses in any brand frame or sunglasses?",
+            "answer": "Yes! Almost every optical frame and sunglass style can be fitted with single-vision, progressive, high-index, Transitions®, or polarized prescription lenses."
+          },
+          {
+            "question": "Do you offer direct billing for designer glasses?",
+            "answer": "Yes, we offer direct billing to Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life, RBC Insurance, and more."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-armani",
+      "slug": "designer-eyeglasses-mississauga/giorgio-armani-eyewear-mississauga",
+      "title": "Giorgio Armani Eyewear Mississauga",
+      "subtitle": "Experience refined Italian luxury, superior comfort, and timeless silhouettes at Smart Opticals in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Giorgio Armani Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Looking for genuine Giorgio Armani eyewear in Mississauga? Visit Smart Opticals and get latest collections of glasses & sunglasses.",
+      "status": "published",
+      "sortOrder": 20,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Giorgio Armani Eyewear Mississauga</h2>\n      <p>Experience the next level of polished with Armani eyeglasses. Created for those who trust the look of luxury and the feel of effortless sophistication, each set of eyewear delivers superior comfort, high-end artistry, and stunning style. From desk to dinner, Armani eyewear keeps up with every occasion.</p>\n      <h3>Why Choose Giorgio Armani Eyewear</h3>\n      <ul>\n        <li>Armani Eye Glasses – Fashion Meets Vision Sense</li>\n        <li>Timeless Elegance. Unmatched Clarity. Armani Eyewear.</li>\n        <li>View the World through Armani: The essence of style, your view on life.</li>\n        <li>Classic Design. Modern Edge. Only from Armani.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Giorgio Armani frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Giorgio Armani Eyewear",
+        "heroHeading": "Giorgio Armani Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Giorgio Armani Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Giorgio Armani frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Giorgio Armani frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Giorgio Armani frames?",
+            "answer": "Absolutely. We fit Giorgio Armani frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Giorgio Armani glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-vogue",
+      "slug": "designer-eyeglasses-mississauga/vogue-eyewear-mississauga",
+      "title": "Vogue Eyewear Mississauga",
+      "subtitle": "Contemporary fashion-forward shapes, vibrant colours, and lightweight everyday comfort in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-04.jpg",
+      "metaTitle": "Vogue Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Get Vogue eyewear in Mississauga at Smart Opticals. Stop by today to find stylish, modern frames that match your look.",
+      "status": "published",
+      "sortOrder": 21,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Vogue Eyewear Mississauga</h2>\n      <p>Vogue Eyewear is contemporary fashion for the young, open-minded, and fashion-conscious, bringing the most exciting new trends to life with up-to-date style. With stylish designs and bright colours, it suits many tastes while providing dependable quality for both prescription glasses and sunglasses.</p>\n      <h3>Why Choose Vogue Eyewear</h3>\n      <ul>\n        <li>Stylish and trendy designs</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Variety of sizes and colours</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>As suitable for everyday wear as it is for special occasions</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Vogue frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Vogue Eyewear",
+        "heroHeading": "Vogue Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Vogue Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Vogue frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Vogue frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Vogue frames?",
+            "answer": "Absolutely. We fit Vogue frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Vogue glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-versace",
+      "slug": "designer-eyeglasses-mississauga/versace-eyewear-mississauga",
+      "title": "Versace Eyewear Mississauga",
+      "subtitle": "Bold Italian luxury featuring iconic Medusa emblems and Greek key detailing at Smart Opticals Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-05.jpg",
+      "metaTitle": "Versace Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Versace eyewear in Mississauga at Smart Opticals. Visit today to find statement frames that elevate your style.",
+      "status": "published",
+      "sortOrder": 22,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Versace Eyewear Mississauga</h2>\n      <p>Versace eyewear showcases the bold luxury and unmistakable Italian style that have become iconic around the world. Featuring signature details such as the Medusa emblem and Greek key motifs, these frames blend maximal luxury with modern confidence and precision optical craftsmanship.</p>\n      <h3>Why Choose Versace Eyewear</h3>\n      <ul>\n        <li>Iconic Medusa and Greek key elements</li>\n        <li>Luxurious and fashion-forward designs</li>\n        <li>Durable, high-quality materials</li>\n        <li>UV-protective lenses</li>\n        <li>Great for making a statement with any outfit</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Versace frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Versace Eyewear",
+        "heroHeading": "Versace Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Versace Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Versace frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Versace frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Versace frames?",
+            "answer": "Absolutely. We fit Versace frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Versace glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-tom-ford",
+      "slug": "designer-eyeglasses-mississauga/tom-ford-eyewear-mississauga",
+      "title": "Tom Ford Eyewear Mississauga",
+      "subtitle": "Architectural silhouettes, signature T-bar detailing, and modern luxury fitted by our Mississauga opticians.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Tom Ford Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Get Tom Ford eyewear in Mississauga at Smart Opticals. Book your visit today and find bold, luxury frames with expert guidance.",
+      "status": "published",
+      "sortOrder": 23,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Tom Ford Eyewear Mississauga</h2>\n      <p>Tom Ford eyewear meets the cutting edge of modernity while retaining timeless luxury, with a subtle and confident style. With its signature T-shaped metal inserts and sleek silhouettes, every pair exudes sophistication. Designed with careful attention to detail, Tom Ford frames deliver unmatched comfort and bold presence.</p>\n      <h3>Why Choose Tom Ford Eyewear</h3>\n      <ul>\n        <li>Signature T-bar detailing</li>\n        <li>Sleek, minimalist designs</li>\n        <li>Premium quality materials</li>\n        <li>Polarized and UV-protective lenses</li>\n        <li>Great for a smart, suave look</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Tom Ford frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Tom Ford Eyewear",
+        "heroHeading": "Tom Ford Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Tom Ford Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Tom Ford frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Tom Ford frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Tom Ford frames?",
+            "answer": "Absolutely. We fit Tom Ford frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Tom Ford glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-skechers",
+      "slug": "designer-eyeglasses-mississauga/skechers-eyewear-mississauga",
+      "title": "Skechers Eyewear Mississauga",
+      "subtitle": "Lightweight, durable, and sporty-casual frames built for all-day comfort in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-03.jpg",
+      "metaTitle": "Skechers Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Skechers eyewear in Mississauga at Smart Opticals. Visit us to find lightweight, comfortable frames that suit your everyday style.",
+      "status": "published",
+      "sortOrder": 24,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Skechers Eyewear Mississauga</h2>\n      <p>Skechers eyewear focuses on detail, design, and fit to offer stylish and comfortable eyewear for everyday wear. Lightweight and durable for daily routines, these glasses are designed with both practicality and longevity in mind—offering contemporary shapes and vibrant colours for active, fast-paced living.</p>\n      <h3>Why Choose Skechers Eyewear</h3>\n      <ul>\n        <li>Lightweight and durable frames</li>\n        <li>Sporty and casual designs</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Available in a variety of colours and styles</li>\n        <li>Impact-resistant lenses with UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Skechers frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Skechers Eyewear",
+        "heroHeading": "Skechers Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Skechers Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Skechers frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Skechers frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Skechers frames?",
+            "answer": "Absolutely. We fit Skechers frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Skechers glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-ray-ban",
+      "slug": "designer-eyeglasses-mississauga/ray-ban-eyewear-mississauga",
+      "title": "Ray-Ban Eyewear Mississauga",
+      "subtitle": "Iconic Aviator, Wayfarer, Clubmaster, and Round frames with authentic prescription and sun lenses.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Ray-Ban Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Ray-Ban eyewear in Mississauga at Smart Opticals. Visit today to find classic styles with expert fitting and personalized service.",
+      "status": "published",
+      "sortOrder": 25,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Ray-Ban Eyewear Mississauga</h2>\n      <p>Iconic style and classic design are the hallmarks of Ray-Ban eyewear. Renowned for timeless silhouettes such as Aviator, Wayfarer, Clubmaster, and Round, Ray-Ban crafts frames with premium materials to provide lasting comfort and unmistakable character for every face shape and lifestyle.</p>\n      <h3>Why Choose Ray-Ban Eyewear</h3>\n      <ul>\n        <li>Classics such as Aviator, Wayfarer, and Clubmaster</li>\n        <li>Durable, high-quality materials</li>\n        <li>Crystal-clear, UV-protective lenses</li>\n        <li>Versatile designs for any occasion</li>\n        <li>An icon of individualism and timeless design</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Ray-Ban Eyewear",
+        "heroHeading": "Ray-Ban Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Ray-Ban Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Ray-Ban frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Ray-Ban frames?",
+            "answer": "Absolutely. We fit Ray-Ban frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Ray-Ban glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-prada",
+      "slug": "designer-eyeglasses-mississauga/prada-eyewear-mississauga",
+      "title": "Prada Eyewear Mississauga",
+      "subtitle": "Sleek Italian minimalism, refined finishes, and distinctive fashion-forward frames at Smart Opticals.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Prada Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Shop Prada eyewear in Mississauga at Smart Opticals. Get premium designer frames with expert fitting for comfort, style and everyday wear.",
+      "status": "published",
+      "sortOrder": 26,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Prada Eyewear Mississauga</h2>\n      <p>Prada glasses offer elegance with refined architectural lines, featuring sophisticated details and a contemporary look. Approachable for everyday wear yet unmistakably high fashion, Prada combines classic Italian heritage with daring modern proportions for those who value quality and design.</p>\n      <h3>Why Choose Prada Eyewear</h3>\n      <ul>\n        <li>Sleek, minimalist silhouettes</li>\n        <li>Luxurious materials and finishes</li>\n        <li>Distinctive, fashion-forward designs</li>\n        <li>High-quality lenses with UV protection</li>\n        <li>Ideal for elegant, contemporary style</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Prada frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Prada Eyewear",
+        "heroHeading": "Prada Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Prada Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Prada frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Prada frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Prada frames?",
+            "answer": "Absolutely. We fit Prada frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Prada glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-polo",
+      "slug": "designer-eyeglasses-mississauga/polo-eyewear-mississauga",
+      "title": "POLO Eyewear Mississauga",
+      "subtitle": "Classic American heritage, refined profiles, and comfortable everyday sophistication.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-03.jpg",
+      "metaTitle": "POLO Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Buy POLO eyewear in Mississauga at Smart Opticals. We offer stylish Polo frames with comfortable designs and expert guidance to help you find the right fit.",
+      "status": "published",
+      "sortOrder": 27,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>POLO Eyewear Mississauga</h2>\n      <p>POLO eyeglasses express the classic American look of tailored elegance and relaxed style. The clean, refined profile and signature detailing of each pair embody the iconic sensibility of Polo Ralph Lauren—engineered for effortless transition from casual weekends to business attire.</p>\n      <h3>Why Choose POLO Eyewear</h3>\n      <ul>\n        <li>Classic and preppy designs</li>\n        <li>Durable and lightweight materials</li>\n        <li>Comfortable fit for daily wear</li>\n        <li>Subtle logo detailing</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic POLO frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "POLO Eyewear",
+        "heroHeading": "POLO Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About POLO Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your POLO frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every POLO frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into POLO frames?",
+            "answer": "Absolutely. We fit POLO frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for POLO glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-oakley",
+      "slug": "designer-eyeglasses-mississauga/oakley-eyewear-mississauga",
+      "title": "Oakley Eyewear Mississauga",
+      "subtitle": "High-contrast Prizm lens technology, impact resistance, and athletic precision in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Oakley Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Looking for Oakley eyewear in Mississauga? Visit Smart Opticals for stylish Oakley frames, sunglasses, and expert eye care services.",
+      "status": "published",
+      "sortOrder": 28,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Oakley Eyewear Mississauga</h2>\n      <p>Oakley eyewear is known for high-contrast styling and award-winning optical engineering built for performance. With bold athletic silhouettes and crystal-clear optics optimized for protection, every Oakley frame provides a secure, lightweight fit for sport, driving, and everyday wear.</p>\n      <h3>Why Choose Oakley Eyewear</h3>\n      <ul>\n        <li>High-performance Prizm lens technology</li>\n        <li>Durable, impact-resistant materials</li>\n        <li>Sporty, aerodynamic designs</li>\n        <li>Secure and comfortable fit</li>\n        <li>Optimal clarity and UV protection</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Oakley frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Oakley Eyewear",
+        "heroHeading": "Oakley Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Oakley Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Oakley frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Oakley frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Oakley frames?",
+            "answer": "Absolutely. We fit Oakley frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Oakley glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-guess",
+      "slug": "designer-eyeglasses-mississauga/guess-eyewear-mississauga",
+      "title": "GUESS Eyewear Mississauga",
+      "subtitle": "Glamorous silhouettes, metallic accents, and trend-setting eyewear for everyday confidence.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-04.jpg",
+      "metaTitle": "GUESS Eyewear Mississauga | Latest Collection – Smart Opticals",
+      "metaDescription": "Shop premium GUESS eyewear in Mississauga at Smart Opticals. We have latest GUESS collections of glasses & sunglasses.",
+      "status": "published",
+      "sortOrder": 29,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>GUESS Eyewear Mississauga</h2>\n      <p>GUESS eyewear combines modern fashion with a polished look and feel that stays on trend. Renowned for sleek silhouettes and signature metallic trim, the collection offers everything from subtle everyday sophistication to bold statement frames.</p>\n      <h3>Why Choose GUESS Eyewear</h3>\n      <ul>\n        <li>Fashionable styles with signature logo and metallic trim</li>\n        <li>Lightweight and comfortable frames</li>\n        <li>Vibrant colour and pattern options</li>\n        <li>Perfect for fashion-forward everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic GUESS frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "GUESS Eyewear",
+        "heroHeading": "GUESS Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About GUESS Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your GUESS frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every GUESS frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into GUESS frames?",
+            "answer": "Absolutely. We fit GUESS frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for GUESS glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-coach",
+      "slug": "designer-eyeglasses-mississauga/coach-eyewear-mississauga",
+      "title": "Coach Eyewear Mississauga",
+      "subtitle": "100% authentic Coach optical frames and sunglasses with timeless New York craftsmanship.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-05.jpg",
+      "metaTitle": "Buy Coach Eyewear in Mississauga | Smart Opticals",
+      "metaDescription": "Get 100% authentic Coach eyewear in Mississauga at Smart Opticals. Genuine frames, premium quality & unbeatable service.",
+      "status": "published",
+      "sortOrder": 30,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Coach Eyewear Mississauga</h2>\n      <p>Coach eyewear appeals to those who appreciate enduring product quality, feminine and classic detailing, and effortless wearability. Each pair reflects Coach’s signature New York heritage—blending timeless shapes with refined modern accents for comfortable all-day wear.</p>\n      <h3>Why Choose Coach Eyewear</h3>\n      <ul>\n        <li>Elegant and timeless designs</li>\n        <li>Signature logo and refined detailing</li>\n        <li>High-quality, durable materials</li>\n        <li>Comfortable fit for all-day wear</li>\n        <li>Versatile styles for any occasion</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Coach frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Coach Eyewear",
+        "heroHeading": "Coach Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Coach Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Coach frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Coach frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Coach frames?",
+            "answer": "Absolutely. We fit Coach frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Coach glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-burberry",
+      "slug": "designer-eyeglasses-mississauga/burberry-eyewear-mississauga",
+      "title": "Burberry Eyewear Mississauga",
+      "subtitle": "Classic British heritage, signature check detailing, and bespoke optical fitting in Mississauga.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Buy Burberry Eyewear in Mississauga | Smart Opticals",
+      "metaDescription": "Looking for genuine Burberry eyewear in Mississauga? Smart Opticals stocks the latest collections — glasses & sunglasses. Visit us today.",
+      "status": "published",
+      "sortOrder": 31,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Burberry Eyewear Mississauga</h2>\n      <p>Burberry eyewear represents refined British design with a modern edge. Every pair mirrors the house’s long heritage and skilled craftsmanship, featuring signature details including the iconic Burberry check and discreet logo temples paired with premium acetate and metal frames.</p>\n      <h3>Why Choose Burberry Eyewear</h3>\n      <ul>\n        <li>Iconic Burberry check detailing</li>\n        <li>Sophisticated and classic designs</li>\n        <li>Premium quality materials</li>\n        <li>Comfortable and durable frames</li>\n        <li>Perfect for elegant, everyday wear</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Burberry frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Burberry Eyewear",
+        "heroHeading": "Burberry Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Burberry Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Burberry frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Burberry frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Burberry frames?",
+            "answer": "Absolutely. We fit Burberry frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Burberry glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-gucci",
+      "slug": "designer-eyeglasses-mississauga/gucci-eyewear-mississauga",
+      "title": "Gucci Eyewear Mississauga",
+      "subtitle": "Eclectic Italian couture, bold silhouettes, and signature house detailing at Smart Opticals.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-02.jpg",
+      "metaTitle": "Gucci Eyewear Mississauga | Smart Opticals",
+      "metaDescription": "Explore authentic Gucci eyeglasses and sunglasses in Mississauga at Smart Opticals with custom prescription lenses and expert fitting.",
+      "status": "published",
+      "sortOrder": 32,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Gucci Eyewear Mississauga</h2>\n      <p>Gucci eyewear brings unmistakable Italian luxury and expressive contemporary style to everyday vision. From refined tortoise acetates to statement geometric frames with iconic house accents, our opticians help pair your Gucci frame with ultra-thin, anti-reflective, or sun prescription lenses.</p>\n      <h3>Why Choose Gucci Eyewear</h3>\n      <ul>\n        <li>Signature Italian couture aesthetics</li>\n        <li>Premium acetate and lightweight metal frames</li>\n        <li>Compatible with single-vision, progressive, and sun lenses</li>\n        <li>Expert frame adjustment and styling in Mississauga</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Gucci frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Gucci Eyewear",
+        "heroHeading": "Gucci Eyewear Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Gucci Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Gucci frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Gucci frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Gucci frames?",
+            "answer": "Absolutely. We fit Gucci frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Gucci glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-brand-ray-ban-meta",
+      "slug": "designer-eyeglasses-mississauga/ray-ban-meta-glasses-mississauga",
+      "title": "Ray-Ban Meta Glasses Mississauga",
+      "subtitle": "Iconic Ray-Ban style meets Meta AI, 12 MP hands-free camera, open-ear audio, and prescription lens options.",
+      "category": "eyewear",
+      "heroImage": "/images/gallery/gallery-06.jpg",
+      "metaTitle": "Ray-Ban Meta Glasses Mississauga | Smart Opticals",
+      "metaDescription": "Buy Ray-Ban Meta glasses in Mississauga at Smart Opticals. Visit today to explore smart features and get expert help choosing your pair.",
+      "status": "published",
+      "sortOrder": 33,
+      "createdAt": "2026-12-23T08:52:31.238Z",
+      "updatedAt": "2026-12-23T08:52:31.238Z",
+      "htmlContent": "\n      <h2>Ray-Ban Meta Glasses Mississauga</h2>\n      <p>Ray-Ban Meta Glasses combine iconic style with cutting-edge smart technology. Designed in collaboration with Meta, these glasses feature a built-in 12 MP camera, open-ear speakers, and voice control powered by Meta AI. Capture photos and 1080p videos hands-free, stream music, take calls, and get real-time information or translations—all with lightweight comfort and prescription, polarized, or Transitions® lens options.</p>\n      <h3>Key Features of Ray-Ban Meta Glasses</h3>\n      <ul>\n        <li>12 MP Camera & 1080p Video – Capture high-quality photos and videos hands-free.</li>\n        <li>Meta AI Integration – Get real-time answers, translations, and object recognition with voice commands.</li>\n        <li>Open-Ear Audio – Listen to music, take calls, and hear notifications without blocking ambient sound.</li>\n        <li>Touch & Voice Controls – Easily manage features with simple gestures or “Hey Meta” commands.</li>\n        <li>All-Day Battery Life – Up to 4 hours on a single charge, with 32 extra hours via the charging case.</li>\n        <li>Prescription & Lens Options – Customize with polarized, Transitions®, or prescription lenses.</li>\n      </ul>\n      <p>Visit <strong>Smart Opticals</strong> at 2275 Britannia Road West, Unit #7 in Mississauga for authentic Ray-Ban Meta frames, custom prescription lenses, and direct insurance billing.</p>\n    ",
+      "sections": {
+        "sectionOrder": [
+          "features",
+          "brands",
+          "practice",
+          "editorial",
+          "checklist",
+          "expect",
+          "faqs",
+          "serving"
+        ],
+        "heroBadge": "Ray-Ban Meta Eyewear",
+        "heroHeading": "Ray-Ban Meta Glasses Mississauga",
+        "summaryBullets": [
+          "100% Authentic Frames",
+          "Custom Rx Lenses",
+          "Direct Insurance Billing"
+        ],
+        "brandsEyebrow": "Brands We Carry",
+        "brandsHeading": "Explore All Designer Brands at Smart Opticals",
+        "brandItems": [
+          "Ray-Ban",
+          "Tom Ford",
+          "Gucci",
+          "Prada",
+          "Versace",
+          "Burberry",
+          "Armani",
+          "Vogue",
+          "Oakley",
+          "Coach",
+          "Polo",
+          "Guess",
+          "Skechers",
+          "Ray-Ban Meta"
+        ],
+        "editorialEyebrow": "Collection Overview",
+        "editorialHeading": "About Ray-Ban Meta Eyewear in Mississauga",
+        "faqs": [
+          {
+            "question": "Are your Ray-Ban Meta frames 100% authentic?",
+            "answer": "Yes. Smart Opticals is an authorized retailer in Mississauga, and every Ray-Ban Meta frame includes manufacturer warranty coverage."
+          },
+          {
+            "question": "Can I put my prescription lenses into Ray-Ban Meta frames?",
+            "answer": "Absolutely. We fit Ray-Ban Meta frames with single-vision, progressive, high-index ultra-thin, blue-light, Transitions®, and polarized sun lenses."
+          },
+          {
+            "question": "Do you offer direct insurance billing for Ray-Ban Meta glasses?",
+            "answer": "Yes, we offer direct billing to most major Canadian vision insurance providers to make your visit quick and convenient."
           }
         ]
       }

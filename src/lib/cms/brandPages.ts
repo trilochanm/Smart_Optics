@@ -343,7 +343,70 @@ const BRAND_PAGE_DEFS: BrandPageDef[] = [
 ];
 
 export function createBrandPages(now: string): CmsPage[] {
-  return BRAND_PAGE_DEFS.map((b) => ({
+  const ourBrandsPage: CmsPage = {
+    id: 'pg-our-brands',
+    slug: 'our-brands',
+    title: 'Our Brands',
+    subtitle:
+      'Explore authentic designer eyeglasses, sunglasses, and Ray-Ban Meta smart glasses—fitted with precision lenses in Mississauga.',
+    category: 'eyewear',
+    heroImage: '/images/gallery/gallery-02.jpg',
+    metaTitle: 'Our Brands | Designer Eyewear & Sunglasses in Mississauga | Smart Opticals',
+    metaDescription:
+      'Discover authentic designer eyewear brands at Smart Opticals in Mississauga including Prada, Versace, Tom Ford, Gucci, Burberry, Armani, Ray-Ban, Oakley, Vogue, Coach, Polo, Guess, Skechers & Ray-Ban Meta.',
+    status: 'published',
+    sortOrder: 19,
+    createdAt: now,
+    updatedAt: now,
+    htmlContent: `
+      <h2>Curated Designer &amp; Performance Eyewear in Mississauga</h2>
+      <p>At <strong>Smart Opticals</strong>, every frame on our wall is 100% authentic and backed by manufacturer warranty. Click any brand logo above to explore its collection, signature styles, and prescription lens options.</p>
+      <h3>Custom Lenses for Every Frame</h3>
+      <ul>
+        <li><strong>Single-Vision &amp; Digital Progressives:</strong> Crisp clarity across distance, computer, and reading zones.</li>
+        <li><strong>High-Index Ultra-Thin Lenses:</strong> Lightweight, slim profiles even for strong prescriptions.</li>
+        <li><strong>Blue-Light, Transitions® &amp; Polarized Sun:</strong> Protection for screens, night driving, and bright Ontario sun.</li>
+        <li><strong>Direct Insurance Billing:</strong> Seamless direct billing to major Canadian vision insurance providers.</li>
+      </ul>
+    `,
+    sections: {
+      sectionOrder: ['brands', 'features', 'editorial', 'practice', 'faqs', 'serving'],
+      heroBadge: 'Brands We Carry',
+      heroHeading: 'Authentic Designer Eyewear Brands in Mississauga',
+      summaryBullets: [
+        '100% Authentic Frames',
+        'Custom Prescription Lenses',
+        'Direct Insurance Billing',
+      ],
+      showBrandsGrid: true,
+      brandsEyebrow: 'Click Any Brand To Explore',
+      brandsHeading: 'Our Eyewear & Sunglasses Brands',
+      brandItems: ALL_BRAND_NAMES,
+      showFeatureGrid: true,
+      featureEyebrow: 'Why Shop With Us',
+      featureHeading: 'Expert optician styling & precision lenses',
+      editorialEyebrow: 'Our Collection',
+      faqs: [
+        {
+          question: 'Are all designer frames at Smart Opticals 100% authentic?',
+          answer:
+            'Yes. We are an authorized Mississauga retailer for every brand we carry, and all frames include original manufacturer warranty coverage.',
+        },
+        {
+          question: 'Can I get prescription lenses in any brand frame or sunglasses?',
+          answer:
+            'Yes! Almost every optical frame and sunglass style can be fitted with single-vision, progressive, high-index, Transitions®, or polarized prescription lenses.',
+        },
+        {
+          question: 'Do you offer direct billing for designer glasses?',
+          answer:
+            'Yes, we offer direct billing to Manulife, GreenShield, Desjardins, Canada Life, Blue Cross, Sun Life, RBC Insurance, and more.',
+        },
+      ],
+    },
+  };
+
+  const individualBrandPages: CmsPage[] = BRAND_PAGE_DEFS.map((b) => ({
     id: b.id,
     slug: b.slug,
     title: b.title,
@@ -404,4 +467,6 @@ export function createBrandPages(now: string): CmsPage[] {
       ],
     },
   }));
+
+  return [ourBrandsPage, ...individualBrandPages];
 }
